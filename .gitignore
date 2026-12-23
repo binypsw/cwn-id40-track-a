@@ -1,0 +1,9 @@
+.env
+*.env
+_private/
+node_modules/
+.next/
+.state/
+hw/app/dashboard/out/
+*.pt
+adapter.tar.gz

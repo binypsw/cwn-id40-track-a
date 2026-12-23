@@ -1,0 +1,21 @@
+{
+  "name": "sitegate-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SiteGate web, Outbox and dispatcher (hw-40a-jfk4by)",
+  "type": "module",
+  "engines": { "node": ">=20.9" },
+  "scripts": {
+    "dev": "next dev -p 3430",
+    "build": "next build",
+    "start": "node start.js",
+    "test": "node --test lib/rules.js lib/upstream.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "3.0.3",
+    "next": "16.5.3",
+    "pg": "8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
