@@ -7,3 +7,5 @@ node_modules/
 hw/app/dashboard/out/
 *.pt
 adapter.tar.gz
+hw/app/logs/
+

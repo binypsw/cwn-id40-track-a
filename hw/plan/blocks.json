@@ -1,0 +1,193 @@
+{
+ "goal": "SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)",
+ "name": "trackA",
+ "blocks": [
+  {
+   "id": "B01",
+   "title": "User Story ≥15 + Requirement (FR/BR/NFR) จากบทสัมภาษณ์",
+   "size": "M",
+   "depends_on": [],
+   "skill": "yolo",
+   "difficulty": 3,
+   "output": "hw/docs/REQUIREMENTS.md",
+   "done": "มี hw/docs/USER-STORIES.md (≥15 เรื่อง Must/Should/Could) และ hw/docs/REQUIREMENTS.md (FR · BR G1–G12 R1–R4 ค่าขอบ 3 จุด · NFR ≥6 มี SLO · ตาราง US→Req)",
+   "detail": "งานขั้น A1–A2 ใน README_central; ไฟล์ผล: hw/docs/USER-STORIES.md · hw/docs/INTERVIEW.md(ถ้ามี) · hw/docs/REQUIREMENTS.md · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central"
+  },
+  {
+   "id": "B02",
+   "title": "ออกแบบระบบ: Mermaid 4 ภาพ · Outbox/Dispatcher · API contract",
+   "size": "M",
+   "depends_on": [
+    "B01"
+   ],
+   "skill": "yolo",
+   "difficulty": 3,
+   "output": "hw/docs/DESIGN.md",
+   "done": "DESIGN.md มี Mermaid Architecture/ER/Sequence/State · ออกแบบ Outbox+Dispatcher G3–G6 · API contract Dispatcher↔NGINX · ข้อกำหนดเว็บเพื่อการตรวจ (data-testid, build-stamp)",
+   "detail": "งานขั้น A3 · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central"
+  },
+  {
+   "id": "B03",
+   "title": "ข้อมูลทดสอบค่าขอบ + BUG_MODE 3 ข้อ (BUGS-SECRET)",
+   "size": "S",
+   "depends_on": [
+    "B02"
+   ],
+   "skill": "cyolo",
+   "difficulty": 2,
+   "output": "hw/docs/TEST-DATA.md",
+   "done": "TEST-DATA.md ครอบทุกค่าขอบของกติกาที่มีตัวเลข · hw/docs/BUGS-SECRET.md ระบุ 3 ข้อที่ผิดเมื่อ BUG_MODE=1 (เลือกจาก R1–R4 และ G3–G6)",
+   "detail": "งานขั้น A4 · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central"
+  },
+  {
+   "id": "B04",
+   "title": "ไลบรารีกติกา R1–R4 G1–G12 (pure functions) + unit test",
+   "size": "M",
+   "depends_on": [
+    "B02"
+   ],
+   "skill": "cyolo",
+   "difficulty": 3,
+   "output": "hw/app/web/lib/rules.js",
+   "done": "rules.js (และ lib อื่นที่จำเป็น) ผ่าน unit test ค่าขอบทุกข้อด้วย node --test",
+   "detail": "ใช้ JavaScript ใน Next.js app ของ B05; เขียน unit test ที่ hw/test/rules.test.mjs และรันให้ผ่านจริง · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central"
+  },
+  {
+   "id": "B05",
+   "title": "เว็บ Next.js + PostgreSQL Outbox + Dispatcher + auth/RBAC + หน้าเว็บ",
+   "size": "L",
+   "depends_on": [
+    "B03",
+    "B04"
+   ],
+   "skill": "yolo",
+   "difficulty": 4,
+   "output": "hw/app/web/package.json",
+   "done": "เว็บทำงานใน Docker ตาม DESIGN.md: ทุกหน้า data-testid ตามข้อกำหนด · build-stamp · Outbox/Dispatcher G3–G6 · BUG_MODE ตาม BUGS-SECRET · /api/health 200",
+   "detail": "ต้องแตก exclusive ไม่ได้ ทำใน hw/app/web; โหมดจำลอง AI_MODE=mock และ AI_MODE=gpu (AI_BASE_URL + AI_API_KEY) · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central"
+  },
+  {
+   "id": "B06",
+   "title": "mock-ai ×2 + NGINX least_conn/failover + docker-compose",
+   "size": "M",
+   "depends_on": [
+    "B02"
+   ],
+   "skill": "cyolo",
+   "difficulty": 2,
+   "output": "hw/app/docker-compose.yml",
+   "done": "docker compose up ได้: web+db+mock-ai-0/1+nginx; NGINX least_conn, Bearer key, proxy_next_upstream_tries ตามที่ README กำหนด, log มี request_id/upstream",
+   "detail": "โหมดจำลองสำหรับซ้อม · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central"
+  },
+  {
+   "id": "B07",
+   "title": "สคริปต์ AI: เตรียมข้อมูล · เทรน YOLO11s · eval · metrics",
+   "size": "L",
+   "depends_on": [
+    "B02"
+   ],
+   "skill": "yolo",
+   "difficulty": 4,
+   "output": "hw/app/ai/train/train_yolo.py",
+   "done": "train_yolo.py (YOLO11s, เทรน ≤60 นาที, บันทึก train-log.csv/val-log.csv/model-card.json/curves.png), prep_data.py, eval/metrics.py ตามสูตรโจทย์ และ py_compile ผ่าน",
+   "detail": "อ่านไฟล์โจทย์เรื่อง dataset/validation/คลาส/สูตรตัวชี้วัด; รันได้บนเครื่องเช่า 2×RTX 3090; ไม่ใช้ไฟล์เฉลยลับ · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central"
+  },
+  {
+   "id": "B08",
+   "title": "Serving: FastAPI micro-batching ต่อ GPU + NGINX 2 กลุ่ม + loadgen + runbook",
+   "size": "L",
+   "depends_on": [
+    "B07"
+   ],
+   "skill": "yolo",
+   "difficulty": 4,
+   "output": "hw/app/ai/serve/serve.py",
+   "done": "serve.py (micro-batching), launch สคริปต์ 2 GPU, nginx.conf/c1/c2 (least_conn · failover), loadgen/run_loadgen.py ตามโปรโตคอลกลางของ README, run_all_remote.sh และ RUNBOOK.md; py_compile/bash -n ผ่าน",
+   "detail": "ต้องมี loadgen_raw.jsonl 1:1 กับ nginx_access.log (request_id) ตามโปรโตคอล README · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central"
+  },
+  {
+   "id": "B09",
+   "title": "Review โค้ดเว็บและกติกา (ตรวจค่าขอบ · race)",
+   "size": "M",
+   "depends_on": [
+    "B05",
+    "B06"
+   ],
+   "skill": "review",
+   "difficulty": 3,
+   "worker": "yolo",
+   "output": "hw/test/CODE-REVIEW.md",
+   "done": "ผู้ตรวจ (Codex) ตรวจ rules.js และ dispatcher เทียบ REQUIREMENTS/DESIGN แล้วแก้จน APPROVED; บันทึกข้อพบและผลแก้ใน CODE-REVIEW.md",
+   "detail": "อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central"
+  },
+  {
+   "id": "B10",
+   "title": "Test Charter + สำรวจเว็บ + Test Plan ≥30 TC",
+   "size": "M",
+   "depends_on": [
+    "B05"
+   ],
+   "skill": "cyolo",
+   "difficulty": 3,
+   "output": "hw/test/TEST-PLAN.md",
+   "done": "CHARTERS.md ≥4 ใบ · EXPLORATION.md · TEST-PLAN.md ≥30 TC รหัส TC-… ครอบทุก FR/BR + TC ขั้นต่ำของไฟล์โจทย์ + Exit Criteria ตัวเลข",
+   "detail": "งานขั้น D1–D2 · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central"
+  },
+  {
+   "id": "B11",
+   "title": "ตรวจไขว้ Test Plan โดย CLI อีกค่าย",
+   "size": "S",
+   "depends_on": [
+    "B10"
+   ],
+   "skill": "review",
+   "difficulty": 2,
+   "worker": "cyolo",
+   "output": "hw/test/PLAN-REVIEW.md",
+   "done": "PLAN-REVIEW.md ระบุผู้ตรวจ/CLI ที่ต่างค่ายจากผู้เขียน Test Plan และข้อรุนแรงสูงทุกข้อมีผลแก้",
+   "detail": "อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central"
+  },
+  {
+   "id": "B12",
+   "title": "Playwright e2e ทุก TC + GIF + TEST-REPORT",
+   "size": "L",
+   "depends_on": [
+    "B09",
+    "B11"
+   ],
+   "skill": "cyolo",
+   "difficulty": 3,
+   "output": "hw/test/TEST-REPORT.md",
+   "done": "hw/test/e2e รันผ่านบนเว็บโหมดจำลอง · TEST-REPORT.md ผลรายข้อทุก TC · hw/evidence/gif/TC-*.gif ต่อ TC ตามเพดานขนาด",
+   "detail": "ทำใน hw/test/e2e; ใช้ docker compose ของ B06 · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central"
+  },
+  {
+   "id": "B13",
+   "title": "Bug-hunt BUG_MODE=1 (ไม่เปิด BUGS-SECRET)",
+   "size": "S",
+   "depends_on": [
+    "B12"
+   ],
+   "skill": "yolo",
+   "difficulty": 2,
+   "output": "hw/test/BUG-HUNT.md",
+   "done": "รันชุดทดสอบกับเว็บ BUG_MODE=1 โดยไม่อ่าน BUGS-SECRET.md แล้วสรุปจับได้กี่ข้อจาก 3 · ผลอยู่ใน hw/test/evidence/bughunt/",
+   "detail": "อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central"
+  },
+  {
+   "id": "B14",
+   "title": "รวม + ซ้อมทั้งระบบ + README + DELIVERY ร่าง",
+   "size": "M",
+   "depends_on": [
+    "B08",
+    "B13"
+   ],
+   "skill": "cyolo",
+   "difficulty": 3,
+   "output": "hw/DELIVERY.md",
+   "done": "docker compose build/up ผ่าน · smoke test ผ่าน · hw/README.md · hw/DELIVERY.md (ร่าง: ตาราง US→Req→TC→ผล, ข้อสรุป) เขียนตามผลจริงเท่านั้น",
+   "exclusive": true,
+   "detail": "อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central"
+  }
+ ]
+}
