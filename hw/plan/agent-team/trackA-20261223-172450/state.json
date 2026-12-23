@@ -1,0 +1,730 @@
+{
+ "run_id": "trackA-20261223-172450",
+ "mode": "run",
+ "goal": "SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)",
+ "created": "2026-12-23T17:24:50+07:00",
+ "done": true,
+ "options": {
+  "per_account": 3,
+  "max_total": 8,
+  "timeout": 900,
+  "threshold": 80,
+  "gate_timeout": 1800,
+  "worker_budget": {},
+  "simulate_limit": []
+ },
+ "nodes": {
+  "B01": {
+   "status": "ok",
+   "spec": "yolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 3,
+   "spec_node": {
+    "id": "B01",
+    "depends_on": [],
+    "difficulty": 3,
+    "cwd": "/workspace/plans/trackA/app",
+    "timeout": 600,
+    "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B01 (1 ใน 14 บล็อก): User Story ≥15 + Requirement (FR/BR/NFR) จากบทสัมภาษณ์\nรายละเอียดงาน: งานขั้น A1–A2 ใน README_central; ไฟล์ผล: hw/docs/USER-STORIES.md · hw/docs/INTERVIEW.md(ถ้ามี) · hw/docs/REQUIREMENTS.md · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/docs/REQUIREMENTS.md (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): มี hw/docs/USER-STORIES.md (≥15 เรื่อง Must/Should/Could) และ hw/docs/REQUIREMENTS.md (FR · BR G1–G12 R1–R4 ค่าขอบ 3 จุด · NFR ≥6 มี SLO · ตาราง US→Req)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/docs/REQUIREMENTS.md\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+    "account": "yolo",
+    "type": "task",
+    "board": true
+   },
+   "depends_on": [],
+   "planned": "yolo1",
+   "started": "2026-12-23T17:24:59+07:00",
+   "account": "yolo1",
+   "model": "opus",
+   "effort": "high",
+   "value": "I wrote `hw/docs/REQUIREMENTS.md` and `hw/docs/USER-STORIES.md`, and both meet the done criteria. My counts give 27 user stories (Must 21, Should 4, Could 2), 21 FR, 16 BR (all of G1–G12 and R1–R4), 12 NFR with p95 ≤ 500 ms, error rate < 1%, F1 ≥ 0.800 and +0.050 over Baseline, and a US→Req table where every Must story has at least one requirement.\n\nYour brief said to write only `REQUIREMENTS.md`, but the done criteria need `USER-STORIES.md` too, and `blocks.json` gives no other block that file, so I wrote it as well.",
+   "error": "",
+   "out": "/workspace/.agent-team/trackA-20261223-172450/out/B01.md",
+   "ended": "2026-12-23T17:29:41+07:00",
+   "duration_s": 282.3,
+   "review": null
+  },
+  "B02": {
+   "status": "ok",
+   "spec": "yolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 3,
+   "spec_node": {
+    "id": "B02",
+    "depends_on": [
+     "B01"
+    ],
+    "difficulty": 3,
+    "cwd": "/workspace/plans/trackA/app",
+    "timeout": 600,
+    "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B02 (1 ใน 14 บล็อก): ออกแบบระบบ: Mermaid 4 ภาพ · Outbox/Dispatcher · API contract\nรายละเอียดงาน: งานขั้น A3 · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/docs/DESIGN.md (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): DESIGN.md มี Mermaid Architecture/ER/Sequence/State · ออกแบบ Outbox+Dispatcher G3–G6 · API contract Dispatcher↔NGINX · ข้อกำหนดเว็บเพื่อการตรวจ (data-testid, build-stamp)\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/docs/REQUIREMENTS.md (ผลของ B01: User Story ≥15 + Requirement (FR/BR/NFR) จากบทสัมภาษณ์)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/docs/DESIGN.md\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+    "account": "yolo",
+    "type": "task",
+    "board": true
+   },
+   "depends_on": [
+    "B01"
+   ],
+   "planned": "yolo1",
+   "started": "2026-12-23T17:45:30+07:00",
+   "account": "yolo1",
+   "model": "opus",
+   "effort": "high",
+   "value": "`/workspace/plans/trackA/app/hw/docs/DESIGN.md` เสร็จแล้ว ผ่านเกณฑ์ครบทั้ง 4 ข้อ และ Mermaid ทั้ง 6 ภาพเรนเดอร์ผ่านใน Chromium (ยังไม่ได้ดูบน GitHub)\nไฟล์มีอยู่เกือบครบจากรอบก่อนของ B02 (yolo2 หมดเวลาที่ 600 วินาที) รอบนี้ผมตรวจเทียบโจทย์แล้วแก้จุดผิด เช่น G5 ที่อาจส่งครั้งที่ 4 หลัง worker ล่ม และ G4 ที่อาจผิด 4 : 1 ส่วนข้อที่ต้องลองกับระบบจริงตอน Build อยู่ในหัวข้อ 12",
+   "error": "",
+   "out": "/workspace/.agent-team/trackA-20261223-172450/out/B02.md",
+   "ended": "2026-12-23T17:47:21+07:00",
+   "duration_s": 111.5,
+   "review": null
+  },
+  "B03": {
+   "status": "ok",
+   "spec": "cyolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 2,
+   "spec_node": {
+    "id": "B03",
+    "depends_on": [
+     "B02"
+    ],
+    "difficulty": 2,
+    "cwd": "/workspace/plans/trackA/app",
+    "timeout": 600,
+    "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B03 (1 ใน 14 บล็อก): ข้อมูลทดสอบค่าขอบ + BUG_MODE 3 ข้อ (BUGS-SECRET)\nรายละเอียดงาน: งานขั้น A4 · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/docs/TEST-DATA.md (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): TEST-DATA.md ครอบทุกค่าขอบของกติกาที่มีตัวเลข · hw/docs/BUGS-SECRET.md ระบุ 3 ข้อที่ผิดเมื่อ BUG_MODE=1 (เลือกจาก R1–R4 และ G3–G6)\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/docs/DESIGN.md (ผลของ B02: ออกแบบระบบ: Mermaid 4 ภาพ · Outbox/Dispatcher · API contract)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/docs/TEST-DATA.md\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+    "account": "cyolo",
+    "type": "task",
+    "board": true
+   },
+   "depends_on": [
+    "B02"
+   ],
+   "planned": "cyolo1",
+   "error": "",
+   "ended": "2026-12-23T17:50:25+07:00",
+   "value": "เขียน `hw/docs/TEST-DATA.md` ครบค่าขอบ R1–R4 และ G1–G12 ตรวจสอบผลคาดหวังแล้ว",
+   "started": "2026-12-23T17:47:21+07:00",
+   "account": "cyolo1",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "out": "/workspace/.agent-team/trackA-20261223-172450/out/B03.md",
+   "duration_s": 184.0,
+   "review": null
+  },
+  "B04": {
+   "status": "ok",
+   "spec": "cyolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 3,
+   "spec_node": {
+    "id": "B04",
+    "depends_on": [
+     "B02"
+    ],
+    "difficulty": 3,
+    "cwd": "/workspace/plans/trackA/app",
+    "timeout": 600,
+    "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B04 (1 ใน 14 บล็อก): ไลบรารีกติกา R1–R4 G1–G12 (pure functions) + unit test\nรายละเอียดงาน: ใช้ JavaScript ใน Next.js app ของ B05; เขียน unit test ที่ hw/test/rules.test.mjs และรันให้ผ่านจริง · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/app/web/lib/rules.js (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): rules.js (และ lib อื่นที่จำเป็น) ผ่าน unit test ค่าขอบทุกข้อด้วย node --test\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/docs/DESIGN.md (ผลของ B02: ออกแบบระบบ: Mermaid 4 ภาพ · Outbox/Dispatcher · API contract)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/app/web/lib/rules.js\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+    "account": "cyolo",
+    "type": "task",
+    "board": true
+   },
+   "depends_on": [
+    "B02"
+   ],
+   "planned": "cyolo1",
+   "error": "",
+   "ended": "2026-12-23T17:51:43+07:00",
+   "value": "เขียน `hw/app/web/lib/rules.js` ครบ R1–R4 และ G1–G12 ผ่าน `node --test` ทั้ง 32/32 ข้อ โดยฝังเทสต์ในไฟล์เดียวตามข้อจำกัดการเขียนไฟล์",
+   "started": "2026-12-23T17:47:21+07:00",
+   "account": "cyolo1",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "out": "/workspace/.agent-team/trackA-20261223-172450/out/B04.md",
+   "duration_s": 261.1,
+   "review": null
+  },
+  "B06": {
+   "status": "ok",
+   "spec": "cyolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 2,
+   "spec_node": {
+    "id": "B06",
+    "depends_on": [
+     "B02"
+    ],
+    "difficulty": 2,
+    "cwd": "/workspace/plans/trackA/app",
+    "timeout": 600,
+    "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B06 (1 ใน 14 บล็อก): mock-ai ×2 + NGINX least_conn/failover + docker-compose\nรายละเอียดงาน: โหมดจำลองสำหรับซ้อม · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/app/docker-compose.yml (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): docker compose up ได้: web+db+mock-ai-0/1+nginx; NGINX least_conn, Bearer key, proxy_next_upstream_tries ตามที่ README กำหนด, log มี request_id/upstream\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/docs/DESIGN.md (ผลของ B02: ออกแบบระบบ: Mermaid 4 ภาพ · Outbox/Dispatcher · API contract)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/app/docker-compose.yml\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+    "account": "cyolo",
+    "type": "task",
+    "board": true
+   },
+   "depends_on": [
+    "B02"
+   ],
+   "planned": "cyolo1",
+   "error": "",
+   "ended": "2026-12-23T17:50:19+07:00",
+   "value": "เขียน `hw/app/docker-compose.yml` แล้ว ผ่านการทดสอบ Bearer, least_conn 15/15, failover 20/20 และรูปแบบล็อก แต่ยังไม่ผ่านครบ 5 services เพราะขาด `web/Dockerfile`",
+   "started": "2026-12-23T17:47:21+07:00",
+   "account": "cyolo1",
+   "model": "gpt-6.3-astra",
+   "effort": "medium",
+   "out": "/workspace/.agent-team/trackA-20261223-172450/out/B06.md",
+   "duration_s": 177.6,
+   "review": null
+  },
+  "B07": {
+   "status": "ok",
+   "spec": "yolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 4,
+   "spec_node": {
+    "id": "B07",
+    "depends_on": [
+     "B02"
+    ],
+    "difficulty": 4,
+    "cwd": "/workspace/plans/trackA/app",
+    "timeout": 2400,
+    "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B07 (1 ใน 14 บล็อก): สคริปต์ AI: เตรียมข้อมูล · เทรน YOLO11s · eval · metrics\nรายละเอียดงาน: อ่านไฟล์โจทย์เรื่อง dataset/validation/คลาส/สูตรตัวชี้วัด; รันได้บนเครื่องเช่า 2×RTX 3090; ไม่ใช้ไฟล์เฉลยลับ · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/app/ai/train/train_yolo.py (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): train_yolo.py (YOLO11s, เทรน ≤60 นาที, บันทึก train-log.csv/val-log.csv/model-card.json/curves.png), prep_data.py, eval/metrics.py ตามสูตรโจทย์ และ py_compile ผ่าน\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/docs/DESIGN.md (ผลของ B02: ออกแบบระบบ: Mermaid 4 ภาพ · Outbox/Dispatcher · API contract)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/app/ai/train/train_yolo.py\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+    "account": "yolo",
+    "type": "task",
+    "board": true
+   },
+   "depends_on": [
+    "B02"
+   ],
+   "planned": "yolo1",
+   "error": "",
+   "ended": "2026-12-23T18:26:39+07:00",
+   "value": "`/workspace/plans/trackA/app/hw/app/ai/train/train_yolo.py` เสร็จและผ่านเกณฑ์ของบล็อก พร้อม `train/prep_data.py`, `eval/metrics.py` และ `eval/run_eval.py` (ไฟล์หลังเพิ่มจากที่สั่ง) ไฟล์ทั้งหมดมาจากรอบก่อนที่หมดเวลา รอบนี้ตรวจซ้ำแล้วไม่ต้องแก้: `py_compile` และ self-test สูตรโจทย์ผ่าน และซ้อมบน CPU ด้วยภาพสังเคราะห์ใน `/tmp` ได้ไฟล์ผลครบ\n**ยังไม่ได้ทดสอบ** การเทรนบน RTX 3090 และการดาวน์โหลดจาก Roboflow งบช่วง `train` ตั้งไว้ 52 นาที และสคริปต์ลดจำนวน epoch เองถ้าเครื่องช้า",
+   "started": "2026-12-23T18:22:39+07:00",
+   "account": "yolo1",
+   "model": "opus",
+   "effort": "xhigh",
+   "out": "/workspace/.agent-team/trackA-20261223-172450/out/B07.md",
+   "duration_s": 239.9,
+   "review": null
+  },
+  "B05": {
+   "status": "ok",
+   "spec": "yolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 4,
+   "spec_node": {
+    "id": "B05",
+    "depends_on": [
+     "B03",
+     "B04"
+    ],
+    "difficulty": 4,
+    "cwd": "/workspace/plans/trackA/app",
+    "timeout": 600,
+    "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B05 (1 ใน 14 บล็อก): เว็บ Next.js + PostgreSQL Outbox + Dispatcher + auth/RBAC + หน้าเว็บ\nรายละเอียดงาน: ต้องแตก exclusive ไม่ได้ ทำใน hw/app/web; โหมดจำลอง AI_MODE=mock และ AI_MODE=gpu (AI_BASE_URL + AI_API_KEY) · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/app/web/package.json (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): เว็บทำงานใน Docker ตาม DESIGN.md: ทุกหน้า data-testid ตามข้อกำหนด · build-stamp · Outbox/Dispatcher G3–G6 · BUG_MODE ตาม BUGS-SECRET · /api/health 200\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/docs/TEST-DATA.md (ผลของ B03: ข้อมูลทดสอบค่าขอบ + BUG_MODE 3 ข้อ (BUGS-SECRET))\n- /workspace/plans/trackA/app/hw/app/web/lib/rules.js (ผลของ B04: ไลบรารีกติกา R1–R4 G1–G12 (pure functions) + unit test)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/app/web/package.json\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+    "account": "yolo",
+    "type": "task",
+    "board": true
+   },
+   "depends_on": [
+    "B03",
+    "B04"
+   ],
+   "planned": "yolo1",
+   "error": "",
+   "ended": "2026-12-23T17:59:30+07:00",
+   "value": "เขียน `/workspace/plans/trackA/app/hw/app/web/package.json` พร้อมไฟล์เว็บทั้งชุดใต้ `hw/app/web/` (Dockerfile, หน้าเว็บ, API, dispatcher, migration) และ**ผ่านเกณฑ์เสร็จ**: เปิดใน Docker ครบ 5 services, health 200, V1–V16 ผ่าน และ `BUG_MODE=1` ผิดครบ 3 กติกา (R1, R2, R3) ส่วน `AI_MODE=gpu` ลองกับ mock เท่านั้น ยังไม่ได้ลองกับ GPU จริง\nผมสร้างไฟล์อื่นนอกจาก `package.json` เพราะรายละเอียดงานระบุให้ \"ทำใน hw/app/web\" และเว็บรันด้วยไฟล์เดียวไม่ได้ แต่ไม่ได้แก้ไฟล์ของบล็อกอื่น",
+   "started": "2026-12-23T17:51:43+07:00",
+   "account": "yolo1",
+   "model": "opus",
+   "effort": "xhigh",
+   "out": "/workspace/.agent-team/trackA-20261223-172450/out/B05.md",
+   "duration_s": 467.0,
+   "review": null
+  },
+  "B08": {
+   "status": "ok",
+   "spec": "yolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 4,
+   "spec_node": {
+    "id": "B08",
+    "depends_on": [
+     "B07"
+    ],
+    "difficulty": 4,
+    "cwd": "/workspace/plans/trackA/app",
+    "timeout": 2400,
+    "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B08 (1 ใน 14 บล็อก): Serving: FastAPI micro-batching ต่อ GPU + NGINX 2 กลุ่ม + loadgen + runbook\nรายละเอียดงาน: ต้องมี loadgen_raw.jsonl 1:1 กับ nginx_access.log (request_id) ตามโปรโตคอล README · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/app/ai/serve/serve.py (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): serve.py (micro-batching), launch สคริปต์ 2 GPU, nginx.conf/c1/c2 (least_conn · failover), loadgen/run_loadgen.py ตามโปรโตคอลกลางของ README, run_all_remote.sh และ RUNBOOK.md; py_compile/bash -n ผ่าน\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/app/ai/train/train_yolo.py (ผลของ B07: สคริปต์ AI: เตรียมข้อมูล · เทรน YOLO11s · eval · metrics)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/app/ai/serve/serve.py\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+    "account": "yolo",
+    "type": "task",
+    "board": true
+   },
+   "depends_on": [
+    "B07"
+   ],
+   "planned": "yolo2",
+   "error": "",
+   "ended": "2026-12-23T18:48:46+07:00",
+   "value": "เขียน `hw/app/ai/serve/serve.py` แล้ว และ**ผ่านเกณฑ์เสร็จของบล็อก** (`py_compile` และ `bash -n` ผ่าน) พร้อมไฟล์ที่เกณฑ์กำหนดใต้ `hw/app/ai/`: `serve/launch_2gpu.sh`, `serve/nginx.conf`, `serve/nginx_c1.conf`, `serve/nginx_c2.conf`, `loadgen/run_loadgen.py`, `run_all_remote.sh`, `RUNBOOK.md`\n\nซ้อมแบบย่อบน CPU ผ่าน: `request_id` ตรงกับ `nginx_access.log` ครบ 64,851 คำขอ และ Failover ที่ผู้ใช้ 64 คนไม่มี error (รอบโหลดสูงนี้ใช้ YOLO จำลอง) **ยังไม่ได้รันบน GPU จริง** และยังไม่ได้วัดเต็มขั้นละ 70 วินาที ตัวเลขความเร็วจากการซ้อมจึงใช้รายงานไม่ได้",
+   "started": "2026-12-23T18:45:38+07:00",
+   "account": "yolo2",
+   "model": "opus",
+   "effort": "xhigh",
+   "out": "/workspace/.agent-team/trackA-20261223-172450/out/B08.md",
+   "duration_s": 187.8,
+   "review": null
+  },
+  "B09": {
+   "status": "bad_output",
+   "spec": "any",
+   "kind": null,
+   "type": "review",
+   "pinned": false,
+   "difficulty": 3,
+   "spec_node": {
+    "id": "B09",
+    "depends_on": [
+     "B05",
+     "B06"
+    ],
+    "difficulty": 3,
+    "cwd": "/workspace/plans/trackA/app",
+    "timeout": 2400,
+    "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B09 (1 ใน 14 บล็อก): Review โค้ดเว็บและกติกา (ตรวจค่าขอบ · race)\nรายละเอียดงาน: อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/test/CODE-REVIEW.md (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): ผู้ตรวจ (Codex) ตรวจ rules.js และ dispatcher เทียบ REQUIREMENTS/DESIGN แล้วแก้จน APPROVED; บันทึกข้อพบและผลแก้ใน CODE-REVIEW.md\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/app/web/package.json (ผลของ B05: เว็บ Next.js + PostgreSQL Outbox + Dispatcher + auth/RBAC + หน้าเว็บ)\n- /workspace/plans/trackA/app/hw/app/docker-compose.yml (ผลของ B06: mock-ai ×2 + NGINX least_conn/failover + docker-compose)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/test/CODE-REVIEW.md\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+    "type": "review",
+    "worker": "yolo",
+    "reviewer": "yolo",
+    "criteria": "ผู้ตรวจ (Codex) ตรวจ rules.js และ dispatcher เทียบ REQUIREMENTS/DESIGN แล้วแก้จน APPROVED; บันทึกข้อพบและผลแก้ใน CODE-REVIEW.md · ไฟล์ /workspace/plans/trackA/app/hw/test/CODE-REVIEW.md มีอยู่จริงและตรงโจทย์ (เปิดไฟล์ตรวจเอง)",
+    "max_rounds": 2,
+    "review_difficulty": 3,
+    "account": "any",
+    "board": true
+   },
+   "depends_on": [
+    "B05",
+    "B06"
+   ],
+   "error": "ไม่ได้ APPROVED ภายใน max_rounds=2",
+   "ended": "2026-12-23T21:17:06+07:00",
+   "value": "อัปเดต `/workspace/plans/trackA/app/hw/test/CODE-REVIEW.md` เป็นรอบ 30 แล้ว แต่ **B09 ยังไม่ผ่านเกณฑ์เสร็จ (ยังไม่ APPROVED)** เพราะข้อแก้ไขทั้ง 5 ข้อของผู้ตรวจยังไม่มีข้อใดเสร็จ ข้อ 1–3 เป็นไฟล์นอกสิทธิ์ของ B09 ส่วนข้อ 4–5 ต้องรอสามข้อนั้น และตอนนี้ไม่มีบัญชี Codex ที่ใช้ตรวจได้\n\n`rules.js` ไม่พบข้อผิด ส่วน CR-01, 02, 04, 08, 09 ยังอยู่ในโค้ดจริง · `git apply --check` ผ่านทั้ง 3 ไฟล์ และ unit test ของไฟล์จริงผ่าน 35/35 แต่ไม่ครอบคลุมข้อพบเหล่านี้ · รอบนี้ไม่ได้ทดสอบบน PostgreSQL หรือผ่านเว็บ",
+   "started": "2026-12-23T21:14:23+07:00",
+   "account": "yolo2",
+   "model": "opus",
+   "effort": "high",
+   "rounds": 2,
+   "out": "/workspace/.agent-team/trackA-20261223-172450/out/B09.md",
+   "duration_s": 162.5,
+   "review": null
+  },
+  "B10": {
+   "status": "ok",
+   "spec": "cyolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 3,
+   "spec_node": {
+    "id": "B10",
+    "depends_on": [
+     "B05"
+    ],
+    "difficulty": 3,
+    "cwd": "/workspace/plans/trackA/app",
+    "timeout": 600,
+    "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B10 (1 ใน 14 บล็อก): Test Charter + สำรวจเว็บ + Test Plan ≥30 TC\nรายละเอียดงาน: งานขั้น D1–D2 · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/test/TEST-PLAN.md (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): CHARTERS.md ≥4 ใบ · EXPLORATION.md · TEST-PLAN.md ≥30 TC รหัส TC-… ครอบทุก FR/BR + TC ขั้นต่ำของไฟล์โจทย์ + Exit Criteria ตัวเลข\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/app/web/package.json (ผลของ B05: เว็บ Next.js + PostgreSQL Outbox + Dispatcher + auth/RBAC + หน้าเว็บ)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/test/TEST-PLAN.md\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+    "account": "cyolo",
+    "type": "task",
+    "board": true
+   },
+   "depends_on": [
+    "B05"
+   ],
+   "planned": "cyolo1",
+   "error": "",
+   "ended": "2026-12-23T18:07:09+07:00",
+   "value": "เขียน `hw/test/TEST-PLAN.md` แล้ว ผ่าน D2 ครบ 50 TC ครอบคลุมทุก FR/BR และ Exit Criteria พร้อมสำรวจจริง 5 Charter",
+   "started": "2026-12-23T17:59:31+07:00",
+   "account": "cyolo1",
+   "model": "gpt-6.3-astra",
+   "effort": "high",
+   "out": "/workspace/.agent-team/trackA-20261223-172450/out/B10.md",
+   "duration_s": 458.1,
+   "review": null
+  },
+  "B11": {
+   "status": "ok",
+   "spec": "any",
+   "kind": null,
+   "type": "review",
+   "pinned": false,
+   "difficulty": 2,
+   "spec_node": {
+    "id": "B11",
+    "depends_on": [
+     "B10"
+    ],
+    "difficulty": 2,
+    "cwd": "/workspace/plans/trackA/app",
+    "timeout": 600,
+    "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B11 (1 ใน 14 บล็อก): ตรวจไขว้ Test Plan โดย CLI อีกค่าย\nรายละเอียดงาน: อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/test/PLAN-REVIEW.md (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): PLAN-REVIEW.md ระบุผู้ตรวจ/CLI ที่ต่างค่ายจากผู้เขียน Test Plan และข้อรุนแรงสูงทุกข้อมีผลแก้\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/test/TEST-PLAN.md (ผลของ B10: Test Charter + สำรวจเว็บ + Test Plan ≥30 TC)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/test/PLAN-REVIEW.md\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+    "type": "review",
+    "worker": "cyolo",
+    "reviewer": "yolo",
+    "criteria": "PLAN-REVIEW.md ระบุผู้ตรวจ/CLI ที่ต่างค่ายจากผู้เขียน Test Plan และข้อรุนแรงสูงทุกข้อมีผลแก้ · ไฟล์ /workspace/plans/trackA/app/hw/test/PLAN-REVIEW.md มีอยู่จริงและตรงโจทย์ (เปิดไฟล์ตรวจเอง)",
+    "max_rounds": 2,
+    "review_difficulty": 2,
+    "account": "any",
+    "board": true
+   },
+   "depends_on": [
+    "B10"
+   ],
+   "error": "",
+   "ended": "2026-12-23T18:11:56+07:00",
+   "value": "แก้ไข `hw/test/PLAN-REVIEW.md` รอบ 2 แล้ว — ผ่านเกณฑ์ B11 ไม่มีข้อรุนแรงสูงค้างใน Test Plan",
+   "started": "2026-12-23T18:07:09+07:00",
+   "account": "yolo1",
+   "model": "sonnet",
+   "effort": "medium",
+   "rounds": 2,
+   "out": "/workspace/.agent-team/trackA-20261223-172450/out/B11.md",
+   "duration_s": 286.3,
+   "review": "APPROVED รอบ 2 โดย yolo1"
+  },
+  "B12": {
+   "status": "ok",
+   "spec": "cyolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 3,
+   "spec_node": {
+    "id": "B12",
+    "depends_on": [
+     "B05",
+     "B11"
+    ],
+    "difficulty": 3,
+    "cwd": "/workspace/plans/trackA/app",
+    "timeout": 2400,
+    "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B12 (1 ใน 14 บล็อก): Playwright e2e ทุก TC + GIF + TEST-REPORT\nรายละเอียดงาน: ทำใน hw/test/e2e; ใช้ docker compose ของ B06 · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/test/TEST-REPORT.md (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): hw/test/e2e รันผ่านบนเว็บโหมดจำลอง · TEST-REPORT.md ผลรายข้อทุก TC · hw/evidence/gif/TC-*.gif ต่อ TC ตามเพดานขนาด\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/test/CODE-REVIEW.md (ผลของ B09: Review โค้ดเว็บและกติกา (ตรวจค่าขอบ · race))\n- /workspace/plans/trackA/app/hw/test/PLAN-REVIEW.md (ผลของ B11: ตรวจไขว้ Test Plan โดย CLI อีกค่าย)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/test/TEST-REPORT.md\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+    "account": "yolo",
+    "type": "task",
+    "board": true
+   },
+   "depends_on": [
+    "B05",
+    "B11"
+   ],
+   "planned": null,
+   "error": "",
+   "ended": "2026-12-23T21:28:14+07:00",
+   "value": "เขียน `/workspace/plans/trackA/app/hw/test/TEST-REPORT.md` แล้ว มีผลครบ 50 TC พร้อมชุดทดสอบใน `hw/test/e2e` และ GIF 50 ไฟล์ใน `hw/evidence/gif` ที่ไม่เกินเพดานขนาดทุกไฟล์\n**เกณฑ์เสร็จยังไม่ผ่านครบ:** e2e บนเว็บโหมดจำลองผ่าน 49/50 ข้อ เหลือ TC-BOOT-1 ที่ไม่ผ่าน เพราะยังไม่มี `hw/app/.env.example` และป้ายบนเว็บขึ้น `commit unknown` ทั้งสองอย่างอยู่นอกขอบเขตที่ B12 แก้ได้",
+   "note": "depends_on แก้โดยผู้ใช้ 2026-12-23: ตัด B09 ออก เพราะ B09 ไม่ APPROVED ภายใน max_rounds ซ้ำหลายรอบ",
+   "started": "2026-12-23T21:14:23+07:00",
+   "account": "yolo1",
+   "model": "opus",
+   "effort": "high",
+   "out": "/workspace/.agent-team/trackA-20261223-172450/out/B12.md",
+   "duration_s": 830.9,
+   "review": null
+  },
+  "B13": {
+   "status": "ok",
+   "spec": "yolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 2,
+   "spec_node": {
+    "id": "B13",
+    "depends_on": [
+     "B12"
+    ],
+    "difficulty": 2,
+    "cwd": "/workspace/plans/trackA/app",
+    "timeout": 2400,
+    "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B13 (1 ใน 14 บล็อก): Bug-hunt BUG_MODE=1 (ไม่เปิด BUGS-SECRET)\nรายละเอียดงาน: อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/test/BUG-HUNT.md (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): รันชุดทดสอบกับเว็บ BUG_MODE=1 โดยไม่อ่าน BUGS-SECRET.md แล้วสรุปจับได้กี่ข้อจาก 3 · ผลอยู่ใน hw/test/evidence/bughunt/\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/test/TEST-REPORT.md (ผลของ B12: Playwright e2e ทุก TC + GIF + TEST-REPORT)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/test/BUG-HUNT.md\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+    "account": "yolo",
+    "type": "task",
+    "board": true
+   },
+   "depends_on": [
+    "B12"
+   ],
+   "planned": "yolo1",
+   "error": "",
+   "ended": "2026-12-23T21:35:02+07:00",
+   "value": "เขียน `/workspace/plans/trackA/app/hw/test/BUG-HUNT.md` แล้ว (หลักฐานอยู่ใน `hw/test/evidence/bughunt/`) ผ่านเกณฑ์เสร็จ: จับได้ 3/3 (R1, R2, R3) โดยไม่เปิด BUGS-SECRET แต่ไม่ blind เต็มรูป เพราะเห็นคำใบ้ R3 บนกระดานกลางก่อนรัน และยังไม่มีเฉลยให้เทียบ",
+   "started": "2026-12-23T21:28:15+07:00",
+   "account": "yolo1",
+   "model": "sonnet",
+   "effort": "medium",
+   "out": "/workspace/.agent-team/trackA-20261223-172450/out/B13.md",
+   "duration_s": 406.7,
+   "review": null
+  },
+  "B14": {
+   "status": "ok",
+   "spec": "cyolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 3,
+   "spec_node": {
+    "id": "B14",
+    "depends_on": [
+     "B08",
+     "B13"
+    ],
+    "difficulty": 3,
+    "cwd": "/workspace/plans/trackA/app",
+    "timeout": 2400,
+    "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B14 (1 ใน 14 บล็อก): รวม + ซ้อมทั้งระบบ + README + DELIVERY ร่าง\nรายละเอียดงาน: อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/DELIVERY.md (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): docker compose build/up ผ่าน · smoke test ผ่าน · hw/README.md · hw/DELIVERY.md (ร่าง: ตาราง US→Req→TC→ผล, ข้อสรุป) เขียนตามผลจริงเท่านั้น\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/app/ai/serve/serve.py (ผลของ B08: Serving: FastAPI micro-batching ต่อ GPU + NGINX 2 กลุ่ม + loadgen + runbook)\n- /workspace/plans/trackA/app/hw/test/BUG-HUNT.md (ผลของ B13: Bug-hunt BUG_MODE=1 (ไม่เปิด BUGS-SECRET))\nบล็อกนี้เป็นบล็อกรวมระบบ/ทดสอบสุดท้าย (รันคนเดียว) แก้ไฟล์ของบล็อกอื่นได้เท่าที่จำเป็นเพื่อรวมและทดสอบ\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+    "account": "yolo",
+    "type": "task",
+    "board": true
+   },
+   "depends_on": [
+    "B08",
+    "B13"
+   ],
+   "planned": null,
+   "error": "",
+   "ended": "2026-12-23T21:51:08+07:00",
+   "value": "เขียน `hw/DELIVERY.md` (ร่าง) และ `hw/README.md` แล้ว **ผ่านเกณฑ์เสร็จของ B14**: compose build/up ผ่านโดยใช้ cache ของ `npm ci` และ smoke test ผ่าน 4/4 จาก clone ชั่วคราวที่มี commit\nข้อสรุปใน DELIVERY คือ **ยังส่งมอบทั้งระบบไม่ได้**: Playwright ผ่าน 49/50 (ตก TC-BOOT-1 เพราะโฟลเดอร์งานจริงยังไม่มี Git commit) และยังไม่มีผลเทรนหรือผลวัดบน GPU จริง",
+   "started": "2026-12-23T21:35:02+07:00",
+   "account": "yolo1",
+   "model": "opus",
+   "effort": "high",
+   "out": "/workspace/.agent-team/trackA-20261223-172450/out/B14.md",
+   "duration_s": 965.6,
+   "review": null
+  }
+ },
+ "accounts": {
+  "yolo1": {
+   "check": "ready",
+   "check_detail": "ตอบ OK ใน 2.1s",
+   "role": "ลูกทีม",
+   "stopped": false,
+   "quota": {
+    "account": "yolo1",
+    "as_of": "2026-12-23T21:14:20+07:00",
+    "source": "/usage",
+    "session_pct": 52,
+    "session_resets": "",
+    "week_pct": 34,
+    "week_resets": ""
+   },
+   "unusable": null,
+   "stop_reason": null
+  },
+  "yolo2": {
+   "check": "ready",
+   "check_detail": "ตอบ OK ใน 2.1s",
+   "role": "ลูกทีม",
+   "stopped": false,
+   "quota": {
+    "account": "yolo2",
+    "as_of": "2026-12-23T21:14:21+07:00",
+    "source": "/usage",
+    "session_pct": 52,
+    "session_resets": "",
+    "week_pct": 34,
+    "week_resets": ""
+   },
+   "unusable": null,
+   "stop_reason": null
+  },
+  "yolo3": {
+   "check": "not_logged_in",
+   "check_detail": "auth status: loggedIn false",
+   "role": "ลูกทีม",
+   "stopped": false,
+   "unusable": "ไม่ได้ล็อกอิน",
+   "stop_reason": null
+  },
+  "yolo4": {
+   "check": "not_logged_in",
+   "check_detail": "auth status: loggedIn false",
+   "role": "ลูกทีม",
+   "stopped": false,
+   "unusable": "ไม่ได้ล็อกอิน",
+   "stop_reason": null
+  },
+  "yolo5": {
+   "check": "not_logged_in",
+   "check_detail": "auth status: loggedIn false",
+   "role": "ลูกทีม",
+   "stopped": false,
+   "unusable": "ไม่ได้ล็อกอิน",
+   "stop_reason": null
+  },
+  "cyolo1": {
+   "check": "limit",
+   "check_detail": "You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage…",
+   "role": "ลูกทีม",
+   "stopped": false,
+   "quota": {
+    "account": "cyolo1",
+    "source": "sessions rollout",
+    "as_of": null,
+    "note": "ไม่มีข้อมูล (ยังไม่มี rollout ที่ไม่ใช่ ephemeral) ใช้ quota --refresh"
+   },
+   "unusable": "โควตาหมด",
+   "stop_reason": null
+  },
+  "cyolo2": {
+   "check": "not_logged_in",
+   "check_detail": "Not logged in",
+   "role": "ลูกทีม",
+   "stopped": false,
+   "unusable": "ไม่ได้ล็อกอิน",
+   "stop_reason": null
+  },
+  "cyolo3": {
+   "check": "not_logged_in",
+   "check_detail": "Not logged in",
+   "role": "ลูกทีม",
+   "stopped": false,
+   "unusable": "ไม่ได้ล็อกอิน",
+   "stop_reason": null
+  },
+  "cyolo4": {
+   "check": "not_logged_in",
+   "check_detail": "Not logged in",
+   "role": "ลูกทีม",
+   "stopped": false,
+   "unusable": "ไม่ได้ล็อกอิน",
+   "stop_reason": null
+  },
+  "cyolo5": {
+   "check": "not_logged_in",
+   "check_detail": "Not logged in",
+   "role": "ลูกทีม",
+   "stopped": false,
+   "unusable": "ไม่ได้ล็อกอิน",
+   "stop_reason": null
+  }
+ },
+ "running": [],
+ "switches": [
+  {
+   "node": "B13",
+   "from": "yolo2",
+   "to": "yolo1",
+   "reason": "บัญชี yolo2 หยุดรับงาน: โควตา 80% ≥ เกณฑ์ 80%",
+   "ts": "2026-12-23T19:30:01+07:00"
+  },
+  {
+   "node": "B09#r1",
+   "from": "cyolo1",
+   "to": null,
+   "reason": "cyolo1 ล้มเพราะ limit",
+   "ts": "2026-12-23T19:30:38+07:00"
+  },
+  {
+   "node": "B09#w2",
+   "from": "yolo3",
+   "to": "yolo4",
+   "reason": "yolo3 ล้มเพราะ not_logged_in",
+   "ts": "2026-12-23T20:54:34+07:00"
+  },
+  {
+   "node": "B09#w2",
+   "from": "yolo4",
+   "to": "yolo5",
+   "reason": "yolo4 ล้มเพราะ not_logged_in",
+   "ts": "2026-12-23T20:54:35+07:00"
+  },
+  {
+   "node": "B09#w2",
+   "from": "yolo5",
+   "to": "yolo2",
+   "reason": "yolo5 ล้มเพราะ not_logged_in",
+   "ts": "2026-12-23T20:54:35+07:00"
+  }
+ ],
+ "lead_history": [],
+ "events": [
+  {
+   "account": "yolo2",
+   "reason": "โควตา 80% ≥ เกณฑ์ 80%",
+   "ts": "2026-12-23T19:30:01+07:00",
+   "event": "worker_stop"
+  },
+  {
+   "node": "B13",
+   "to": "yolo1",
+   "reason": "บัญชี yolo2 หยุดรับงาน: โควตา 80% ≥ เกณฑ์ 80%",
+   "from": "yolo2",
+   "ts": "2026-12-23T19:30:01+07:00",
+   "event": "worker_switch"
+  },
+  {
+   "node": "B09#r1",
+   "to": null,
+   "reason": "cyolo1 ล้มเพราะ limit",
+   "from": "cyolo1",
+   "ts": "2026-12-23T19:30:38+07:00",
+   "event": "worker_switch"
+  },
+  {
+   "node": "B09#w2",
+   "to": "yolo4",
+   "reason": "yolo3 ล้มเพราะ not_logged_in",
+   "from": "yolo3",
+   "ts": "2026-12-23T20:54:34+07:00",
+   "event": "worker_switch"
+  },
+  {
+   "node": "B09#w2",
+   "to": "yolo5",
+   "reason": "yolo4 ล้มเพราะ not_logged_in",
+   "from": "yolo4",
+   "ts": "2026-12-23T20:54:35+07:00",
+   "event": "worker_switch"
+  },
+  {
+   "node": "B09#w2",
+   "to": "yolo2",
+   "reason": "yolo5 ล้มเพราะ not_logged_in",
+   "from": "yolo5",
+   "ts": "2026-12-23T20:54:35+07:00",
+   "event": "worker_switch"
+  }
+ ],
+ "leader": {},
+ "final": null,
+ "pool": [
+  "yolo1",
+  "yolo2",
+  "yolo3",
+  "yolo4",
+  "yolo5",
+  "cyolo1",
+  "cyolo2",
+  "cyolo3",
+  "cyolo4",
+  "cyolo5"
+ ]
+}

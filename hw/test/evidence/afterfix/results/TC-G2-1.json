@@ -1,0 +1,138 @@
+{
+ "id": "TC-G2-1",
+ "result": "PASS",
+ "started": "2026-12-23T15:02:54.010Z",
+ "seconds": 5.914,
+ "stamp": "hw-40a-jfk4by · AI_MODE=mock · commit unknown · 2026-12-23T15:02:59.353Z",
+ "input": "JPG 5,242,879 · 5,242,880 · 29 รูปเล็ก + 5,242,881 ไบต์",
+ "expected": "สองขนาดแรกรับและ OK · ชุดที่สามปฏิเสธทั้ง 30 G2_FILE_SIZE",
+ "error": null,
+ "checks": [
+  {
+   "name": "ขนาดไฟล์ 5242879",
+   "expected": 5242879,
+   "actual": 5242879,
+   "ok": true
+  },
+  {
+   "name": "5242879 ไบต์: HTTP",
+   "expected": 201,
+   "actual": 201,
+   "ok": true
+  },
+  {
+   "name": "5242879 ไบต์: จำนวนที่รับ",
+   "expected": 1,
+   "actual": 1,
+   "ok": true
+  },
+  {
+   "name": "5242879 ไบต์: OK ครบ",
+   "expected": 1,
+   "actual": 1,
+   "ok": true
+  },
+  {
+   "name": "5242879 ไบต์: data-urgent=false",
+   "expected": 1,
+   "actual": 1,
+   "ok": true
+  },
+  {
+   "name": "5242879 ไบต์: ชื่อครบ",
+   "expected": [
+    "p5_nh0_nm0_nv0_5242879.jpg"
+   ],
+   "actual": [
+    "p5_nh0_nm0_nv0_5242879.jpg"
+   ],
+   "ok": true
+  },
+  {
+   "name": "ขนาดไฟล์ 5242880",
+   "expected": 5242880,
+   "actual": 5242880,
+   "ok": true
+  },
+  {
+   "name": "5242880 ไบต์: HTTP",
+   "expected": 201,
+   "actual": 201,
+   "ok": true
+  },
+  {
+   "name": "5242880 ไบต์: จำนวนที่รับ",
+   "expected": 1,
+   "actual": 1,
+   "ok": true
+  },
+  {
+   "name": "5242880 ไบต์: OK ครบ",
+   "expected": 1,
+   "actual": 1,
+   "ok": true
+  },
+  {
+   "name": "5242880 ไบต์: data-urgent=false",
+   "expected": 1,
+   "actual": 1,
+   "ok": true
+  },
+  {
+   "name": "5242880 ไบต์: ชื่อครบ",
+   "expected": [
+    "p5_nh0_nm0_nv0_5242880.jpg"
+   ],
+   "actual": [
+    "p5_nh0_nm0_nv0_5242880.jpg"
+   ],
+   "ok": true
+  },
+  {
+   "name": "ขนาดไฟล์ 5242881",
+   "expected": 5242881,
+   "actual": 5242881,
+   "ok": true
+  },
+  {
+   "name": "29 + 5242881 ไบต์: HTTP และรหัส",
+   "expected": [
+    400,
+    "G2_FILE_SIZE"
+   ],
+   "actual": [
+    400,
+    "G2_FILE_SIZE"
+   ],
+   "ok": true
+  },
+  {
+   "name": "29 + 5242881 ไบต์: มีข้อความใน submit-error",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "name": "29 + 5242881 ไบต์: แถวใน batches, items, blobs",
+   "expected": {
+    "batches": 0,
+    "items": 0,
+    "blobs": 0,
+    "overrides": 0
+   },
+   "actual": {
+    "batches": 0,
+    "items": 0,
+    "blobs": 0,
+    "overrides": 0
+   },
+   "ok": true
+  },
+  {
+   "name": "29 + 5242881 ไบต์: แถวในหน้าผล",
+   "expected": 0,
+   "actual": 0,
+   "ok": true
+  }
+ ]
+}

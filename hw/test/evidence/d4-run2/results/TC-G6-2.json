@@ -1,0 +1,212 @@
+{
+ "id": "TC-G6-2",
+ "result": "PASS",
+ "started": "2026-12-23T14:18:19.556Z",
+ "seconds": 11.487,
+ "stamp": "hw-40a-jfk4by · AI_MODE=mock · commit unknown · 2026-12-23T14:18:30.530Z",
+ "input": "Q=199 ส่ง 2 · Q=200 ส่ง 7,8,9,15,16,17,23,24,25,30",
+ "expected": "429 ทุกครั้ง · รอ 60 · แล้ว 60,60,120,120,120,180,180,180,240,240",
+ "error": null,
+ "checks": [
+  {
+   "name": "Q=199 n=2",
+   "expected": [
+    429,
+    "G6_QUEUE_FULL",
+    "60",
+    60
+   ],
+   "actual": [
+    429,
+    "G6_QUEUE_FULL",
+    "60",
+    60
+   ],
+   "ok": true
+  },
+  {
+   "name": "Q คง 199",
+   "expected": 199,
+   "actual": 199,
+   "ok": true
+  },
+  {
+   "name": "เติมอีก 1",
+   "expected": 201,
+   "actual": 201,
+   "ok": true
+  },
+  {
+   "name": "Q=200 n=7",
+   "expected": [
+    429,
+    "G6_QUEUE_FULL",
+    "60",
+    60
+   ],
+   "actual": [
+    429,
+    "G6_QUEUE_FULL",
+    "60",
+    60
+   ],
+   "ok": true
+  },
+  {
+   "name": "Q=200 n=8",
+   "expected": [
+    429,
+    "G6_QUEUE_FULL",
+    "60",
+    60
+   ],
+   "actual": [
+    429,
+    "G6_QUEUE_FULL",
+    "60",
+    60
+   ],
+   "ok": true
+  },
+  {
+   "name": "Q=200 n=9",
+   "expected": [
+    429,
+    "G6_QUEUE_FULL",
+    "120",
+    120
+   ],
+   "actual": [
+    429,
+    "G6_QUEUE_FULL",
+    "120",
+    120
+   ],
+   "ok": true
+  },
+  {
+   "name": "Q=200 n=15",
+   "expected": [
+    429,
+    "G6_QUEUE_FULL",
+    "120",
+    120
+   ],
+   "actual": [
+    429,
+    "G6_QUEUE_FULL",
+    "120",
+    120
+   ],
+   "ok": true
+  },
+  {
+   "name": "Q=200 n=16",
+   "expected": [
+    429,
+    "G6_QUEUE_FULL",
+    "120",
+    120
+   ],
+   "actual": [
+    429,
+    "G6_QUEUE_FULL",
+    "120",
+    120
+   ],
+   "ok": true
+  },
+  {
+   "name": "Q=200 n=17",
+   "expected": [
+    429,
+    "G6_QUEUE_FULL",
+    "180",
+    180
+   ],
+   "actual": [
+    429,
+    "G6_QUEUE_FULL",
+    "180",
+    180
+   ],
+   "ok": true
+  },
+  {
+   "name": "Q=200 n=23",
+   "expected": [
+    429,
+    "G6_QUEUE_FULL",
+    "180",
+    180
+   ],
+   "actual": [
+    429,
+    "G6_QUEUE_FULL",
+    "180",
+    180
+   ],
+   "ok": true
+  },
+  {
+   "name": "Q=200 n=24",
+   "expected": [
+    429,
+    "G6_QUEUE_FULL",
+    "180",
+    180
+   ],
+   "actual": [
+    429,
+    "G6_QUEUE_FULL",
+    "180",
+    180
+   ],
+   "ok": true
+  },
+  {
+   "name": "Q=200 n=25",
+   "expected": [
+    429,
+    "G6_QUEUE_FULL",
+    "240",
+    240
+   ],
+   "actual": [
+    429,
+    "G6_QUEUE_FULL",
+    "240",
+    240
+   ],
+   "ok": true
+  },
+  {
+   "name": "Q=200 n=30",
+   "expected": [
+    429,
+    "G6_QUEUE_FULL",
+    "240",
+    240
+   ],
+   "actual": [
+    429,
+    "G6_QUEUE_FULL",
+    "240",
+    240
+   ],
+   "ok": true
+  },
+  {
+   "name": "Q คง 200",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "จำนวนแถว",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+npm notice run npx
+npm notice run 'playwright' test tests/2-access.spec.mjs --output /tmp/hw40fix/tr-2
+
+Running 9 tests using 1 worker
+
+  ✘  1 lib/fixture.mjs:218:3 › TC-BOOT-1 (5.7s)
+  ✓  2 lib/fixture.mjs:218:3 › TC-AUTH-1 (8.2s)
+  ✓  3 lib/fixture.mjs:218:3 › TC-RBAC-1 (5.2s)
+  ✓  4 lib/fixture.mjs:218:3 › TC-RBAC-2 (11.1s)
+  ✓  5 lib/fixture.mjs:218:3 › TC-API-1 (6.1s)
+  ✓  6 lib/fixture.mjs:218:3 › TC-G1-1 (12.6s)
+  ✓  7 lib/fixture.mjs:218:3 › TC-G2-1 (5.9s)
+  ✓  8 lib/fixture.mjs:218:3 › TC-G2-2 (5.3s)
+  ✓  9 lib/fixture.mjs:218:3 › TC-G3-1 (9.7s)
+
+
+  1) lib/fixture.mjs:218:3 › TC-BOOT-1 ─────────────────────────────────────────────────────────────
+
+    Error: TC-BOOT-1: /login: commit expected "ไม่มี git HEAD" got "unknown" | /submit: commit expected "ไม่มี git HEAD" got "unknown" | /results: commit expected "ไม่มี git HEAD" got "unknown" | /report: commit expected "ไม่มี git HEAD" got "unknown" | /telemetry: commit expected "ไม่มี git HEAD" got "unknown"
+
+      246 |     }, null, 1));
+      247 |     for (const ctx of c.sessions.values()) await ctx.close();
+    > 248 |     if (!pass) throw new Error(error ?? `${id}: ${c.checks.filter(k => !k.ok).map(k => `${k.name} expected ${JSON.stringify(k.expected)} got ${JSON.stringify(k.actual)}`).join(' | ').slice(0, 1500)}`);
+          |                      ^
+      249 |   });
+      250 | }
+      251 | export const pad = n => String(n).padStart(2, '0');
+        at /tmp/hw40fix/app/hw/test/e2e/lib/fixture.mjs:248:22
+
+    Error Context: ../../../../tr-2/2-access-TC-BOOT-1/error-context.md
+
+  1 failed
+    lib/fixture.mjs:218:3 › TC-BOOT-1 ──────────────────────────────────────────────────────────────
+  8 passed (1.2m)

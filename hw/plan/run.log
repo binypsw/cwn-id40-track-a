@@ -1,0 +1,566 @@
+▶ run trackA-20261223-172450 · run directory /workspace/.agent-team/trackA-20261223-172450
+· บัญชีที่อนุญาต: yolo1, yolo2, yolo3, yolo4, yolo5, cyolo1, cyolo2, cyolo3, cyolo4, cyolo5
+· ตรวจความพร้อมด้วยการเรียกจริง: yolo1, yolo2, yolo3, yolo4, yolo5, cyolo1, cyolo2, cyolo3, cyolo4, cyolo5
+· ข้ามบัญชีที่ใช้ไม่ได้: yolo3=ไม่ได้ล็อกอิน, yolo4=ไม่ได้ล็อกอิน, yolo5=ไม่ได้ล็อกอิน, cyolo2=ไม่ได้ล็อกอิน, cyolo3=ไม่ได้ล็อกอิน, cyolo4=ไม่ได้ล็อกอิน, cyolo5=ไม่ได้ล็อกอิน
+· แผน: B01→yolo1, B02→yolo2, B03→cyolo1, B04→cyolo1, B06→cyolo1, B07→yolo1, B05→yolo2, B08→yolo1, B09→yolo/cyolo, B10→cyolo1, B11→cyolo/yolo, B12→cyolo1, B13→yolo2, B14→cyolo1
+▶ B01 → yolo1 (opus/high)
+✔ B01 ← yolo1 282.3s in=30 out=36250 
+▶ B02 → yolo2 (opus/high)
+✘ B02 ← yolo2 600.9s in=62 out=361 (timeout: timeout after 600s)
+✘ B02: timeout after 600s
+⛔ B04 ถูกบล็อกเพราะ B02
+⛔ B03 ถูกบล็อกเพราะ B02
+⛔ B06 ถูกบล็อกเพราะ B02
+⛔ B07 ถูกบล็อกเพราะ B02
+⛔ B05 ถูกบล็อกเพราะ B03,B04
+⛔ B09 ถูกบล็อกเพราะ B06
+⛔ B08 ถูกบล็อกเพราะ B07
+⛔ B14 ถูกบล็อกเพราะ B08
+⛔ B12 ถูกบล็อกเพราะ B09
+⛔ B10 ถูกบล็อกเพราะ B05
+⛔ B11 ถูกบล็อกเพราะ B10
+⛔ B13 ถูกบล็อกเพราะ B12
+
+## สรุป run trackA-20261223-172450
+run directory: /workspace/.agent-team/trackA-20261223-172450
+
+| งาน | บัญชี | รุ่น/effort | เวลา s | input tokens | output tokens | สถานะ |
+|---|---|---|---|---|---|---|
+| B01 | yolo1 | opus/high | 282.3 | 30 | 36250 | ok |
+| B02 | yolo2 | opus/high | 600.9 | 62 | 361 | failed: timeout after 600s |
+| B03 | cyolo1 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B02 ล้ม/ไม่ผ่าน จึงไม่รัน |
+| B04 | cyolo1 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B02 ล้ม/ไม่ผ่าน จึงไม่รัน |
+| B06 | cyolo1 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B02 ล้ม/ไม่ผ่าน จึงไม่รัน |
+| B07 | yolo1 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B02 ล้ม/ไม่ผ่าน จึงไม่รัน |
+| B05 | yolo2 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B03,B04 ล้ม/ไม่ผ่าน จึงไม่รัน |
+| B08 | yolo1 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B07 ล้ม/ไม่ผ่าน จึงไม่รัน |
+| B09 | - | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B06 ล้ม/ไม่ผ่าน จึงไม่รัน |
+| B10 | cyolo1 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B05 ล้ม/ไม่ผ่าน จึงไม่รัน |
+| B11 | - | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B10 ล้ม/ไม่ผ่าน จึงไม่รัน |
+| B12 | cyolo1 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B09 ล้ม/ไม่ผ่าน จึงไม่รัน |
+| B13 | yolo2 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B12 ล้ม/ไม่ผ่าน จึงไม่รัน |
+| B14 | cyolo1 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B08 ล้ม/ไม่ผ่าน จึงไม่รัน |
+
+โควตาของบัญชีที่ใช้:
+| บัญชี | โควตาล่าสุด |
+|---|---|
+| yolo1 | session 17% · week 21% (ข้อมูล 2026-12-23 17:29) |
+| yolo2 | session 25% · week 22% (ข้อมูล 2026-12-23 17:39) |
+▶ resume trackA-20261223-172450: รันใหม่เฉพาะ B02, B03, B04, B06, B07, B05, B08, B09, B10, B11, B12, B13, B14 (งานที่สำเร็จแล้วไม่รันซ้ำ)
+· ตรวจความพร้อมด้วยการเรียกจริง: yolo1, yolo2, yolo3, yolo4, yolo5, cyolo1, cyolo2, cyolo3, cyolo4, cyolo5
+▶ B02 → yolo1 (opus/high)
+✔ B02 ← yolo1 111.4s in=18 out=13368 
+▶ B04 → cyolo1 (gpt-6.3-astra/high)
+▶ B03 → cyolo1 (gpt-6.3-astra/medium)
+▶ B06 → cyolo1 (gpt-6.3-astra/medium)
+▶ B07 → yolo2 (opus/xhigh)
+✔ B06 ← cyolo1 177.4s in=1357619 out=4157 
+✔ B03 ← cyolo1 183.8s in=920607 out=7561 
+✔ B04 ← cyolo1 260.9s in=2069753 out=9910 
+▶ B05 → yolo1 (opus/xhigh)
+✘ B07 ← yolo2 600.7s in=118 out=771 (timeout: timeout after 600s)
+✘ B07: timeout after 600s
+⛔ B08 ถูกบล็อกเพราะ B07
+⛔ B14 ถูกบล็อกเพราะ B08
+✔ B05 ← yolo1 466.9s in=20 out=50854 
+▶ B10 → cyolo1 (gpt-6.3-astra/high)
+▶ B09#w1 → yolo1 (opus/high)
+✔ B09#w1 ← yolo1 269.1s in=24 out=25370 
+▶ B09#r1 → cyolo1 (gpt-6.3-astra/high)
+✔ B09#r1 ← cyolo1 164.7s in=1189541 out=5164 
+▶ B09#w2 → yolo2 (opus/high)
+✔ B10 ← cyolo1 457.9s in=2434959 out=16218 
+▶ B11#w1 → cyolo1 (gpt-6.3-astra/medium)
+✔ B11#w1 ← cyolo1 163.5s in=1205083 out=3864 
+▶ B11#r1 → yolo1 (sonnet/medium)
+✔ B11#r1 ← yolo1 33.0s in=14 out=3635 
+▶ B11#w2 → cyolo1 (gpt-6.3-astra/medium)
+✔ B11#w2 ← cyolo1 66.5s in=584355 out=1484 
+▶ B11#r2 → yolo1 (sonnet/medium)
+✔ B11#r2 ← yolo1 22.6s in=8 out=2444 
+✔ B11 APPROVED ในรอบ 2
+✔ B09#w2 ← yolo2 593.0s in=30 out=29131 
+▶ B09#r2 → cyolo1 (gpt-6.3-astra/high)
+✔ B09#r2 ← cyolo1 141.8s in=1148912 out=4765 
+✘ B09: ไม่ได้ APPROVED ภายใน max_rounds=2
+⛔ B12 ถูกบล็อกเพราะ B09
+⛔ B13 ถูกบล็อกเพราะ B12
+
+## สรุป run trackA-20261223-172450
+run directory: /workspace/.agent-team/trackA-20261223-172450
+
+| งาน | บัญชี | รุ่น/effort | เวลา s | input tokens | output tokens | สถานะ |
+|---|---|---|---|---|---|---|
+| B01 | yolo1 | opus/high | 282.3 | 30 | 36250 | ok |
+| B02 | yolo1,yolo2 | opus/high | 111.5 | 80 | 13729 | ok |
+| B03 | cyolo1 | gpt-6.3-astra/medium | 184.0 | 920607 | 7561 | ok |
+| B04 | cyolo1 | gpt-6.3-astra/high | 261.1 | 2069753 | 9910 | ok |
+| B06 | cyolo1 | gpt-6.3-astra/medium | 177.6 | 1357619 | 4157 | ok |
+| B07 | yolo2 | opus/xhigh | 600.9 | 118 | 771 | failed: timeout after 600s |
+| B05 | yolo1 | opus/xhigh | 467.0 | 20 | 50854 | ok |
+| B08 | yolo2 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B07 ล้ม/ไม่ผ่าน จึงไม่รัน |
+| B09 | cyolo1,yolo1,yolo2 | gpt-6.3-astra/high,opus/high | 1169.5 | 2338507 | 64430 | bad_output: ไม่ได้ APPROVED ภายใน max_rounds=2 |
+| B10 | cyolo1 | gpt-6.3-astra/high | 458.1 | 2434959 | 16218 | ok |
+| B11 | cyolo1,yolo1 | gpt-6.3-astra/medium,sonnet/medium | 286.3 | 1789460 | 11427 | ok (APPROVED รอบ 2 โดย yolo1) |
+| B12 | cyolo1 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B09 ล้ม/ไม่ผ่าน จึงไม่รัน |
+| B13 | yolo1 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B12 ล้ม/ไม่ผ่าน จึงไม่รัน |
+| B14 | cyolo1 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B08 ล้ม/ไม่ผ่าน จึงไม่รัน |
+
+โควตาของบัญชีที่ใช้:
+| บัญชี | โควตาล่าสุด |
+|---|---|
+| cyolo1 | ไม่มีข้อมูล (ไม่มีข้อมูล (ยังไม่มี rollout ที่ไม่ใช่ ephemeral) ใช้ quota --refresh) |
+| yolo1 | session 53% · week 25% (ข้อมูล 2026-12-23 18:11) |
+| yolo2 | session 54% · week 25% (ข้อมูล 2026-12-23 18:16) |
+▶ resume trackA-20261223-172450: รันใหม่เฉพาะ B07, B08, B09, B12, B13, B14 (งานที่สำเร็จแล้วไม่รันซ้ำ)
+· ตรวจความพร้อมด้วยการเรียกจริง: yolo1, yolo2, yolo3, yolo4, yolo5, cyolo1, cyolo2, cyolo3, cyolo4, cyolo5
+▶ B07 → yolo1 (opus/xhigh)
+▶ B09#w1 → yolo1 (opus/high)
+✔ B09#w1 ← yolo1 236.2s in=24 out=16153 
+▶ B09#r1 → cyolo1 (gpt-6.3-astra/high)
+✔ B07 ← yolo1 239.7s in=22 out=14350 
+▶ B08 → yolo1 (opus/xhigh)
+✔ B09#r1 ← cyolo1 111.3s in=964088 out=3362 
+Exception in thread Thread-21 (execute_node):
+Exception in thread Thread-19 (execute_node):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+Exception in thread Thread-20 (execute_node):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+    self.run()
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+  File "/root/ai-accounts/.Claude/shared/skills/agent-team/scripts/team.py", line 825, in execute_node
+    self._target(*self._args, **self._kwargs)
+    self._target(*self._args, **self._kwargs)
+  File "/root/ai-accounts/.Claude/shared/skills/agent-team/scripts/team.py", line 825, in execute_node
+  File "/root/ai-accounts/.Claude/shared/skills/agent-team/scripts/team.py", line 825, in execute_node
+    st = load_state(rd)
+    st = load_state(rd)
+         ^^^^^^^^^^^^^^
+  File "/root/ai-accounts/.Claude/shared/skills/agent-team/scripts/team.py", line 76, in load_state
+         ^^^^^^^^^^^^^^
+  File "/root/ai-accounts/.Claude/shared/skills/agent-team/scripts/team.py", line 76, in load_state
+    st = load_state(rd)
+    with open(os.path.join(rd, "state.json"), encoding="utf-8") as f:
+         ^^^^^^^^^^^^^^
+  File "/root/ai-accounts/.Claude/shared/skills/agent-team/scripts/team.py", line 76, in load_state
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    with open(os.path.join(rd, "state.json"), encoding="utf-8") as f:
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/.agent-team/trackA-20261223-172450/state.json'
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/.agent-team/trackA-20261223-172450/state.json'
+    with open(os.path.join(rd, "state.json"), encoding="utf-8") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/.agent-team/trackA-20261223-172450/state.json'
+▶ B09#w2 → yolo2 (opus/high)
+✔ B09#w2 ← yolo2 308.0s in=24 out=13753 
+▶ B09#r2 → cyolo1 (gpt-6.3-astra/high)
+✔ B09#r2 ← cyolo1 126.9s in=1015057 out=3389 
+✘ B09: ไม่ได้ APPROVED ภายใน max_rounds=2
+✘ B08 ← yolo1 600.9s in=82 out=358 (timeout: timeout after 600s)
+✘ B08: timeout after 600s
+
+## สรุป run trackA-20261223-172450
+run directory: /workspace/.agent-team/trackA-20261223-172450
+
+| งาน | บัญชี | รุ่น/effort | เวลา s | input tokens | output tokens | สถานะ |
+|---|---|---|---|---|---|---|
+| B01 | yolo1 | opus/high | 282.3 | 30 | 36250 | ok |
+| B02 | yolo1,yolo2 | opus/high | 111.5 | 80 | 13729 | ok |
+| B03 | cyolo1 | gpt-6.3-astra/medium | 184.0 | 920607 | 7561 | ok |
+| B04 | cyolo1 | gpt-6.3-astra/high | 261.1 | 2069753 | 9910 | ok |
+| B06 | cyolo1 | gpt-6.3-astra/medium | 177.6 | 1357619 | 4157 | ok |
+| B07 | yolo1,yolo2 | opus/xhigh | 239.9 | 140 | 15121 | ok |
+| B05 | yolo1 | opus/xhigh | 467.0 | 20 | 50854 | ok |
+| B08 | yolo1 | opus/xhigh | 601.1 | 82 | 358 | failed: timeout after 600s |
+| B09 | cyolo1,yolo1,yolo2 | gpt-6.3-astra/high,opus/high | 783.3 | 4317700 | 101087 | bad_output: ไม่ได้ APPROVED ภายใน max_rounds=2 |
+| B10 | cyolo1 | gpt-6.3-astra/high | 458.1 | 2434959 | 16218 | ok |
+| B11 | cyolo1,yolo1 | gpt-6.3-astra/medium,sonnet/medium | 286.3 | 1789460 | 11427 | ok (APPROVED รอบ 2 โดย yolo1) |
+| B12 | cyolo1 | - | 0 | 0 | 0 | pending |
+| B13 | yolo2 | - | 0 | 0 | 0 | pending |
+| B14 | cyolo1 | - | 0 | 0 | 0 | pending |
+
+โควตาของบัญชีที่ใช้:
+| บัญชี | โควตาล่าสุด |
+|---|---|
+| cyolo1 | ไม่มีข้อมูล (ไม่มีข้อมูล (ยังไม่มี rollout ที่ไม่ใช่ ephemeral) ใช้ quota --refresh) |
+| yolo1 | session 68% · week 26% (ข้อมูล 2026-12-23 18:34) |
+| yolo2 | session 68% · week 26% (ข้อมูล 2026-12-23 18:33) |
+▶ resume trackA-20261223-172450: รันใหม่เฉพาะ B08, B09, B12, B13, B14 (งานที่สำเร็จแล้วไม่รันซ้ำ)
+· ตรวจความพร้อมด้วยการเรียกจริง: yolo1, yolo2, yolo3, yolo4, yolo5, cyolo1, cyolo2, cyolo3, cyolo4, cyolo5
+▶ B08 → yolo2 (opus/xhigh)
+▶ B09#w1 → yolo1 (opus/high)
+✔ B09#w1 ← yolo1 72.2s in=12 out=7968 
+▶ B09#r1 → cyolo1 (gpt-6.3-astra/high)
+✔ B09#r1 ← cyolo1 109.8s in=888415 out=3311 
+▶ B09#w2 → yolo1 (opus/high)
+✔ B08 ← yolo2 187.5s in=14 out=12307 
+✔ B09#w2 ← yolo1 222.5s in=28 out=12087 
+▶ B09#r2 → cyolo1 (gpt-6.3-astra/high)
+✔ B09#r2 ← cyolo1 171.8s in=1203302 out=2942 
+✘ B09: ไม่ได้ APPROVED ภายใน max_rounds=2
+⛔ B12 ถูกบล็อกเพราะ B09
+⛔ B13 ถูกบล็อกเพราะ B12
+⛔ B14 ถูกบล็อกเพราะ B13
+
+## สรุป run trackA-20261223-172450
+run directory: /workspace/.agent-team/trackA-20261223-172450
+
+| งาน | บัญชี | รุ่น/effort | เวลา s | input tokens | output tokens | สถานะ |
+|---|---|---|---|---|---|---|
+| B01 | yolo1 | opus/high | 282.3 | 30 | 36250 | ok |
+| B02 | yolo1,yolo2 | opus/high | 111.5 | 80 | 13729 | ok |
+| B03 | cyolo1 | gpt-6.3-astra/medium | 184.0 | 920607 | 7561 | ok |
+| B04 | cyolo1 | gpt-6.3-astra/high | 261.1 | 2069753 | 9910 | ok |
+| B06 | cyolo1 | gpt-6.3-astra/medium | 177.6 | 1357619 | 4157 | ok |
+| B07 | yolo1,yolo2 | opus/xhigh | 239.9 | 140 | 15121 | ok |
+| B05 | yolo1 | opus/xhigh | 467.0 | 20 | 50854 | ok |
+| B08 | yolo1,yolo2 | opus/xhigh | 187.8 | 96 | 12665 | ok |
+| B09 | cyolo1,yolo1,yolo2 | gpt-6.3-astra/high,opus/high | 577.3 | 6409457 | 127395 | bad_output: ไม่ได้ APPROVED ภายใน max_rounds=2 |
+| B10 | cyolo1 | gpt-6.3-astra/high | 458.1 | 2434959 | 16218 | ok |
+| B11 | cyolo1,yolo1 | gpt-6.3-astra/medium,sonnet/medium | 286.3 | 1789460 | 11427 | ok (APPROVED รอบ 2 โดย yolo1) |
+| B12 | cyolo1 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B09 ล้ม/ไม่ผ่าน จึงไม่รัน |
+| B13 | yolo2 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B12 ล้ม/ไม่ผ่าน จึงไม่รัน |
+| B14 | cyolo1 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B13 ล้ม/ไม่ผ่าน จึงไม่รัน |
+
+โควตาของบัญชีที่ใช้:
+| บัญชี | โควตาล่าสุด |
+|---|---|
+| cyolo1 | ไม่มีข้อมูล (ไม่มีข้อมูล (ยังไม่มี rollout ที่ไม่ใช่ ephemeral) ใช้ quota --refresh) |
+| yolo1 | session 76% · week 27% (ข้อมูล 2026-12-23 18:52) |
+| yolo2 | session 73% · week 27% (ข้อมูล 2026-12-23 18:48) |
+▶ resume trackA-20261223-172450: รันใหม่เฉพาะ B09, B12, B13, B14 (งานที่สำเร็จแล้วไม่รันซ้ำ)
+· ตรวจความพร้อมด้วยการเรียกจริง: yolo1, yolo2, yolo3, yolo4, yolo5, cyolo1, cyolo2, cyolo3, cyolo4, cyolo5
+▶ B09#w1 → yolo2 (opus/high)
+⏸ yolo2 หยุดรับงานใหม่: โควตา 80% ≥ เกณฑ์ 80%
+↪ ย้ายงาน B13: yolo2 → yolo1 (บัญชี yolo2 หยุดรับงาน: โควตา 80% ≥ เกณฑ์ 80%)
+✔ B09#w1 ← yolo2 171.5s in=22 out=15602 
+▶ B09#r1 → cyolo1 (gpt-6.3-astra/high)
+✘ B09#r1 ← cyolo1 37.1s in=0 out=0 (limit: You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), …)
+↪ ย้ายงาน B09#r1: cyolo1 → None (cyolo1 ล้มเพราะ limit)
+✘ B09: You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 9:41 PM.
+⛔ B12 ถูกบล็อกเพราะ B09
+⛔ B13 ถูกบล็อกเพราะ B12
+⛔ B14 ถูกบล็อกเพราะ B13
+
+## สรุป run trackA-20261223-172450
+run directory: /workspace/.agent-team/trackA-20261223-172450
+
+| งาน | บัญชี | รุ่น/effort | เวลา s | input tokens | output tokens | สถานะ |
+|---|---|---|---|---|---|---|
+| B01 | yolo1 | opus/high | 282.3 | 30 | 36250 | ok |
+| B02 | yolo1,yolo2 | opus/high | 111.5 | 80 | 13729 | ok |
+| B03 | cyolo1 | gpt-6.3-astra/medium | 184.0 | 920607 | 7561 | ok |
+| B04 | cyolo1 | gpt-6.3-astra/high | 261.1 | 2069753 | 9910 | ok |
+| B06 | cyolo1 | gpt-6.3-astra/medium | 177.6 | 1357619 | 4157 | ok |
+| B07 | yolo1,yolo2 | opus/xhigh | 239.9 | 140 | 15121 | ok |
+| B05 | yolo1 | opus/xhigh | 467.0 | 20 | 50854 | ok |
+| B08 | yolo1,yolo2 | opus/xhigh | 187.8 | 96 | 12665 | ok |
+| B09 | cyolo1,yolo1,yolo2 | gpt-6.3-astra/high,opus/high | 208.8 | 6409479 | 142997 | failed: You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/expl… |
+| B10 | cyolo1 | gpt-6.3-astra/high | 458.1 | 2434959 | 16218 | ok |
+| B11 | cyolo1,yolo1 | gpt-6.3-astra/medium,sonnet/medium | 286.3 | 1789460 | 11427 | ok (APPROVED รอบ 2 โดย yolo1) |
+| B12 | cyolo1 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B09 ล้ม/ไม่ผ่าน จึงไม่รัน |
+| B13 | yolo1 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B12 ล้ม/ไม่ผ่าน จึงไม่รัน |
+| B14 | cyolo1 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B13 ล้ม/ไม่ผ่าน จึงไม่รัน |
+
+การย้ายงานลูกทีม:
+| งาน | จาก | ไป | เหตุผล | เวลา |
+|---|---|---|---|---|
+| B13 | yolo2 | yolo1 | บัญชี yolo2 หยุดรับงาน: โควตา 80% ≥ เกณฑ์ 80% | 19:30:01 |
+| B09#r1 | cyolo1 |  | cyolo1 ล้มเพราะ limit | 19:30:38 |
+
+โควตาของบัญชีที่ใช้:
+| บัญชี | โควตาล่าสุด |
+|---|---|
+| cyolo1 | ไม่มีข้อมูล (ไม่มีข้อมูล (ยังไม่มี rollout ที่ไม่ใช่ ephemeral) ใช้ quota --refresh) |
+| yolo1 | session 77% · week 28% (ข้อมูล 2026-12-23 19:27) |
+| yolo2 | session 80% · week 28% (ข้อมูล 2026-12-23 19:29) |
+▶ resume trackA-20261223-172450: รันใหม่เฉพาะ B09, B12, B13, B14 (งานที่สำเร็จแล้วไม่รันซ้ำ)
+· ตรวจความพร้อมด้วยการเรียกจริง: yolo1, yolo2, yolo3, yolo4, yolo5, cyolo1, cyolo2, cyolo3, cyolo4, cyolo5
+▶ B09#w1 → yolo2 (opus/high)
+✔ B09#w1 ← yolo2 38.7s in=14 out=4587 
+▶ B09#r1 → yolo2 (opus/high)
+✔ B09#r1 ← yolo2 32.9s in=8 out=4093 
+▶ B09#w2 → yolo2 (opus/high)
+✔ B09#w2 ← yolo2 70.9s in=16 out=8183 
+▶ B09#r2 → yolo2 (opus/high)
+✔ B09#r2 ← yolo2 28.9s in=10 out=3602 
+✘ B09: ไม่ได้ APPROVED ภายใน max_rounds=2
+⛔ B12 ถูกบล็อกเพราะ B09
+⛔ B13 ถูกบล็อกเพราะ B12
+⛔ B14 ถูกบล็อกเพราะ B13
+
+## สรุป run trackA-20261223-172450
+run directory: /workspace/.agent-team/trackA-20261223-172450
+
+| งาน | บัญชี | รุ่น/effort | เวลา s | input tokens | output tokens | สถานะ |
+|---|---|---|---|---|---|---|
+| B01 | yolo1 | opus/high | 282.3 | 30 | 36250 | ok |
+| B02 | yolo1,yolo2 | opus/high | 111.5 | 80 | 13729 | ok |
+| B03 | cyolo1 | gpt-6.3-astra/medium | 184.0 | 920607 | 7561 | ok |
+| B04 | cyolo1 | gpt-6.3-astra/high | 261.1 | 2069753 | 9910 | ok |
+| B06 | cyolo1 | gpt-6.3-astra/medium | 177.6 | 1357619 | 4157 | ok |
+| B07 | yolo1,yolo2 | opus/xhigh | 239.9 | 140 | 15121 | ok |
+| B05 | yolo1 | opus/xhigh | 467.0 | 20 | 50854 | ok |
+| B08 | yolo1,yolo2 | opus/xhigh | 187.8 | 96 | 12665 | ok |
+| B09 | cyolo1,yolo1,yolo2 | gpt-6.3-astra/high,opus/high | 171.9 | 6409527 | 163462 | bad_output: ไม่ได้ APPROVED ภายใน max_rounds=2 |
+| B10 | cyolo1 | gpt-6.3-astra/high | 458.1 | 2434959 | 16218 | ok |
+| B11 | cyolo1,yolo1 | gpt-6.3-astra/medium,sonnet/medium | 286.3 | 1789460 | 11427 | ok (APPROVED รอบ 2 โดย yolo1) |
+| B12 | - | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B09 ล้ม/ไม่ผ่าน จึงไม่รัน |
+| B13 | yolo2 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B12 ล้ม/ไม่ผ่าน จึงไม่รัน |
+| B14 | - | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B13 ล้ม/ไม่ผ่าน จึงไม่รัน |
+
+การย้ายงานลูกทีม:
+| งาน | จาก | ไป | เหตุผล | เวลา |
+|---|---|---|---|---|
+| B13 | yolo2 | yolo1 | บัญชี yolo2 หยุดรับงาน: โควตา 80% ≥ เกณฑ์ 80% | 19:30:01 |
+| B09#r1 | cyolo1 |  | cyolo1 ล้มเพราะ limit | 19:30:38 |
+
+โควตาของบัญชีที่ใช้:
+| บัญชี | โควตาล่าสุด |
+|---|---|
+| cyolo1 | ไม่มีข้อมูล (ไม่มีข้อมูล (ยังไม่มี rollout ที่ไม่ใช่ ephemeral) ใช้ quota --refresh) |
+| yolo1 | session 1% · week 28% (ข้อมูล 2026-12-23 19:54) |
+| yolo2 | session 6% · week 28% (ข้อมูล 2026-12-23 19:57) |
+[แก้ state: B12.depends_on ตัด B09 ตามคำสั่งผู้ใช้ (backup state.json.bak-before-B12-dep)]
+▶ resume trackA-20261223-172450: รันใหม่เฉพาะ B09, B12, B13, B14 (งานที่สำเร็จแล้วไม่รันซ้ำ)
+· ใช้ผลตรวจความพร้อม (เรียกจริง) จาก cache ≤10 นาที: yolo1=พร้อม@20:10:59, yolo2=พร้อม@20:10:59, yolo3=ไม่ได้ล็อกอิน@20:10:57, yolo4=ไม่ได้ล็อกอิน@20:10:57, yolo5=ไม่ได้ล็อกอิน@20:10:57, cyolo1=โควตาหมด@20:11:01, cyolo2=ไม่ได้ล็อกอิน@20:10:57, cyolo3=ไม่ได้ล็อกอิน@20:10:57, cyolo4=ไม่ได้ล็อกอิน@20:10:57, cyolo5=ไม่ได้ล็อกอิน@20:10:57
+Exception in thread Thread-2 (execute_node):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/root/ai-accounts/.Claude/shared/skills/agent-team/scripts/team.py", line 826, in execute_node
+    bad = [d for d in n["depends_on"] if st["nodes"][d]["status"] in ("failed", "bad_output", "blocked")]
+                                         ~~~~~~~~~~~^^^
+KeyError: '[" B05\\'
+▶ B09#w1 → yolo2 (opus/high)
+[resume หลังแก้ B12.depends_on]
+▶ resume trackA-20261223-172450: รันใหม่เฉพาะ B09, B12, B13, B14 (งานที่สำเร็จแล้วไม่รันซ้ำ)
+· ใช้ผลตรวจความพร้อม (เรียกจริง) จาก cache ≤10 นาที: yolo1=พร้อม@20:10:59, yolo2=พร้อม@20:10:59, yolo3=ไม่ได้ล็อกอิน@20:10:57, yolo4=ไม่ได้ล็อกอิน@20:10:57, yolo5=ไม่ได้ล็อกอิน@20:10:57, cyolo1=โควตาหมด@20:11:01, cyolo2=ไม่ได้ล็อกอิน@20:10:57, cyolo3=ไม่ได้ล็อกอิน@20:10:57, cyolo4=ไม่ได้ล็อกอิน@20:10:57, cyolo5=ไม่ได้ล็อกอิน@20:10:57
+Exception in thread Thread-2 (execute_node):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/root/ai-accounts/.Claude/shared/skills/agent-team/scripts/team.py", line 826, in execute_node
+    bad = [d for d in n["depends_on"] if st["nodes"][d]["status"] in ("failed", "bad_output", "blocked")]
+                                         ~~~~~~~~~~~^^^
+KeyError: '[" B05\\'
+▶ B09#w1 → yolo1 (opus/high)
+✔ B09#w1 ← yolo1 79.3s in=18 out=8401 
+▶ B09#r1 → yolo2 (opus/high)
+✔ B09#r1 ← yolo2 35.5s in=10 out=4442 
+▶ B09#w2 → yolo2 (opus/high)
+✔ B09#w2 ← yolo2 59.3s in=14 out=6724 
+▶ B09#r2 → yolo1 (opus/high)
+✔ B09#r2 ← yolo1 30.0s in=10 out=3627 
+✘ B09: ไม่ได้ APPROVED ภายใน max_rounds=2
+[แก้ graph.json: B12.depends_on ตัด B09 ตามคำสั่งผู้ใช้ (backup graph.json.bak-before-B12-dep)]
+▶ resume trackA-20261223-172450: รันใหม่เฉพาะ B09, B12, B13, B14 (งานที่สำเร็จแล้วไม่รันซ้ำ)
+· ตรวจความพร้อมด้วยการเรียกจริง: yolo1, yolo2, yolo3, yolo4, yolo5, cyolo1, cyolo2, cyolo3, cyolo4, cyolo5
+Exception in thread Thread-17 (execute_node):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/root/ai-accounts/.Claude/shared/skills/agent-team/scripts/team.py", line 826, in execute_node
+    bad = [d for d in n["depends_on"] if st["nodes"][d]["status"] in ("failed", "bad_output", "blocked")]
+                                         ~~~~~~~~~~~^^^
+KeyError: '[" B05\\'
+▶ B09#w1 → yolo2 (opus/high)
+✔ B09#w1 ← yolo2 52.7s in=14 out=6507 
+▶ B09#r1 → yolo2 (opus/high)
+✔ B09#r1 ← yolo2 35.5s in=10 out=4071 
+▶ B09#w2 → yolo2 (opus/high)
+✔ B09#w2 ← yolo2 33.9s in=10 out=3929 
+▶ B09#r2 → yolo2 (opus/high)
+✔ B09#r2 ← yolo2 29.6s in=8 out=3866 
+✘ B09: ไม่ได้ APPROVED ภายใน max_rounds=2
+[แก้ state.json: B12.spec_node.depends_on ตัด B09 (backup state.json.bak2)]
+▶ resume trackA-20261223-172450: รันใหม่เฉพาะ B09, B12, B13, B14 (งานที่สำเร็จแล้วไม่รันซ้ำ)
+· ตรวจความพร้อมด้วยการเรียกจริง: yolo1, yolo2, yolo3, yolo4, yolo5, cyolo1, cyolo2, cyolo3, cyolo4, cyolo5
+Exception in thread Thread-17 (execute_node):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/root/ai-accounts/.Claude/shared/skills/agent-team/scripts/team.py", line 826, in execute_node
+    bad = [d for d in n["depends_on"] if st["nodes"][d]["status"] in ("failed", "bad_output", "blocked")]
+                                         ~~~~~~~~~~~^^^
+KeyError: '[" B05\\'
+▶ B09#w1 → yolo1 (opus/high)
+✔ B09#w1 ← yolo1 46.5s in=14 out=5745 
+▶ B09#r1 → yolo1 (opus/high)
+✔ B09#r1 ← yolo1 30.4s in=10 out=3525 
+▶ B09#w2 → yolo1 (opus/high)
+▶ resume trackA-20261223-172450: รันใหม่เฉพาะ B09, B12, B13, B14 (งานที่สำเร็จแล้วไม่รันซ้ำ)
+· ใช้ผลตรวจความพร้อม (เรียกจริง) จาก cache ≤10 นาที: yolo1=พร้อม@20:51:33, yolo2=พร้อม@20:51:33, yolo3=ไม่ได้ล็อกอิน@20:51:31, yolo4=ไม่ได้ล็อกอิน@20:51:31, yolo5=ไม่ได้ล็อกอิน@20:51:31, cyolo1=โควตาหมด@20:51:34, cyolo2=ไม่ได้ล็อกอิน@20:51:30, cyolo3=ไม่ได้ล็อกอิน@20:51:30, cyolo4=ไม่ได้ล็อกอิน@20:51:30, cyolo5=ไม่ได้ล็อกอิน@20:51:31
+Exception in thread Thread-2 (execute_node):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/root/ai-accounts/.Claude/shared/skills/agent-team/scripts/team.py", line 826, in execute_node
+    bad = [d for d in n["depends_on"] if st["nodes"][d]["status"] in ("failed", "bad_output", "blocked")]
+                                         ~~~~~~~~~~~^^^
+KeyError: '[" B05\\'
+▶ B09#w1 → yolo2 (opus/high)
+✔ B09#w1 ← yolo2 48.0s in=16 out=5803 
+▶ B09#r1 → yolo2 (opus/high)
+[แก้ run-dir graph.json+state.json: B12.depends_on ตัด B09 (backup graph.json.bak)]
+▶ resume trackA-20261223-172450: รันใหม่เฉพาะ B09, B12, B13, B14 (งานที่สำเร็จแล้วไม่รันซ้ำ)
+· ใช้ผลตรวจความพร้อม (เรียกจริง) จาก cache ≤10 นาที: yolo1=พร้อม@20:51:33, yolo2=พร้อม@20:51:33, yolo3=ไม่ได้ล็อกอิน@20:51:31, yolo4=ไม่ได้ล็อกอิน@20:51:31, yolo5=ไม่ได้ล็อกอิน@20:51:31, cyolo1=โควตาหมด@20:51:34, cyolo2=ไม่ได้ล็อกอิน@20:51:30, cyolo3=ไม่ได้ล็อกอิน@20:51:30, cyolo4=ไม่ได้ล็อกอิน@20:51:30, cyolo5=ไม่ได้ล็อกอิน@20:51:31
+✔ B09#r1 ← yolo2 26.0s in=8 out=3117 
+▶ B09#w2 → yolo3 (opus/high)
+✘ B09#w2 ← yolo3 0.8s in=0 out=0 (not_logged_in: Not logged in · Please run /login)
+↪ ย้ายงาน B09#w2: yolo3 → yolo4 (yolo3 ล้มเพราะ not_logged_in)
+▶ B09#w2 → yolo4 (opus/high)
+✘ B09#w2 ← yolo4 0.7s in=0 out=0 (not_logged_in: Not logged in · Please run /login)
+↪ ย้ายงาน B09#w2: yolo4 → yolo5 (yolo4 ล้มเพราะ not_logged_in)
+▶ B09#w2 → yolo5 (opus/high)
+✘ B09#w2 ← yolo5 0.7s in=0 out=0 (not_logged_in: Not logged in · Please run /login)
+↪ ย้ายงาน B09#w2: yolo5 → yolo2 (yolo5 ล้มเพราะ not_logged_in)
+▶ B09#w2 → yolo2 (opus/high)
+Exception in thread Thread-2 (execute_node):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+    self.run()
+  File "/usr/lib/python3.12/threading.py", line 1010, in run
+    self._target(*self._args, **self._kwargs)
+  File "/root/ai-accounts/.Claude/shared/skills/agent-team/scripts/team.py", line 826, in execute_node
+    bad = [d for d in n["depends_on"] if st["nodes"][d]["status"] in ("failed", "bad_output", "blocked")]
+                                         ~~~~~~~~~~~^^^
+KeyError: '[" B05\\'
+▶ B09#w1 → yolo1 (opus/high)
+✔ B09#w2 ← yolo2 40.0s in=12 out=4720 
+▶ B09#r2 → yolo2 (opus/high)
+✔ B09#w1 ← yolo1 53.1s in=14 out=6534 
+▶ B09#r1 → yolo1 (opus/high)
+[แก้ run-dir graph.json+state.json: B12.depends_on ตัด B09 (backup graph.json.bak)]
+▶ resume trackA-20261223-172450: รันใหม่เฉพาะ B09, B12, B13, B14 (งานที่สำเร็จแล้วไม่รันซ้ำ)
+· ใช้ผลตรวจความพร้อม (เรียกจริง) จาก cache ≤10 นาที: yolo1=พร้อม@20:51:33, yolo2=พร้อม@20:51:33, yolo3=ไม่ได้ล็อกอิน@20:51:31, yolo4=ไม่ได้ล็อกอิน@20:51:31, yolo5=ไม่ได้ล็อกอิน@20:51:31, cyolo1=โควตาหมด@20:51:34, cyolo2=ไม่ได้ล็อกอิน@20:51:30, cyolo3=ไม่ได้ล็อกอิน@20:51:30, cyolo4=ไม่ได้ล็อกอิน@20:51:30, cyolo5=ไม่ได้ล็อกอิน@20:51:31
+▶ B12 → yolo2 (opus/high)
+▶ B09#w1 → yolo2 (opus/high)
+✔ B09#w1 ← yolo2 68.7s in=14 out=8279 
+▶ B09#r1 → yolo1 (opus/high)
+✔ B09#r1 ← yolo1 35.3s in=10 out=4203 
+▶ B09#w2 → yolo2 (opus/high)
+✔ B09#w2 ← yolo2 56.2s in=12 out=6945 
+▶ B09#r2 → yolo1 (opus/high)
+✔ B09#r2 ← yolo1 28.9s in=8 out=3452 
+✘ B09: ไม่ได้ APPROVED ภายใน max_rounds=2
+✘ B12 ← yolo2 600.8s in=80 out=367 (timeout: timeout after 600s)
+✘ B12: timeout after 600s
+⛔ B13 ถูกบล็อกเพราะ B12
+⛔ B14 ถูกบล็อกเพราะ B13
+
+## สรุป run trackA-20261223-172450
+run directory: /workspace/.agent-team/trackA-20261223-172450
+
+| งาน | บัญชี | รุ่น/effort | เวลา s | input tokens | output tokens | สถานะ |
+|---|---|---|---|---|---|---|
+| B01 | yolo1 | opus/high | 282.3 | 30 | 36250 | ok |
+| B02 | yolo1,yolo2 | opus/high | 111.5 | 80 | 13729 | ok |
+| B03 | cyolo1 | gpt-6.3-astra/medium | 184.0 | 920607 | 7561 | ok |
+| B04 | cyolo1 | gpt-6.3-astra/high | 261.1 | 2069753 | 9910 | ok |
+| B06 | cyolo1 | gpt-6.3-astra/medium | 177.6 | 1357619 | 4157 | ok |
+| B07 | yolo1,yolo2 | opus/xhigh | 239.9 | 140 | 15121 | ok |
+| B05 | yolo1 | opus/xhigh | 467.0 | 20 | 50854 | ok |
+| B08 | yolo1,yolo2 | opus/xhigh | 187.8 | 96 | 12665 | ok |
+| B09 | cyolo1,yolo1,yolo2,yolo3,yolo4,yolo5 | gpt-6.3-astra/high,opus/high | 189.6 | 6409753 | 263543 | bad_output: ไม่ได้ APPROVED ภายใน max_rounds=2 |
+| B10 | cyolo1 | gpt-6.3-astra/high | 458.1 | 2434959 | 16218 | ok |
+| B11 | cyolo1,yolo1 | gpt-6.3-astra/medium,sonnet/medium | 286.3 | 1789460 | 11427 | ok (APPROVED รอบ 2 โดย yolo1) |
+| B12 | yolo2 | opus/high | 600.9 | 80 | 367 | failed: timeout after 600s |
+| B13 | yolo1 | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B12 ล้ม/ไม่ผ่าน จึงไม่รัน |
+| B14 | - | - | 0 | 0 | 0 | blocked: งานที่ต้องรอ B13 ล้ม/ไม่ผ่าน จึงไม่รัน |
+
+การย้ายงานลูกทีม:
+| งาน | จาก | ไป | เหตุผล | เวลา |
+|---|---|---|---|---|
+| B13 | yolo2 | yolo1 | บัญชี yolo2 หยุดรับงาน: โควตา 80% ≥ เกณฑ์ 80% | 19:30:01 |
+| B09#r1 | cyolo1 |  | cyolo1 ล้มเพราะ limit | 19:30:38 |
+| B09#w2 | yolo3 | yolo4 | yolo3 ล้มเพราะ not_logged_in | 20:54:34 |
+| B09#w2 | yolo4 | yolo5 | yolo4 ล้มเพราะ not_logged_in | 20:54:35 |
+| B09#w2 | yolo5 | yolo2 | yolo5 ล้มเพราะ not_logged_in | 20:54:35 |
+
+โควตาของบัญชีที่ใช้:
+| บัญชี | โควตาล่าสุด |
+|---|---|
+| cyolo1 | ไม่มีข้อมูล (ไม่มีข้อมูล (ยังไม่มี rollout ที่ไม่ใช่ ephemeral) ใช้ quota --refresh) |
+| yolo1 | session 49% · week 33% (ข้อมูล 2026-12-23 20:58) |
+| yolo2 | session 50% · week 33% (ข้อมูล 2026-12-23 21:02) |
+| yolo3 | ไม่มีข้อมูล (ไม่มีข้อมูลโควตา: Estimated cost: $0.0000 Total duration (API): 0s Total dura…) |
+| yolo4 | ไม่มีข้อมูล (ไม่มีข้อมูลโควตา: Estimated cost: $0.0000 Total duration (API): 0s Total dura…) |
+| yolo5 | ไม่มีข้อมูล (ไม่มีข้อมูลโควตา: Estimated cost: $0.0000 Total duration (API): 0s Total dura…) |
+[resume: เพิ่ม timeout B12-B14 เป็น 2400 เพราะ B12 timeout 600s]
+▶ resume trackA-20261223-172450: รันใหม่เฉพาะ B09, B12, B13, B14 (งานที่สำเร็จแล้วไม่รันซ้ำ)
+· ตรวจความพร้อมด้วยการเรียกจริง: yolo1, yolo2, yolo3, yolo4, yolo5, cyolo1, cyolo2, cyolo3, cyolo4, cyolo5
+▶ B12 → yolo1 (opus/high)
+▶ B09#w1 → yolo1 (opus/high)
+✔ B09#w1 ← yolo1 52.6s in=14 out=6385 
+▶ B09#r1 → yolo2 (opus/high)
+✔ B09#r1 ← yolo2 24.6s in=8 out=3058 
+▶ B09#w2 → yolo1 (opus/high)
+✔ B09#w2 ← yolo1 53.4s in=14 out=6198 
+▶ B09#r2 → yolo2 (opus/high)
+✔ B09#r2 ← yolo2 31.2s in=8 out=3553 
+✘ B09: ไม่ได้ APPROVED ภายใน max_rounds=2
+✔ B12 ← yolo1 830.7s in=36 out=27217 
+▶ B13 → yolo1 (sonnet/medium)
+✔ B13 ← yolo1 406.6s in=20 out=7793 
+▶ B14 → yolo1 (opus/high)
+✔ B14 ← yolo1 965.4s in=48 out=39894 
+
+## สรุป run trackA-20261223-172450
+run directory: /workspace/.agent-team/trackA-20261223-172450
+
+| งาน | บัญชี | รุ่น/effort | เวลา s | input tokens | output tokens | สถานะ |
+|---|---|---|---|---|---|---|
+| B01 | yolo1 | opus/high | 282.3 | 30 | 36250 | ok |
+| B02 | yolo1,yolo2 | opus/high | 111.5 | 80 | 13729 | ok |
+| B03 | cyolo1 | gpt-6.3-astra/medium | 184.0 | 920607 | 7561 | ok |
+| B04 | cyolo1 | gpt-6.3-astra/high | 261.1 | 2069753 | 9910 | ok |
+| B06 | cyolo1 | gpt-6.3-astra/medium | 177.6 | 1357619 | 4157 | ok |
+| B07 | yolo1,yolo2 | opus/xhigh | 239.9 | 140 | 15121 | ok |
+| B05 | yolo1 | opus/xhigh | 467.0 | 20 | 50854 | ok |
+| B08 | yolo1,yolo2 | opus/xhigh | 187.8 | 96 | 12665 | ok |
+| B09 | cyolo1,yolo1,yolo2,yolo3,yolo4,yolo5 | gpt-6.3-astra/high,opus/high | 162.5 | 6409797 | 282737 | bad_output: ไม่ได้ APPROVED ภายใน max_rounds=2 |
+| B10 | cyolo1 | gpt-6.3-astra/high | 458.1 | 2434959 | 16218 | ok |
+| B11 | cyolo1,yolo1 | gpt-6.3-astra/medium,sonnet/medium | 286.3 | 1789460 | 11427 | ok (APPROVED รอบ 2 โดย yolo1) |
+| B12 | yolo1,yolo2 | opus/high | 830.9 | 116 | 27584 | ok |
+| B13 | yolo1 | sonnet/medium | 406.7 | 20 | 7793 | ok |
+| B14 | yolo1 | opus/high | 965.6 | 48 | 39894 | ok |
+
+การย้ายงานลูกทีม:
+| งาน | จาก | ไป | เหตุผล | เวลา |
+|---|---|---|---|---|
+| B13 | yolo2 | yolo1 | บัญชี yolo2 หยุดรับงาน: โควตา 80% ≥ เกณฑ์ 80% | 19:30:01 |
+| B09#r1 | cyolo1 |  | cyolo1 ล้มเพราะ limit | 19:30:38 |
+| B09#w2 | yolo3 | yolo4 | yolo3 ล้มเพราะ not_logged_in | 20:54:34 |
+| B09#w2 | yolo4 | yolo5 | yolo4 ล้มเพราะ not_logged_in | 20:54:35 |
+| B09#w2 | yolo5 | yolo2 | yolo5 ล้มเพราะ not_logged_in | 20:54:35 |
+
+โควตาของบัญชีที่ใช้:
+| บัญชี | โควตาล่าสุด |
+|---|---|
+| cyolo1 | ไม่มีข้อมูล (ไม่มีข้อมูล (ยังไม่มี rollout ที่ไม่ใช่ ephemeral) ใช้ quota --refresh) |
+| yolo1 | session 73% · week 36% (ข้อมูล 2026-12-23 21:50) |
+| yolo2 | session 61% · week 34% (ข้อมูล 2026-12-23 21:17) |
+| yolo3 | ไม่มีข้อมูล (ไม่มีข้อมูลโควตา: Estimated cost: $0.0000 Total duration (API): 0s Total dura…) |
+| yolo4 | ไม่มีข้อมูล (ไม่มีข้อมูลโควตา: Estimated cost: $0.0000 Total duration (API): 0s Total dura…) |
+| yolo5 | ไม่มีข้อมูล (ไม่มีข้อมูลโควตา: Estimated cost: $0.0000 Total duration (API): 0s Total dura…) |
+[รอบแก้ (ผู้ใช้เลือก 2): run ใหม่ trackA-fix จาก fix_graph.json F1=apply patch B05, F2=e2e ซ้ำ]

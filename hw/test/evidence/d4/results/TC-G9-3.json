@@ -1,0 +1,86 @@
+{
+ "id": "TC-G9-3",
+ "result": "PASS",
+ "started": "2026-12-23T14:40:29.695Z",
+ "seconds": 5.342,
+ "stamp": "hw-40a-jfk4by · AI_MODE=mock · commit unknown · 2026-12-23T14:40:34.518Z",
+ "input": "OK, WARN, ALERT รับเวลา UTC 2026-12-22 16:59:59.999, 17:00:00.000, 17:00:00.001",
+ "expected": "วันที่ 22 มี OK 1 (100.0 → แก้แล้ว WARN 0.0) · วันที่ 23 มี WARN 1 + ALERT 1 (0.0)",
+ "error": null,
+ "checks": [
+  {
+   "name": "เวลาใน batches และ items",
+   "expected": [
+    {
+     "t": "16:59:59.999",
+     "same": true
+    },
+    {
+     "t": "17:00:00.000",
+     "same": true
+    },
+    {
+     "t": "17:00:00.001",
+     "same": true
+    }
+   ],
+   "actual": [
+    {
+     "t": "16:59:59.999",
+     "same": true
+    },
+    {
+     "t": "17:00:00.000",
+     "same": true
+    },
+    {
+     "t": "17:00:00.001",
+     "same": true
+    }
+   ],
+   "ok": true
+  },
+  {
+   "name": "22 ก่อนแก้",
+   "expected": "1 1 0 0 0 0 100.0 none",
+   "actual": "1 1 0 0 0 0 100.0 none",
+   "ok": true
+  },
+  {
+   "name": "22 U2",
+   "expected": "0 0 0 0 0 0 NA none",
+   "actual": "0 0 0 0 0 0 NA none",
+   "ok": true
+  },
+  {
+   "name": "23 ก่อนแก้",
+   "expected": "2 0 1 1 0 0 0.0 red",
+   "actual": "2 0 1 1 0 0 0.0 red",
+   "ok": true
+  },
+  {
+   "name": "แก้ OK → WARN",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "22 หลังแก้",
+   "expected": "1 0 1 0 0 0 0.0 red",
+   "actual": "1 0 1 0 0 0 0.0 red",
+   "ok": true
+  },
+  {
+   "name": "23 หลังแก้",
+   "expected": "2 0 1 1 0 0 0.0 red",
+   "actual": "2 0 1 1 0 0 0.0 red",
+   "ok": true
+  },
+  {
+   "name": "23 U2",
+   "expected": "0 0 0 0 0 0 NA none",
+   "actual": "0 0 0 0 0 0 NA none",
+   "ok": true
+  }
+ ]
+}

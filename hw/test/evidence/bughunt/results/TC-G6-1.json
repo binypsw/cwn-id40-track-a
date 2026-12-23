@@ -1,0 +1,138 @@
+{
+ "id": "TC-G6-1",
+ "result": "PASS",
+ "started": "2026-12-23T14:31:15.031Z",
+ "seconds": 8.127,
+ "stamp": "hw-40a-jfk4by · AI_MODE=mock · commit unknown · 2026-12-23T14:31:22.693Z",
+ "input": "พัก · ปกติ 198 (U1 100, U2 98) · +1 +1 +1 · ด่วน 5 · +1",
+ "expected": "199, 200 รับ · เกินได้ 429 Retry-After 60 สองครั้ง · ด่วนรับ · Q=200 รวม 205",
+ "error": null,
+ "checks": [
+  {
+   "name": "Q เริ่มต้น",
+   "expected": 198,
+   "actual": 198,
+   "ok": true
+  },
+  {
+   "name": "รับจน Q=199",
+   "expected": 201,
+   "actual": 201,
+   "ok": true
+  },
+  {
+   "name": "telemetry-pending 199",
+   "expected": 199,
+   "actual": 199,
+   "ok": true
+  },
+  {
+   "name": "รับจน Q=200",
+   "expected": 201,
+   "actual": 201,
+   "ok": true
+  },
+  {
+   "name": "telemetry-pending 200",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "เกินครั้งแรก",
+   "expected": [
+    429,
+    "G6_QUEUE_FULL",
+    "60",
+    60
+   ],
+   "actual": [
+    429,
+    "G6_QUEUE_FULL",
+    "60",
+    60
+   ],
+   "ok": true
+  },
+  {
+   "name": "เกินครั้งแรก: มีข้อความ",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "name": "ด่วน 5",
+   "expected": 201,
+   "actual": 201,
+   "ok": true
+  },
+  {
+   "name": "เกินครั้งที่สอง",
+   "expected": [
+    429,
+    "G6_QUEUE_FULL",
+    "60",
+    60
+   ],
+   "actual": [
+    429,
+    "G6_QUEUE_FULL",
+    "60",
+    60
+   ],
+   "ok": true
+  },
+  {
+   "name": "เกินครั้งที่สอง: มีข้อความ",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "name": "Q สุดท้าย",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "จำนวนแถว",
+   "expected": 205,
+   "actual": 205,
+   "ok": true
+  },
+  {
+   "name": "Q เมื่อ QUEUED 199 + PROCESSING 1",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "เกินเมื่อมี PROCESSING 1",
+   "expected": [
+    429,
+    "G6_QUEUE_FULL",
+    "60",
+    60
+   ],
+   "actual": [
+    429,
+    "G6_QUEUE_FULL",
+    "60",
+    60
+   ],
+   "ok": true
+  },
+  {
+   "name": "เกินเมื่อมี PROCESSING 1: มีข้อความ",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "name": "จำนวนแถวคงเดิม",
+   "expected": 205,
+   "actual": 205,
+   "ok": true
+  }
+ ]
+}

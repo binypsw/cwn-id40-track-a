@@ -1,0 +1,11 @@
+PASS CR-08a คืนคิว N1 (seq 1) ลำดับ data-seq: ["N1","U1","U2","U3","U4","N2","U5"]
+PASS CR-08b คืนคิว U1 (seq 1) ลำดับ data-seq: ["U1","U2","U3","U4","N1","U5","U6","N2"]
+PASS CR-01 ล็อก k0 ยังถืออยู่ · จำนวนที่ถูกหยิบระหว่างล็อก: [1,0]
+PASS CR-01 ลำดับหลังปล่อยล็อก: ["k0","k1","k2"]
+PASS CR-09 ลำดับ id สลับจริง (เงื่อนไขตั้งต้น): ["A1","B1","A2"]
+PASS CR-09 ลำดับ data-seq: ["A1","A2","B1"]
+PASS CR-04 สถานะ/ครั้งที่ส่ง/แถว attempts หลัง 6 วินาที: ["nul OK/1/1","sur OK/1/1","bad ERROR/3/3"]
+PASS CR-02 gpu: pause และ reset: [404,404]
+PASS CR-02 ข้อมูลยังอยู่ครบ: 3
+PASS คืนระบบ AI_MODE BUG_MODE AI_BASE_URL: ["mock","0","http://nginx:8080"]
+10/10

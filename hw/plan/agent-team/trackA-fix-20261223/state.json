@@ -1,0 +1,126 @@
+{
+ "run_id": "trackA-fix-20261223",
+ "mode": "run",
+ "goal": "SiteGate แทร็ก A: แก้บั๊ก B05 ตาม CODE-REVIEW.md แล้วทดสอบซ้ำ (รอบแก้ หลัง B09 ไม่ APPROVED)",
+ "created": "2026-12-23T21:58:29+07:00",
+ "done": true,
+ "options": {
+  "per_account": 3,
+  "max_total": 8,
+  "timeout": 900,
+  "threshold": 80,
+  "gate_timeout": 1800,
+  "worker_budget": {},
+  "simulate_limit": []
+ },
+ "nodes": {
+  "F1": {
+   "status": "ok",
+   "spec": "yolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 2,
+   "spec_node": {
+    "id": "F1",
+    "depends_on": [],
+    "difficulty": 2,
+    "cwd": "/workspace/plans/trackA/app",
+    "timeout": 2400,
+    "account": "yolo",
+    "type": "task",
+    "prompt": "คุณทำบล็อก F1 (งานแก้บั๊ก). อ่าน /workspace/plans/trackA/app/hw/test/CODE-REVIEW.md ส่วนที่ 4 (Patch สำหรับ B05) และข้อพบ CR-01, CR-02, CR-04, CR-08, CR-09. ใช้ patch กับ hw/app/web/dispatcher/index.js และ hw/app/web/lib/api.js (แก้เฉพาะสองไฟล์นี้ ห้ามแตะไฟล์อื่น ห้ามแตะ rules.js). แล้วรัน unit test ที่มี (node --test hw/test/rules.test.mjs และ test ของ dispatcher ถ้ามี) ต้องผ่าน. ถ้า patch ใช้ตรง ๆ ไม่ได้ ให้แก้ตามเจตนาของข้อพบและบอกว่าเบี่ยงอย่างไร. เขียนผลลง hw/test/FIX-B05.md (ไฟล์เดิมของสองไฟล์ที่แก้ก่อน-หลัง sha256 ก่อน-หลัง ผลรัน test จริง ข้อที่ยังไม่ผ่าน). ห้ามอ่านโค้ดผู้สอบอื่น ห้ามใส่ key. ตอบ 1-2 บรรทัดว่าผ่านหรือไม่.",
+    "board": true
+   },
+   "depends_on": [],
+   "planned": "yolo1",
+   "started": "2026-12-23T21:58:35+07:00",
+   "account": "yolo1",
+   "model": "sonnet",
+   "effort": "medium",
+   "value": "**F1 ผ่าน:** patch B05 อยู่ในสองไฟล์จริงแล้ว (B14 ใช้ไว้ ผมจึงไม่แก้โค้ดซ้ำ), unit test ผ่าน 35/35 (ไม่มี `rules.test.mjs`) และ regression ของ dispatcher บนสำเนาแยกผ่าน 10/10 · รายละเอียดอยู่ใน `hw/test/FIX-B05.md`",
+   "error": "",
+   "out": "/workspace/.agent-team/trackA-fix-20261223/out/F1.md",
+   "ended": "2026-12-23T21:59:52+07:00",
+   "duration_s": 76.9,
+   "review": null
+  },
+  "F2": {
+   "status": "ok",
+   "spec": "yolo",
+   "kind": null,
+   "type": "task",
+   "pinned": false,
+   "difficulty": 3,
+   "spec_node": {
+    "id": "F2",
+    "depends_on": [
+     "F1"
+    ],
+    "difficulty": 3,
+    "cwd": "/workspace/plans/trackA/app",
+    "timeout": 2400,
+    "account": "yolo",
+    "type": "task",
+    "prompt": "คุณทำบล็อก F2 (รัน e2e ซ้ำหลังแก้ F1). อ่าน hw/test/FIX-B05.md และ hw/test/TEST-REPORT.md (วิธีรัน Playwright e2e ที่ B12 ใช้). build เว็บใหม่จากโค้ดที่แก้ แล้วรัน e2e ชุดเดิมทุก TC ในโหมดจำลอง (AI_MODE=mock) ให้ได้ผลเทียบรอบก่อน. เขียน hw/test/TEST-REPORT-AFTERFIX.md: จำนวนผ่าน/ไม่ผ่านต่อ TC เทียบ TEST-REPORT.md และอธิบายข้อที่ต่างตามจริง (ห้ามแต่งผล ห้ามแก้ผลเดิม). อย่าลบหรือเขียนทับ TEST-REPORT.md เดิม. ใช้ docker compose project ชื่อ hw40fix และพอร์ตที่ไม่ชนกับของเดิม. เมื่อเสร็จให้หยุด compose ของคุณ. ตอบ 1-2 บรรทัด.",
+    "board": true
+   },
+   "depends_on": [
+    "F1"
+   ],
+   "planned": "yolo2",
+   "started": "2026-12-23T21:59:52+07:00",
+   "account": "yolo2",
+   "model": "opus",
+   "effort": "high",
+   "value": "F2 เสร็จ: e2e โหมด mock ผ่าน 49/50 (จุดตรวจ 598/603) เท่ากับ TEST-REPORT.md ทุก TC ยังไม่ถึงเกณฑ์ 50/50 เพราะ TC-BOOT-1 ไม่ผ่านเหมือนเดิม (`app/.git` ว่าง ป้ายจึงขึ้น `commit unknown`) รายงานอยู่ที่ `hw/test/TEST-REPORT-AFTERFIX.md` ไฟล์เดิมไม่ถูกแก้ และปิด compose `hw40fix` แล้ว\nรอบนี้รัน 5 ไฟล์ spec พร้อมกันบนสำเนาแยก โดยปรับสคริปต์ในสำเนา 3 บรรทัด (ชื่อ service, ที่อยู่ล็อก, พอร์ต) ไม่ได้แก้ค่าคาด และไม่ได้สร้าง GIF ใหม่",
+   "error": "",
+   "out": "/workspace/.agent-team/trackA-fix-20261223/out/F2.md",
+   "ended": "2026-12-23T22:04:25+07:00",
+   "duration_s": 273.0,
+   "review": null
+  }
+ },
+ "accounts": {
+  "yolo1": {
+   "check": "ready",
+   "check_detail": "ตอบ OK ใน 2.2s",
+   "role": "ลูกทีม",
+   "stopped": false,
+   "quota": {
+    "account": "yolo1",
+    "as_of": "2026-12-23T21:58:31+07:00",
+    "source": "/usage",
+    "session_pct": 74,
+    "session_resets": "",
+    "week_pct": 36,
+    "week_resets": ""
+   }
+  },
+  "yolo2": {
+   "check": "ready",
+   "check_detail": "ตอบ OK ใน 2.1s",
+   "role": "ลูกทีม",
+   "stopped": false,
+   "quota": {
+    "account": "yolo2",
+    "as_of": "2026-12-23T21:58:33+07:00",
+    "source": "/usage",
+    "session_pct": 74,
+    "session_resets": "",
+    "week_pct": 36,
+    "week_resets": ""
+   }
+  }
+ },
+ "running": [],
+ "switches": [],
+ "lead_history": [],
+ "events": [],
+ "leader": {},
+ "final": null,
+ "pool": [
+  "yolo1",
+  "yolo2"
+ ]
+}

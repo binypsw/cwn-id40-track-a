@@ -1,0 +1,2 @@
+- 2026-12-23T10:26:02Z B01: อ่าน 07_sitegate.md + README_central ครบ · เริ่มเขียน USER-STORIES.md และ REQUIREMENTS.md
+- 2026-12-23T10:29:35Z B01: เขียน hw/docs/USER-STORIES.md (27 US) และ hw/docs/REQUIREMENTS.md (FR 21 · BR 16 · NFR 12 · ตาราง US→Req) เสร็จ

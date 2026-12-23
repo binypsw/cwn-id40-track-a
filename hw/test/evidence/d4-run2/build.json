@@ -1,0 +1,13 @@
+{
+ "sha256": {
+  "/app/lib/rules.js": "efb1d623e55d11e6eb072aea8002ea6948c3dc8590041bd79d3b4e6cc0d5783f",
+  "/app/dispatcher/index.js": "51bff68d2ff61fb0d41b3238e2e200d59acdfd71c4172707340d2122b9c3cf50",
+  "/app/lib/api.js": "e72ffbf316058f359e4e3b7bccfb4e0738df448e55299a390a61d3645f483bc7"
+ },
+ "env": [
+  "mock",
+  "0",
+  "1",
+  "hw-40a-jfk4by"
+ ]
+}

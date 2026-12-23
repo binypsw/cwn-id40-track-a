@@ -1,0 +1,1 @@
+docker compose up -d (5 ชุดพร้อมกัน, image hw40fix-web ที่ build แล้ว) rc=0 7.554913759231567 s

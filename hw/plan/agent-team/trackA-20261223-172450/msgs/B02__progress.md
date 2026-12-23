@@ -1,0 +1,3 @@
+- 2026-12-23T10:32:40Z B02: read inputs + REQUIREMENTS; writing hw/docs/DESIGN.md
+- 2026-12-23T10:46:31Z B02 (รอบ 2 · yolo1): พบ DESIGN.md จากรอบก่อน (timeout) ครบโครง · กำลังตรวจทาน แก้จุดผิด และเรนเดอร์ Mermaid
+- 2026-12-23T10:47:12Z B02: เสร็จ · แก้ G5/G4/telemetry/NGINX/login ใน DESIGN.md · Mermaid 6 ภาพเรนเดอร์ผ่าน (mermaid 11.17.2 + Chromium)

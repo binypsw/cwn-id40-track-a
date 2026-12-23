@@ -1,0 +1,33 @@
+diff -ru -x raw -x test-results -x node_modules /workspace/plans/trackA/app/hw/test/e2e/lib/env.mjs /tmp/hw40fix/app/hw/test/e2e/lib/env.mjs
+--- /workspace/plans/trackA/app/hw/test/e2e/lib/env.mjs	2026-12-23 21:15:29.565230900 +0700
++++ /tmp/hw40fix/app/hw/test/e2e/lib/env.mjs	2026-12-23 22:01:48.794608084 +0700
+@@ -9,7 +9,7 @@
+ export const HW = path.resolve(E2E, '../..');
+ export const APP = path.join(HW, 'app');
+ export const TAG = 'hw-40a-jfk4by';
+-export const LOG = path.join(APP, 'logs/nginx_access.log');
++export const LOG = `/tmp/hw40fix/logs-${process.env.STACK}/nginx_access.log`;
+ // Override both for another run (e.g. the bug hunt) to keep D4 evidence intact.
+ export const OUT = path.resolve(process.env.E2E_OUT || path.join(HW, 'test/evidence/d4'));
+ export const GIFS = path.resolve(process.env.E2E_GIF_DIR || path.join(HW, 'evidence/gif'));
+@@ -20,7 +20,7 @@
+ 
+ const run = promisify(execFile);
+ export async function compose(...args) {
+-  const { stdout } = await run('docker', ['compose', ...args], { cwd: APP, maxBuffer: 64e6 });
++  const { stdout } = await run('docker', ['compose', ...args.map(a => (/^(db|web|nginx|mock-ai-[01])$/.test(a) ? `${a}-${process.env.STACK}` : a))], { cwd: APP, maxBuffer: 64e6 });
+   return stdout;
+ }
+ 
+diff -ru -x raw -x test-results -x node_modules /workspace/plans/trackA/app/hw/test/e2e/tests/5-serving.spec.mjs /tmp/hw40fix/app/hw/test/e2e/tests/5-serving.spec.mjs
+--- /workspace/plans/trackA/app/hw/test/e2e/tests/5-serving.spec.mjs	2026-12-23 21:02:06.863800900 +0700
++++ /tmp/hw40fix/app/hw/test/e2e/tests/5-serving.spec.mjs	2026-12-23 22:01:48.794608084 +0700
+@@ -14,7 +14,7 @@
+   const from = logLines().length;
+   const body = { item_id: 'e2e', filename: `${OK}.jpg`, mime: 'image/jpeg', image_b64: c.file(`${OK}.jpg`).buffer.toString('base64') };
+   const request = (await c.context('anonymous')).request;
+-  const url = 'http://127.0.0.1:8080/v1/detect';
++  const url = `http://127.0.0.1:${18080 + Number(process.env.STACK)}/v1/detect`;
+   c.check('ไม่มี Authorization', (await request.post(url, { data: body })).status(), 401);
+   c.check('Bearer ผิด', (await request.post(url, { data: body, headers: { Authorization: 'Bearer wrong' } })).status(), 401);
+   await sleep(1200);

@@ -1,0 +1,163 @@
+{
+ "at": "2026-12-23T14:42:14.094Z",
+ "pass": 10,
+ "total": 10,
+ "results": [
+  {
+   "id": "CR-08a",
+   "name": "คืนคิว N1 (seq 1) ลำดับ data-seq",
+   "expected": [
+    "N1",
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "N2",
+    "U5"
+   ],
+   "actual": [
+    "N1",
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "N2",
+    "U5"
+   ],
+   "ok": true
+  },
+  {
+   "id": "CR-08b",
+   "name": "คืนคิว U1 (seq 1) ลำดับ data-seq",
+   "expected": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "N1",
+    "U5",
+    "U6",
+    "N2"
+   ],
+   "actual": [
+    "U1",
+    "U2",
+    "U3",
+    "U4",
+    "N1",
+    "U5",
+    "U6",
+    "N2"
+   ],
+   "ok": true
+  },
+  {
+   "id": "CR-01",
+   "name": "ล็อก k0 ยังถืออยู่ · จำนวนที่ถูกหยิบระหว่างล็อก",
+   "expected": [
+    1,
+    0
+   ],
+   "actual": [
+    1,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "id": "CR-01",
+   "name": "ลำดับหลังปล่อยล็อก",
+   "expected": [
+    "k0",
+    "k1",
+    "k2"
+   ],
+   "actual": [
+    "k0",
+    "k1",
+    "k2"
+   ],
+   "ok": true
+  },
+  {
+   "id": "CR-09",
+   "name": "ลำดับ id สลับจริง (เงื่อนไขตั้งต้น)",
+   "expected": [
+    "A1",
+    "B1",
+    "A2"
+   ],
+   "actual": [
+    "A1",
+    "B1",
+    "A2"
+   ],
+   "ok": true
+  },
+  {
+   "id": "CR-09",
+   "name": "ลำดับ data-seq",
+   "expected": [
+    "A1",
+    "A2",
+    "B1"
+   ],
+   "actual": [
+    "A1",
+    "A2",
+    "B1"
+   ],
+   "ok": true
+  },
+  {
+   "id": "CR-04",
+   "name": "สถานะ/ครั้งที่ส่ง/แถว attempts หลัง 6 วินาที",
+   "expected": [
+    "nul OK/1/1",
+    "sur OK/1/1",
+    "bad ERROR/3/3"
+   ],
+   "actual": [
+    "nul OK/1/1",
+    "sur OK/1/1",
+    "bad ERROR/3/3"
+   ],
+   "ok": true
+  },
+  {
+   "id": "CR-02",
+   "name": "gpu: pause และ reset",
+   "expected": [
+    404,
+    404
+   ],
+   "actual": [
+    404,
+    404
+   ],
+   "ok": true
+  },
+  {
+   "id": "CR-02",
+   "name": "ข้อมูลยังอยู่ครบ",
+   "expected": 3,
+   "actual": 3,
+   "ok": true
+  },
+  {
+   "id": "คืนระบบ",
+   "name": "AI_MODE BUG_MODE AI_BASE_URL",
+   "expected": [
+    "mock",
+    "0",
+    "http://nginx:8080"
+   ],
+   "actual": [
+    "mock",
+    "0",
+    "http://nginx:8080"
+   ],
+   "ok": true
+  }
+ ]
+}

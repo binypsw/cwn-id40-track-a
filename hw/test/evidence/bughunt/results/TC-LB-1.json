@@ -1,0 +1,94 @@
+{
+ "id": "TC-LB-1",
+ "result": "PASS",
+ "started": "2026-12-23T14:33:40.440Z",
+ "seconds": 6.282,
+ "stamp": "hw-40a-jfk4by · AI_MODE=mock · commit unknown · 2026-12-23T14:33:46.219Z",
+ "input": "ปกติ 30 รูป",
+ "expected": "OK 30 ใน 60 s · pending 0 · upstream 8101 และ 8201 up count > 0 รวม 30 · request ID ตรงล็อกครั้งเดียว",
+ "error": null,
+ "checks": [
+  {
+   "name": "ส่งชุด",
+   "expected": 201,
+   "actual": 201,
+   "ok": true
+  },
+  {
+   "name": "OK ครบ",
+   "expected": 30,
+   "actual": 30,
+   "ok": true
+  },
+  {
+   "name": "จบภายใน 60 s (วัดได้ 3.4 s)",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "name": "telemetry-pending",
+   "expected": "0",
+   "actual": "0",
+   "ok": true
+  },
+  {
+   "name": "upstream",
+   "expected": [
+    "127.0.0.1:8101",
+    "127.0.0.1:8201"
+   ],
+   "actual": [
+    "127.0.0.1:8101",
+    "127.0.0.1:8201"
+   ],
+   "ok": true
+  },
+  {
+   "name": "data-state",
+   "expected": [
+    "up",
+    "up"
+   ],
+   "actual": [
+    "up",
+    "up"
+   ],
+   "ok": true
+  },
+  {
+   "name": "data-count > 0 ทั้งคู่ (15, 15)",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "name": "data-count รวม",
+   "expected": 30,
+   "actual": 30,
+   "ok": true
+  },
+  {
+   "name": "บรรทัดในล็อก",
+   "expected": 30,
+   "actual": 30,
+   "ok": true
+  },
+  {
+   "name": "request ID 32 ตัว พบครั้งเดียว ที่อยู่ตรง",
+   "expected": 30,
+   "actual": 30,
+   "ok": true
+  },
+  {
+   "name": "tag ในล็อก",
+   "expected": [
+    "hw-40a-jfk4by"
+   ],
+   "actual": [
+    "hw-40a-jfk4by"
+   ],
+   "ok": true
+  }
+ ]
+}

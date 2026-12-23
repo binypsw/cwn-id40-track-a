@@ -1,0 +1,96 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 330B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/node:22-alpine
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 79B done
+#3 DONE 0.0s
+
+#4 [1/6] FROM docker.io/library/node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400
+#4 resolve docker.io/library/node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400 0.0s done
+#4 DONE 0.0s
+
+#5 [2/6] WORKDIR /app
+#5 CACHED
+
+#6 [internal] load build context
+#6 transferring context: 123.77kB done
+#6 DONE 0.0s
+
+#7 [3/6] COPY package.json package-lock.json ./
+#7 DONE 0.0s
+
+#8 [4/6] RUN npm ci --no-audit --no-fund
+#8 25.42 
+#8 25.42 added 41 packages in 25s
+#8 25.42 npm notice
+#8 25.42 npm notice New major version of npm available! 10.9.9 -> 12.2.3
+#8 25.42 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#8 25.42 npm notice To update run: npm install -g npm@12.2.3
+#8 25.42 npm notice
+#8 DONE 25.6s
+
+#9 [5/6] COPY . .
+#9 DONE 0.1s
+
+#10 [6/6] RUN npm run build
+#10 0.165 
+#10 0.165 > sitegate-web@1.0.0 build
+#10 0.165 > next build
+#10 0.165 
+#10 0.419 ▲ Next.js 16.5.3 (Turbopack)
+#10 0.435 ✓ Running next.config.js took 15ms
+#10 0.458 
+#10 0.484   Creating an optimized production build ...
+#10 1.604 ✓ Compiled successfully in 1117ms
+#10 1.606   Running TypeScript ...
+#10 1.609   Finished TypeScript in 2ms ...
+#10 1.616   Collecting page data using 15 workers ...
+#10 2.650   Generating static pages using 15 workers (0/10) ...
+#10 2.694   Generating static pages using 15 workers (2/10) 
+#10 2.697   Generating static pages using 15 workers (4/10) 
+#10 2.702   Generating static pages using 15 workers (7/10) 
+#10 2.791 ✓ Generating static pages using 15 workers (10/10) in 141ms
+#10 2.796   Finalizing page optimization ...
+#10 2.828 
+#10 2.830 Route (app)
+#10 2.830 ┌ ƒ /
+#10 2.830 ├ ƒ /_not-found
+#10 2.830 ├ ƒ /api/auth/login
+#10 2.830 ├ ƒ /api/auth/logout
+#10 2.830 ├ ƒ /api/batches
+#10 2.830 ├ ƒ /api/health
+#10 2.830 ├ ƒ /api/items
+#10 2.830 ├ ƒ /api/items/[id]/override
+#10 2.830 ├ ƒ /api/report
+#10 2.830 ├ ƒ /api/report/csv
+#10 2.830 ├ ƒ /api/telemetry
+#10 2.830 ├ ƒ /api/test/dispatcher
+#10 2.830 ├ ƒ /api/test/reset
+#10 2.830 ├ ƒ /login
+#10 2.830 ├ ƒ /report
+#10 2.830 ├ ƒ /results
+#10 2.830 ├ ƒ /submit
+#10 2.830 └ ƒ /telemetry
+#10 2.830 
+#10 2.830 
+#10 2.831 ƒ  (Dynamic)  server-rendered on demand
+#10 2.831 
+#10 DONE 2.9s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 9.8s done
+#11 exporting manifest sha256:a13787a732b8a06e907b255a18fb4a4ef08b946e5aa7e3ed85068190b7f319c2 0.0s done
+#11 exporting config sha256:ff7dfa2bb02daf3f30ad8d59e2f33b5f21941b38f443cda8d334477de4f7384c 0.0s done
+#11 exporting attestation manifest sha256:3391bae5648f172849f348616889ca626f9fdc02826e6af9973159bfe361b55b 0.0s done
+#11 exporting manifest list sha256:3f6000dd2007da4b7688c8d836388859305e960232272bdc5a6a488fa758de2f 0.0s done
+#11 naming to docker.io/library/hw40fix-web:latest done
+#11 unpacking to docker.io/library/hw40fix-web:latest
+#11 unpacking to docker.io/library/hw40fix-web:latest 2.4s done
+#11 DONE 12.3s

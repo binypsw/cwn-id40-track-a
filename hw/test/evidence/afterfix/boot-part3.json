@@ -1,0 +1,5 @@
+{
+  "env_example": true,
+  "compose_s": 0,
+  "health_after_s": 0.156
+}

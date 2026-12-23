@@ -1,0 +1,16 @@
+{
+  "name": "sitegate-e2e",
+  "private": true,
+  "type": "module",
+  "description": "SiteGate D4 Playwright suite (hw-40a-jfk4by)",
+  "scripts": {
+    "test": "playwright test",
+    "gif": "node make-gif.mjs",
+    "report": "node make-report.mjs"
+  },
+  "dependencies": {
+    "@playwright/test": "1.66.1",
+    "gifenc": "1.0.3",
+    "pngjs": "7.0.0"
+  }
+}

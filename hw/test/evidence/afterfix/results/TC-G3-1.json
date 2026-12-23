@@ -1,0 +1,244 @@
+{
+ "id": "TC-G3-1",
+ "result": "PASS",
+ "started": "2026-12-23T15:03:05.266Z",
+ "seconds": 9.632,
+ "stamp": "hw-40a-jfk4by · AI_MODE=mock · commit unknown · 2026-12-23T15:03:14.383Z",
+ "input": "ด่วน 0, 1, 2, 4, 5, 6 รูป",
+ "expected": "0 → G1_BATCH_SIZE · 1, 2, 4, 5 รับ data-urgent=true · 6 → G3_URGENT_SIZE",
+ "error": null,
+ "checks": [
+  {
+   "name": "ด่วน 0: HTTP และรหัส",
+   "expected": [
+    400,
+    "G1_BATCH_SIZE"
+   ],
+   "actual": [
+    400,
+    "G1_BATCH_SIZE"
+   ],
+   "ok": true
+  },
+  {
+   "name": "ด่วน 0: มีข้อความใน submit-error",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "name": "ด่วน 0: แถวใน batches, items, blobs",
+   "expected": {
+    "batches": 0,
+    "items": 0,
+    "blobs": 0,
+    "overrides": 0
+   },
+   "actual": {
+    "batches": 0,
+    "items": 0,
+    "blobs": 0,
+    "overrides": 0
+   },
+   "ok": true
+  },
+  {
+   "name": "ด่วน 0: แถวในหน้าผล",
+   "expected": 0,
+   "actual": 0,
+   "ok": true
+  },
+  {
+   "name": "ด่วน 1: HTTP",
+   "expected": 201,
+   "actual": 201,
+   "ok": true
+  },
+  {
+   "name": "ด่วน 1: จำนวนที่รับ",
+   "expected": 1,
+   "actual": 1,
+   "ok": true
+  },
+  {
+   "name": "ด่วน 1: OK ครบ",
+   "expected": 1,
+   "actual": 1,
+   "ok": true
+  },
+  {
+   "name": "ด่วน 1: data-urgent=true",
+   "expected": 1,
+   "actual": 1,
+   "ok": true
+  },
+  {
+   "name": "ด่วน 1: ชื่อครบ",
+   "expected": [
+    "p5_nh0_nm0_nv0_001.jpg"
+   ],
+   "actual": [
+    "p5_nh0_nm0_nv0_001.jpg"
+   ],
+   "ok": true
+  },
+  {
+   "name": "ด่วน 2: HTTP",
+   "expected": 201,
+   "actual": 201,
+   "ok": true
+  },
+  {
+   "name": "ด่วน 2: จำนวนที่รับ",
+   "expected": 2,
+   "actual": 2,
+   "ok": true
+  },
+  {
+   "name": "ด่วน 2: OK ครบ",
+   "expected": 2,
+   "actual": 2,
+   "ok": true
+  },
+  {
+   "name": "ด่วน 2: data-urgent=true",
+   "expected": 2,
+   "actual": 2,
+   "ok": true
+  },
+  {
+   "name": "ด่วน 2: ชื่อครบ",
+   "expected": [
+    "p5_nh0_nm0_nv0_001.jpg",
+    "p5_nh0_nm0_nv0_002.jpg"
+   ],
+   "actual": [
+    "p5_nh0_nm0_nv0_001.jpg",
+    "p5_nh0_nm0_nv0_002.jpg"
+   ],
+   "ok": true
+  },
+  {
+   "name": "ด่วน 4: HTTP",
+   "expected": 201,
+   "actual": 201,
+   "ok": true
+  },
+  {
+   "name": "ด่วน 4: จำนวนที่รับ",
+   "expected": 4,
+   "actual": 4,
+   "ok": true
+  },
+  {
+   "name": "ด่วน 4: OK ครบ",
+   "expected": 4,
+   "actual": 4,
+   "ok": true
+  },
+  {
+   "name": "ด่วน 4: data-urgent=true",
+   "expected": 4,
+   "actual": 4,
+   "ok": true
+  },
+  {
+   "name": "ด่วน 4: ชื่อครบ",
+   "expected": [
+    "p5_nh0_nm0_nv0_001.jpg",
+    "p5_nh0_nm0_nv0_002.jpg",
+    "p5_nh0_nm0_nv0_003.jpg",
+    "p5_nh0_nm0_nv0_004.jpg"
+   ],
+   "actual": [
+    "p5_nh0_nm0_nv0_001.jpg",
+    "p5_nh0_nm0_nv0_002.jpg",
+    "p5_nh0_nm0_nv0_003.jpg",
+    "p5_nh0_nm0_nv0_004.jpg"
+   ],
+   "ok": true
+  },
+  {
+   "name": "ด่วน 5: HTTP",
+   "expected": 201,
+   "actual": 201,
+   "ok": true
+  },
+  {
+   "name": "ด่วน 5: จำนวนที่รับ",
+   "expected": 5,
+   "actual": 5,
+   "ok": true
+  },
+  {
+   "name": "ด่วน 5: OK ครบ",
+   "expected": 5,
+   "actual": 5,
+   "ok": true
+  },
+  {
+   "name": "ด่วน 5: data-urgent=true",
+   "expected": 5,
+   "actual": 5,
+   "ok": true
+  },
+  {
+   "name": "ด่วน 5: ชื่อครบ",
+   "expected": [
+    "p5_nh0_nm0_nv0_001.jpg",
+    "p5_nh0_nm0_nv0_002.jpg",
+    "p5_nh0_nm0_nv0_003.jpg",
+    "p5_nh0_nm0_nv0_004.jpg",
+    "p5_nh0_nm0_nv0_005.jpg"
+   ],
+   "actual": [
+    "p5_nh0_nm0_nv0_001.jpg",
+    "p5_nh0_nm0_nv0_002.jpg",
+    "p5_nh0_nm0_nv0_003.jpg",
+    "p5_nh0_nm0_nv0_004.jpg",
+    "p5_nh0_nm0_nv0_005.jpg"
+   ],
+   "ok": true
+  },
+  {
+   "name": "ด่วน 6: HTTP และรหัส",
+   "expected": [
+    400,
+    "G3_URGENT_SIZE"
+   ],
+   "actual": [
+    400,
+    "G3_URGENT_SIZE"
+   ],
+   "ok": true
+  },
+  {
+   "name": "ด่วน 6: มีข้อความใน submit-error",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "name": "ด่วน 6: แถวใน batches, items, blobs",
+   "expected": {
+    "batches": 0,
+    "items": 0,
+    "blobs": 0,
+    "overrides": 0
+   },
+   "actual": {
+    "batches": 0,
+    "items": 0,
+    "blobs": 0,
+    "overrides": 0
+   },
+   "ok": true
+  },
+  {
+   "name": "ด่วน 6: แถวในหน้าผล",
+   "expected": 0,
+   "actual": 0,
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "stacks": {
+  "1": [
+   "efb1d623e55d11e6eb072aea8002ea6948c3dc8590041bd79d3b4e6cc0d5783f  /app/lib/rules.js",
+   "c107e41a4487d091e1d6709adcb3f3b8c4efe3491c75a71f32cbb0aec5d3da04  /app/dispatcher/index.js",
+   "5e6f4b41a7f6d5fd8b4d540e8cfb1053cf1b864849f81c6b9d7ad10b2f028bde  /app/lib/api.js",
+   "mock",
+   "0",
+   "1",
+   "hw-40a-jfk4by"
+  ],
+  "2": [
+   "efb1d623e55d11e6eb072aea8002ea6948c3dc8590041bd79d3b4e6cc0d5783f  /app/lib/rules.js",
+   "c107e41a4487d091e1d6709adcb3f3b8c4efe3491c75a71f32cbb0aec5d3da04  /app/dispatcher/index.js",
+   "5e6f4b41a7f6d5fd8b4d540e8cfb1053cf1b864849f81c6b9d7ad10b2f028bde  /app/lib/api.js",
+   "mock",
+   "0",
+   "1",
+   "hw-40a-jfk4by"
+  ],
+  "3": [
+   "efb1d623e55d11e6eb072aea8002ea6948c3dc8590041bd79d3b4e6cc0d5783f  /app/lib/rules.js",
+   "c107e41a4487d091e1d6709adcb3f3b8c4efe3491c75a71f32cbb0aec5d3da04  /app/dispatcher/index.js",
+   "5e6f4b41a7f6d5fd8b4d540e8cfb1053cf1b864849f81c6b9d7ad10b2f028bde  /app/lib/api.js",
+   "mock",
+   "0",
+   "1",
+   "hw-40a-jfk4by"
+  ],
+  "4": [
+   "efb1d623e55d11e6eb072aea8002ea6948c3dc8590041bd79d3b4e6cc0d5783f  /app/lib/rules.js",
+   "c107e41a4487d091e1d6709adcb3f3b8c4efe3491c75a71f32cbb0aec5d3da04  /app/dispatcher/index.js",
+   "5e6f4b41a7f6d5fd8b4d540e8cfb1053cf1b864849f81c6b9d7ad10b2f028bde  /app/lib/api.js",
+   "mock",
+   "0",
+   "1",
+   "hw-40a-jfk4by"
+  ],
+  "5": [
+   "efb1d623e55d11e6eb072aea8002ea6948c3dc8590041bd79d3b4e6cc0d5783f  /app/lib/rules.js",
+   "c107e41a4487d091e1d6709adcb3f3b8c4efe3491c75a71f32cbb0aec5d3da04  /app/dispatcher/index.js",
+   "5e6f4b41a7f6d5fd8b4d540e8cfb1053cf1b864849f81c6b9d7ad10b2f028bde  /app/lib/api.js",
+   "mock",
+   "0",
+   "1",
+   "hw-40a-jfk4by"
+  ]
+ },
+ "image": "sha256:3f6000dd2007da4b7688c8d836388859305e960232272bdc5a6a488fa758de2f 2026-12-23T22:01:10.099588056+07:00"
+}

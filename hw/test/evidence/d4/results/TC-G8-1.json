@@ -1,0 +1,148 @@
+{
+ "id": "TC-G8-1",
+ "result": "PASS",
+ "started": "2026-12-23T14:39:32.773Z",
+ "seconds": 6.368,
+ "stamp": "hw-40a-jfk4by · AI_MODE=mock · commit unknown · 2026-12-23T14:39:38.640Z",
+ "input": "WARN → OK: ช่องว่าง · “ผ่าน” · 9 ตัว · 9 code points มีอีโมจิ · 10 ตัว แล้ว → ALERT 11 ตัว",
+ "expected": "สี่ครั้งแรก 400 ไม่เปลี่ยน · สองครั้งหลัง 200 ประวัติ WARN → OK → ALERT ค่าเดิม WARN",
+ "error": null,
+ "checks": [
+  {
+   "name": "เหตุผล “          ”",
+   "expected": [
+    400,
+    true
+   ],
+   "actual": [
+    400,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "name": "เหตุผล “ผ่าน”",
+   "expected": [
+    400,
+    true
+   ],
+   "actual": [
+    400,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "name": "เหตุผล “ 123456789 ”",
+   "expected": [
+    400,
+    true
+   ],
+   "actual": [
+    400,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "name": "เหตุผล “12345678😀”",
+   "expected": [
+    400,
+    true
+   ],
+   "actual": [
+    400,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "name": "หลังปฏิเสธ",
+   "expected": [
+    "WARN",
+    0
+   ],
+   "actual": [
+    "WARN",
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "10 ตัวอักษร",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "สถานะหลังแก้ครั้งแรก",
+   "expected": "OK",
+   "actual": "OK",
+   "ok": true
+  },
+  {
+   "name": "11 ตัวอักษร",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "สถานะและค่าเดิม",
+   "expected": [
+    "ALERT",
+    "WARN"
+   ],
+   "actual": [
+    "ALERT",
+    "WARN"
+   ],
+   "ok": true
+  },
+  {
+   "name": "ประวัติ",
+   "expected": [
+    {
+     "old_status": "WARN",
+     "new_status": "OK",
+     "reason": "1234567890",
+     "username": "reviewer1"
+    },
+    {
+     "old_status": "OK",
+     "new_status": "ALERT",
+     "reason": "12345678901",
+     "username": "reviewer1"
+    }
+   ],
+   "actual": [
+    {
+     "old_status": "WARN",
+     "new_status": "OK",
+     "reason": "1234567890",
+     "username": "reviewer1"
+    },
+    {
+     "old_status": "OK",
+     "new_status": "ALERT",
+     "reason": "12345678901",
+     "username": "reviewer1"
+    }
+   ],
+   "ok": true
+  },
+  {
+   "name": "หน้าจอมีผู้แก้ เวลา และเหตุผล",
+   "expected": [
+    true,
+    true,
+    true
+   ],
+   "actual": [
+    true,
+    true,
+    true
+   ],
+   "ok": true
+  }
+ ]
+}

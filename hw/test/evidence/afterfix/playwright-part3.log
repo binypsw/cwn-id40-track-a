@@ -1,0 +1,14 @@
+npm notice run npx
+npm notice run 'playwright' test tests/3-queue.spec.mjs --output /tmp/hw40fix/tr-3
+
+Running 7 tests using 1 worker
+
+  ✓  1 lib/fixture.mjs:218:3 › TC-G4-1 (8.0s)
+  ✓  2 lib/fixture.mjs:218:3 › TC-G4-2 (7.5s)
+  ✓  3 lib/fixture.mjs:218:3 › TC-G5-1 (7.1s)
+  ✓  4 lib/fixture.mjs:218:3 › TC-G6-1 (8.9s)
+  ✓  5 lib/fixture.mjs:218:3 › TC-G6-2 (11.9s)
+  ✓  6 lib/fixture.mjs:218:3 › TC-G6-3 (3.4s)
+  ✓  7 lib/fixture.mjs:218:3 › TC-LIST-1 (28.2s)
+
+  7 passed (1.3m)

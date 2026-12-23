@@ -1,0 +1,78 @@
+{
+ "id": "TC-KEY-1",
+ "result": "PASS",
+ "started": "2026-12-23T14:06:02.624Z",
+ "seconds": 4.494,
+ "stamp": "hw-40a-jfk4by · AI_MODE=mock · commit unknown · 2026-12-23T14:06:06.647Z",
+ "input": "POST /v1/detect ไม่มี Authorization · Bearer ผิด · ส่งผ่านเว็บ",
+ "expected": "401 สองครั้ง ไม่ถึง upstream · ผ่านเว็บ 200 และ request ID กับ upstream ตรงแถวผล",
+ "error": null,
+ "checks": [
+  {
+   "name": "ไม่มี Authorization",
+   "expected": 401,
+   "actual": 401,
+   "ok": true
+  },
+  {
+   "name": "Bearer ผิด",
+   "expected": 401,
+   "actual": 401,
+   "ok": true
+  },
+  {
+   "name": "ล็อกของคำขอที่ปฏิเสธ",
+   "expected": [
+    [
+     401,
+     "-"
+    ],
+    [
+     401,
+     "-"
+    ]
+   ],
+   "actual": [
+    [
+     401,
+     "-"
+    ],
+    [
+     401,
+     "-"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "ส่งผ่านเว็บ",
+   "expected": 201,
+   "actual": 201,
+   "ok": true
+  },
+  {
+   "name": "ผล",
+   "expected": "OK",
+   "actual": "OK",
+   "ok": true
+  },
+  {
+   "name": "ล็อกตรงแถวผล",
+   "expected": [
+    [
+     200,
+     "cda649bf49fa1e255081ee3906db748e",
+     "127.0.0.1:8201"
+    ]
+   ],
+   "actual": [
+    [
+     200,
+     "cda649bf49fa1e255081ee3906db748e",
+     "127.0.0.1:8201"
+    ]
+   ],
+   "ok": true
+  }
+ ]
+}

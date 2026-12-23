@@ -1,0 +1,66 @@
+{
+ "id": "TC-R2-1",
+ "result": "PASS",
+ "started": "2026-12-23T14:28:56.693Z",
+ "seconds": 2.105,
+ "stamp": "hw-40a-jfk4by · AI_MODE=mock · commit unknown · 2026-12-23T14:28:58.305Z",
+ "input": "p5_nh0_nm0_nv0.jpg",
+ "expected": "5,0,0,0 → OK",
+ "error": null,
+ "checks": [
+  {
+   "name": "HTTP ส่งชุด",
+   "expected": 201,
+   "actual": 201,
+   "ok": true
+  },
+  {
+   "name": "ชื่อไฟล์",
+   "expected": "p5_nh0_nm0_nv0.jpg",
+   "actual": "p5_nh0_nm0_nv0.jpg",
+   "ok": true
+  },
+  {
+   "name": "ไซต์",
+   "expected": "U1",
+   "actual": "U1",
+   "ok": true
+  },
+  {
+   "name": "P,NH,NM,NV",
+   "expected": "5,0,0,0",
+   "actual": "5,0,0,0",
+   "ok": true
+  },
+  {
+   "name": "data-status",
+   "expected": "OK",
+   "actual": "OK",
+   "ok": true
+  },
+  {
+   "name": "data-original-status",
+   "expected": "OK",
+   "actual": "OK",
+   "ok": true
+  },
+  {
+   "name": "data-seq",
+   "expected": "1",
+   "actual": "1",
+   "ok": true
+  },
+  {
+   "name": "data-attempts",
+   "expected": "1",
+   "actual": "1",
+   "ok": true
+  },
+  {
+   "name": "data-urgent",
+   "expected": "false",
+   "actual": "false",
+   "ok": true
+  }
+ ]
+}

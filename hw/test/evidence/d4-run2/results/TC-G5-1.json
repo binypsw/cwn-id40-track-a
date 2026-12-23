@@ -1,0 +1,190 @@
+{
+ "id": "TC-G5-1",
+ "result": "PASS",
+ "started": "2026-12-23T14:18:04.249Z",
+ "seconds": 6.807,
+ "stamp": "hw-40a-jfk4by · AI_MODE=mock · commit unknown · 2026-12-23T14:18:10.481Z",
+ "input": "ok · fail2 · poison ในชุดเดียว แล้วส่ง poison ใหม่",
+ "expected": "OK/1 · WARN/3 · ERROR/3 รวม 7 คำขอ ไม่มีครั้งที่ 4 · แถวใหม่ QUEUED/0 · ขอบ 60 s",
+ "error": null,
+ "checks": [
+  {
+   "name": "ส่งชุด",
+   "expected": 201,
+   "actual": 201,
+   "ok": true
+  },
+  {
+   "name": "ผล/จำนวนครั้ง",
+   "expected": [
+    "OK/1",
+    "WARN/3",
+    "ERROR/3"
+   ],
+   "actual": [
+    "OK/1",
+    "WARN/3",
+    "ERROR/3"
+   ],
+   "ok": true
+  },
+  {
+   "name": "สถานะในล็อก NGINX",
+   "expected": [
+    200,
+    200,
+    500,
+    500,
+    500,
+    500,
+    500
+   ],
+   "actual": [
+    200,
+    200,
+    500,
+    500,
+    500,
+    500,
+    500
+   ],
+   "ok": true
+  },
+  {
+   "name": "HTTP ต่อรูป",
+   "expected": [
+    [
+     200
+    ],
+    [
+     500,
+     500,
+     200
+    ],
+    [
+     500,
+     500,
+     500
+    ]
+   ],
+   "actual": [
+    [
+     200
+    ],
+    [
+     500,
+     500,
+     200
+    ],
+    [
+     500,
+     500,
+     500
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "request ID ทุกครั้งพบในล็อก",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "name": "seq ต่อรูปคงเดิม",
+   "expected": [
+    "1",
+    "2",
+    "3"
+   ],
+   "actual": [
+    "1",
+    "2",
+    "3"
+   ],
+   "ok": true
+  },
+  {
+   "name": "ส่ง poison ใหม่",
+   "expected": 201,
+   "actual": 201,
+   "ok": true
+  },
+  {
+   "name": "แถวใหม่และแถวเก่า",
+   "expected": [
+    [
+     "QUEUED",
+     0,
+     true
+    ],
+    [
+     "ERROR",
+     3,
+     false
+    ]
+   ],
+   "actual": [
+    [
+     "QUEUED",
+     0,
+     true
+    ],
+    [
+     "ERROR",
+     3,
+     false
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "ID ต่างกัน",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "name": "ฟังก์ชันตัดสิน 59,999 / 60,000 / 60,001 ms",
+   "expected": [
+    "OK",
+    "OK",
+    "PROCESSING"
+   ],
+   "actual": [
+    "OK",
+    "OK",
+    "PROCESSING"
+   ],
+   "ok": true
+  },
+  {
+   "name": "ฟังก์ชันตัดสิน ไม่มี answer 3 ครั้ง",
+   "expected": [
+    "PROCESSING",
+    "PROCESSING",
+    "ERROR"
+   ],
+   "actual": [
+    "PROCESSING",
+    "PROCESSING",
+    "ERROR"
+   ],
+   "ok": true
+  },
+  {
+   "name": "ฟังก์ชันตัดสิน P=1000 3 ครั้ง",
+   "expected": [
+    "PROCESSING",
+    "PROCESSING",
+    "ERROR"
+   ],
+   "actual": [
+    "PROCESSING",
+    "PROCESSING",
+    "ERROR"
+   ],
+   "ok": true
+  }
+ ]
+}

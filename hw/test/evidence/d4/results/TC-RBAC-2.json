@@ -1,0 +1,674 @@
+{
+ "id": "TC-RBAC-2",
+ "result": "PASS",
+ "started": "2026-12-23T14:37:27.664Z",
+ "seconds": 11.676,
+ "stamp": "hw-40a-jfk4by · AI_MODE=mock · commit unknown · 2026-12-23T14:37:38.842Z",
+ "input": "5 หน้าและ 6 API × staff1, staff2, reviewer1, admin1, ไม่มี session",
+ "expected": "ตรงตารางสิทธิ์ · ผิดบทบาท 403 · ไม่มี session 401 · การปฏิเสธไม่เปลี่ยนข้อมูล",
+ "error": null,
+ "checks": [
+  {
+   "name": "staff1 หน้า /submit",
+   "expected": "/submit",
+   "actual": "/submit",
+   "ok": true
+  },
+  {
+   "name": "staff1 หน้า /results",
+   "expected": "/results",
+   "actual": "/results",
+   "ok": true
+  },
+  {
+   "name": "staff1 หน้า /report",
+   "expected": "/login",
+   "actual": "/login",
+   "ok": true
+  },
+  {
+   "name": "staff1 หน้า /telemetry",
+   "expected": "/login",
+   "actual": "/login",
+   "ok": true
+  },
+  {
+   "name": "staff1 API 1 submit",
+   "expected": 201,
+   "actual": 201,
+   "ok": true
+  },
+  {
+   "name": "staff1 API 2 results",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "staff1 เห็นเฉพาะไซต์ตน",
+   "expected": [
+    "U1"
+   ],
+   "actual": [
+    "U1"
+   ],
+   "ok": true
+  },
+  {
+   "name": "staff1 API 3 override",
+   "expected": 403,
+   "actual": 403,
+   "ok": true
+  },
+  {
+   "name": "staff1 API 3 override: ข้อมูลคงเดิม",
+   "expected": {
+    "batches": 3,
+    "items": 3,
+    "blobs": 3,
+    "overrides": 0
+   },
+   "actual": {
+    "batches": 3,
+    "items": 3,
+    "blobs": 3,
+    "overrides": 0
+   },
+   "ok": true
+  },
+  {
+   "name": "staff1 API 4 report",
+   "expected": 403,
+   "actual": 403,
+   "ok": true
+  },
+  {
+   "name": "staff1 API 4 report: ข้อมูลคงเดิม",
+   "expected": {
+    "batches": 3,
+    "items": 3,
+    "blobs": 3,
+    "overrides": 0
+   },
+   "actual": {
+    "batches": 3,
+    "items": 3,
+    "blobs": 3,
+    "overrides": 0
+   },
+   "ok": true
+  },
+  {
+   "name": "staff1 API 5 report",
+   "expected": 403,
+   "actual": 403,
+   "ok": true
+  },
+  {
+   "name": "staff1 API 5 report: ข้อมูลคงเดิม",
+   "expected": {
+    "batches": 3,
+    "items": 3,
+    "blobs": 3,
+    "overrides": 0
+   },
+   "actual": {
+    "batches": 3,
+    "items": 3,
+    "blobs": 3,
+    "overrides": 0
+   },
+   "ok": true
+  },
+  {
+   "name": "staff1 API 6 telemetry",
+   "expected": 403,
+   "actual": 403,
+   "ok": true
+  },
+  {
+   "name": "staff1 API 6 telemetry: ข้อมูลคงเดิม",
+   "expected": {
+    "batches": 3,
+    "items": 3,
+    "blobs": 3,
+    "overrides": 0
+   },
+   "actual": {
+    "batches": 3,
+    "items": 3,
+    "blobs": 3,
+    "overrides": 0
+   },
+   "ok": true
+  },
+  {
+   "name": "staff2 หน้า /submit",
+   "expected": "/submit",
+   "actual": "/submit",
+   "ok": true
+  },
+  {
+   "name": "staff2 หน้า /results",
+   "expected": "/results",
+   "actual": "/results",
+   "ok": true
+  },
+  {
+   "name": "staff2 หน้า /report",
+   "expected": "/login",
+   "actual": "/login",
+   "ok": true
+  },
+  {
+   "name": "staff2 หน้า /telemetry",
+   "expected": "/login",
+   "actual": "/login",
+   "ok": true
+  },
+  {
+   "name": "staff2 API 1 submit",
+   "expected": 201,
+   "actual": 201,
+   "ok": true
+  },
+  {
+   "name": "staff2 API 2 results",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "staff2 เห็นเฉพาะไซต์ตน",
+   "expected": [
+    "U2"
+   ],
+   "actual": [
+    "U2"
+   ],
+   "ok": true
+  },
+  {
+   "name": "staff2 API 3 override",
+   "expected": 403,
+   "actual": 403,
+   "ok": true
+  },
+  {
+   "name": "staff2 API 3 override: ข้อมูลคงเดิม",
+   "expected": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 0
+   },
+   "actual": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 0
+   },
+   "ok": true
+  },
+  {
+   "name": "staff2 API 4 report",
+   "expected": 403,
+   "actual": 403,
+   "ok": true
+  },
+  {
+   "name": "staff2 API 4 report: ข้อมูลคงเดิม",
+   "expected": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 0
+   },
+   "actual": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 0
+   },
+   "ok": true
+  },
+  {
+   "name": "staff2 API 5 report",
+   "expected": 403,
+   "actual": 403,
+   "ok": true
+  },
+  {
+   "name": "staff2 API 5 report: ข้อมูลคงเดิม",
+   "expected": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 0
+   },
+   "actual": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 0
+   },
+   "ok": true
+  },
+  {
+   "name": "staff2 API 6 telemetry",
+   "expected": 403,
+   "actual": 403,
+   "ok": true
+  },
+  {
+   "name": "staff2 API 6 telemetry: ข้อมูลคงเดิม",
+   "expected": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 0
+   },
+   "actual": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 0
+   },
+   "ok": true
+  },
+  {
+   "name": "reviewer1 หน้า /submit",
+   "expected": "/login",
+   "actual": "/login",
+   "ok": true
+  },
+  {
+   "name": "reviewer1 หน้า /results",
+   "expected": "/results",
+   "actual": "/results",
+   "ok": true
+  },
+  {
+   "name": "reviewer1 หน้า /report",
+   "expected": "/report",
+   "actual": "/report",
+   "ok": true
+  },
+  {
+   "name": "reviewer1 หน้า /telemetry",
+   "expected": "/login",
+   "actual": "/login",
+   "ok": true
+  },
+  {
+   "name": "reviewer1 API 1 submit",
+   "expected": 403,
+   "actual": 403,
+   "ok": true
+  },
+  {
+   "name": "reviewer1 API 1 submit: ข้อมูลคงเดิม",
+   "expected": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 0
+   },
+   "actual": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 0
+   },
+   "ok": true
+  },
+  {
+   "name": "reviewer1 API 2 results",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "reviewer1 API 3 override",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "reviewer1 API 4 report",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "reviewer1 API 5 report",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "reviewer1 API 6 telemetry",
+   "expected": 403,
+   "actual": 403,
+   "ok": true
+  },
+  {
+   "name": "reviewer1 API 6 telemetry: ข้อมูลคงเดิม",
+   "expected": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "actual": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "ok": true
+  },
+  {
+   "name": "admin1 หน้า /submit",
+   "expected": "/login",
+   "actual": "/login",
+   "ok": true
+  },
+  {
+   "name": "admin1 หน้า /results",
+   "expected": "/login",
+   "actual": "/login",
+   "ok": true
+  },
+  {
+   "name": "admin1 หน้า /report",
+   "expected": "/login",
+   "actual": "/login",
+   "ok": true
+  },
+  {
+   "name": "admin1 หน้า /telemetry",
+   "expected": "/telemetry",
+   "actual": "/telemetry",
+   "ok": true
+  },
+  {
+   "name": "admin1 API 1 submit",
+   "expected": 403,
+   "actual": 403,
+   "ok": true
+  },
+  {
+   "name": "admin1 API 1 submit: ข้อมูลคงเดิม",
+   "expected": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "actual": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "ok": true
+  },
+  {
+   "name": "admin1 API 2 results",
+   "expected": 403,
+   "actual": 403,
+   "ok": true
+  },
+  {
+   "name": "admin1 API 2 results: ข้อมูลคงเดิม",
+   "expected": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "actual": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "ok": true
+  },
+  {
+   "name": "admin1 API 3 override",
+   "expected": 403,
+   "actual": 403,
+   "ok": true
+  },
+  {
+   "name": "admin1 API 3 override: ข้อมูลคงเดิม",
+   "expected": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "actual": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "ok": true
+  },
+  {
+   "name": "admin1 API 4 report",
+   "expected": 403,
+   "actual": 403,
+   "ok": true
+  },
+  {
+   "name": "admin1 API 4 report: ข้อมูลคงเดิม",
+   "expected": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "actual": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "ok": true
+  },
+  {
+   "name": "admin1 API 5 report",
+   "expected": 403,
+   "actual": 403,
+   "ok": true
+  },
+  {
+   "name": "admin1 API 5 report: ข้อมูลคงเดิม",
+   "expected": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "actual": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "ok": true
+  },
+  {
+   "name": "admin1 API 6 telemetry",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "none หน้า /submit",
+   "expected": "/login",
+   "actual": "/login",
+   "ok": true
+  },
+  {
+   "name": "none หน้า /results",
+   "expected": "/login",
+   "actual": "/login",
+   "ok": true
+  },
+  {
+   "name": "none หน้า /report",
+   "expected": "/login",
+   "actual": "/login",
+   "ok": true
+  },
+  {
+   "name": "none หน้า /telemetry",
+   "expected": "/login",
+   "actual": "/login",
+   "ok": true
+  },
+  {
+   "name": "none API 1 submit",
+   "expected": 401,
+   "actual": 401,
+   "ok": true
+  },
+  {
+   "name": "none API 1 submit: ข้อมูลคงเดิม",
+   "expected": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "actual": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "ok": true
+  },
+  {
+   "name": "none API 2 results",
+   "expected": 401,
+   "actual": 401,
+   "ok": true
+  },
+  {
+   "name": "none API 2 results: ข้อมูลคงเดิม",
+   "expected": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "actual": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "ok": true
+  },
+  {
+   "name": "none API 3 override",
+   "expected": 401,
+   "actual": 401,
+   "ok": true
+  },
+  {
+   "name": "none API 3 override: ข้อมูลคงเดิม",
+   "expected": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "actual": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "ok": true
+  },
+  {
+   "name": "none API 4 report",
+   "expected": 401,
+   "actual": 401,
+   "ok": true
+  },
+  {
+   "name": "none API 4 report: ข้อมูลคงเดิม",
+   "expected": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "actual": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "ok": true
+  },
+  {
+   "name": "none API 5 report",
+   "expected": 401,
+   "actual": 401,
+   "ok": true
+  },
+  {
+   "name": "none API 5 report: ข้อมูลคงเดิม",
+   "expected": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "actual": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "ok": true
+  },
+  {
+   "name": "none API 6 telemetry",
+   "expected": 401,
+   "actual": 401,
+   "ok": true
+  },
+  {
+   "name": "none API 6 telemetry: ข้อมูลคงเดิม",
+   "expected": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "actual": {
+    "batches": 4,
+    "items": 4,
+    "blobs": 4,
+    "overrides": 1
+   },
+   "ok": true
+  },
+  {
+   "name": "ประวัติแก้ผลทั้งหมด (reviewer1 เท่านั้น)",
+   "expected": 1,
+   "actual": 1,
+   "ok": true
+  }
+ ]
+}

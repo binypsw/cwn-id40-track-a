@@ -1,0 +1,5 @@
+- 2026-12-23T11:29:44Z B08: อ่านโจทย์/README/DESIGN/B07 ครบ · กำลังเขียน serve/serve.py แล้วต่อด้วย launch, nginx, loadgen, run_all_remote, RUNBOOK · ซ้อมใน /tmp/b08
+- 2026-12-23T11:31:03Z B08: เขียน serve.py, nginx 3 ไฟล์, launch_2gpu.sh, loadgen/run_loadgen.py แล้ว · ต่อไปซ้อมบน CPU ใน /tmp/b08 และเขียน run_all_remote.sh, RUNBOOK.md
+- 2026-12-23T11:31:50Z B08: เขียน run_all_remote.sh, RUNBOOK.md แล้ว · กำลังซ้อมจริงบน CPU
+- 2026-12-23T11:45:55Z B08 (yolo2 รอบ 2): พบไฟล์จากรอบก่อนครบ (หมดเวลา 600 วิ) · กำลังอ่านทวนกับโปรโตคอลและซ้อม CPU ต่อ
+- 2026-12-23T11:48:32Z B08 (yolo2 รอบ 2): ซ้อมโหลดสูง N=32-128 และ Failover 64 คนผ่าน error 0 · request_id 1:1 64,851 คำขอ · กำลังปิดงาน

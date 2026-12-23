@@ -1,0 +1,352 @@
+[
+ {
+  "id": "TC-API-1",
+  "scenes": 12,
+  "seconds": 8.8,
+  "recorded_s": 5.689,
+  "bytes": 354883
+ },
+ {
+  "id": "TC-AUTH-1",
+  "scenes": 19,
+  "seconds": 10.1,
+  "recorded_s": 6.235,
+  "bytes": 394422
+ },
+ {
+  "id": "TC-BOOT-1",
+  "scenes": 7,
+  "seconds": 6.8,
+  "recorded_s": 4.792,
+  "bytes": 245828
+ },
+ {
+  "id": "TC-FO-1",
+  "scenes": 15,
+  "seconds": 13.6,
+  "recorded_s": 33.984,
+  "bytes": 592346
+ },
+ {
+  "id": "TC-G1-1",
+  "scenes": 22,
+  "seconds": 14.4,
+  "recorded_s": 12.098,
+  "bytes": 569920
+ },
+ {
+  "id": "TC-G10-1",
+  "scenes": 8,
+  "seconds": 8.3,
+  "recorded_s": 11.305,
+  "bytes": 301893
+ },
+ {
+  "id": "TC-G11-1",
+  "scenes": 2,
+  "seconds": 3.7,
+  "recorded_s": 1.57,
+  "bytes": 124004
+ },
+ {
+  "id": "TC-G2-1",
+  "scenes": 12,
+  "seconds": 8.3,
+  "recorded_s": 5.13,
+  "bytes": 296547
+ },
+ {
+  "id": "TC-G2-2",
+  "scenes": 9,
+  "seconds": 7.5,
+  "recorded_s": 5.001,
+  "bytes": 257767
+ },
+ {
+  "id": "TC-G3-1",
+  "scenes": 21,
+  "seconds": 13.4,
+  "recorded_s": 10.234,
+  "bytes": 514742
+ },
+ {
+  "id": "TC-G4-1",
+  "scenes": 10,
+  "seconds": 8.7,
+  "recorded_s": 6.554,
+  "bytes": 331120
+ },
+ {
+  "id": "TC-G4-2",
+  "scenes": 15,
+  "seconds": 10,
+  "recorded_s": 6.93,
+  "bytes": 385259
+ },
+ {
+  "id": "TC-G5-1",
+  "scenes": 8,
+  "seconds": 7.9,
+  "recorded_s": 6.539,
+  "bytes": 290271
+ },
+ {
+  "id": "TC-G6-1",
+  "scenes": 20,
+  "seconds": 11.1,
+  "recorded_s": 7.724,
+  "bytes": 408828
+ },
+ {
+  "id": "TC-G6-2",
+  "scenes": 32,
+  "seconds": 15.2,
+  "recorded_s": 10.863,
+  "bytes": 509798
+ },
+ {
+  "id": "TC-G6-3",
+  "scenes": 6,
+  "seconds": 5.2,
+  "recorded_s": 2.416,
+  "bytes": 160568
+ },
+ {
+  "id": "TC-G8-1",
+  "scenes": 19,
+  "seconds": 9.9,
+  "recorded_s": 6.069,
+  "bytes": 508038
+ },
+ {
+  "id": "TC-G8-2",
+  "scenes": 23,
+  "seconds": 13.3,
+  "recorded_s": 9.618,
+  "bytes": 702234
+ },
+ {
+  "id": "TC-G9-1",
+  "scenes": 6,
+  "seconds": 8.4,
+  "recorded_s": 8.54,
+  "bytes": 263269
+ },
+ {
+  "id": "TC-G9-2",
+  "scenes": 5,
+  "seconds": 7.1,
+  "recorded_s": 26.101,
+  "bytes": 211130
+ },
+ {
+  "id": "TC-G9-3",
+  "scenes": 10,
+  "seconds": 6.8,
+  "recorded_s": 3.517,
+  "bytes": 304146
+ },
+ {
+  "id": "TC-KEY-1",
+  "scenes": 4,
+  "seconds": 4.6,
+  "recorded_s": 2.999,
+  "bytes": 152273
+ },
+ {
+  "id": "TC-LB-1",
+  "scenes": 8,
+  "seconds": 6.8,
+  "recorded_s": 5.967,
+  "bytes": 264272
+ },
+ {
+  "id": "TC-LIST-1",
+  "scenes": 15,
+  "seconds": 9.8,
+  "recorded_s": 8.03,
+  "bytes": 496322
+ },
+ {
+  "id": "TC-MOCK-1",
+  "scenes": 4,
+  "seconds": 4.3,
+  "recorded_s": 1.799,
+  "bytes": 142458
+ },
+ {
+  "id": "TC-PRI-1",
+  "scenes": 4,
+  "seconds": 4.4,
+  "recorded_s": 1.801,
+  "bytes": 146504
+ },
+ {
+  "id": "TC-PRI-2",
+  "scenes": 4,
+  "seconds": 4.4,
+  "recorded_s": 1.833,
+  "bytes": 146609
+ },
+ {
+  "id": "TC-PRI-3",
+  "scenes": 4,
+  "seconds": 4.4,
+  "recorded_s": 1.818,
+  "bytes": 145369
+ },
+ {
+  "id": "TC-PRI-4",
+  "scenes": 4,
+  "seconds": 4.4,
+  "recorded_s": 1.802,
+  "bytes": 146622
+ },
+ {
+  "id": "TC-R1-1",
+  "scenes": 4,
+  "seconds": 4.4,
+  "recorded_s": 1.864,
+  "bytes": 145524
+ },
+ {
+  "id": "TC-R1-2",
+  "scenes": 5,
+  "seconds": 4.6,
+  "recorded_s": 1.816,
+  "bytes": 151807
+ },
+ {
+  "id": "TC-R1-3",
+  "scenes": 4,
+  "seconds": 4.4,
+  "recorded_s": 1.816,
+  "bytes": 146729
+ },
+ {
+  "id": "TC-R2-1",
+  "scenes": 4,
+  "seconds": 4.4,
+  "recorded_s": 1.785,
+  "bytes": 145714
+ },
+ {
+  "id": "TC-R2-2",
+  "scenes": 4,
+  "seconds": 4.4,
+  "recorded_s": 1.803,
+  "bytes": 146107
+ },
+ {
+  "id": "TC-R2-3",
+  "scenes": 4,
+  "seconds": 4.4,
+  "recorded_s": 1.818,
+  "bytes": 146885
+ },
+ {
+  "id": "TC-R2-4",
+  "scenes": 4,
+  "seconds": 4.3,
+  "recorded_s": 1.807,
+  "bytes": 144674
+ },
+ {
+  "id": "TC-R3-0",
+  "scenes": 4,
+  "seconds": 4.3,
+  "recorded_s": 1.806,
+  "bytes": 143632
+ },
+ {
+  "id": "TC-R3-1",
+  "scenes": 4,
+  "seconds": 4.4,
+  "recorded_s": 1.819,
+  "bytes": 146269
+ },
+ {
+  "id": "TC-R3-2",
+  "scenes": 4,
+  "seconds": 4.4,
+  "recorded_s": 1.784,
+  "bytes": 146487
+ },
+ {
+  "id": "TC-R3-3",
+  "scenes": 4,
+  "seconds": 4.4,
+  "recorded_s": 1.801,
+  "bytes": 147017
+ },
+ {
+  "id": "TC-R3-4",
+  "scenes": 4,
+  "seconds": 4.4,
+  "recorded_s": 1.818,
+  "bytes": 146408
+ },
+ {
+  "id": "TC-R3-5",
+  "scenes": 4,
+  "seconds": 4.4,
+  "recorded_s": 1.817,
+  "bytes": 146696
+ },
+ {
+  "id": "TC-R4-1",
+  "scenes": 4,
+  "seconds": 4.4,
+  "recorded_s": 1.819,
+  "bytes": 146095
+ },
+ {
+  "id": "TC-R4-2",
+  "scenes": 4,
+  "seconds": 4.4,
+  "recorded_s": 1.801,
+  "bytes": 145527
+ },
+ {
+  "id": "TC-R4-3",
+  "scenes": 4,
+  "seconds": 4.4,
+  "recorded_s": 1.803,
+  "bytes": 145541
+ },
+ {
+  "id": "TC-R4-4",
+  "scenes": 4,
+  "seconds": 4.4,
+  "recorded_s": 1.8,
+  "bytes": 146062
+ },
+ {
+  "id": "TC-R4-5",
+  "scenes": 4,
+  "seconds": 4.3,
+  "recorded_s": 1.802,
+  "bytes": 144583
+ },
+ {
+  "id": "TC-R4-6",
+  "scenes": 4,
+  "seconds": 4.4,
+  "recorded_s": 1.818,
+  "bytes": 146466
+ },
+ {
+  "id": "TC-RBAC-1",
+  "scenes": 9,
+  "seconds": 7.3,
+  "recorded_s": 4.636,
+  "bytes": 253788
+ },
+ {
+  "id": "TC-RBAC-2",
+  "scenes": 23,
+  "seconds": 13.2,
+  "recorded_s": 10.87,
+  "bytes": 474389
+ }
+]

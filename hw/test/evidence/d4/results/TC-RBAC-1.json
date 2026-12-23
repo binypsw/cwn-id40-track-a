@@ -1,0 +1,124 @@
+{
+ "id": "TC-RBAC-1",
+ "result": "PASS",
+ "started": "2026-12-23T14:37:22.711Z",
+ "seconds": 4.912,
+ "stamp": "hw-40a-jfk4by · AI_MODE=mock · commit unknown · 2026-12-23T14:37:27.126Z",
+ "input": "gate_U1.jpg (staff1) · gate_U2.jpg (staff2)",
+ "expected": "staff เห็น 1 รูปของตน ไม่มีปุ่มแก้ · reviewer เห็น 2 ไซต์พร้อมปุ่ม · admin อ่านผลไม่ได้",
+ "error": null,
+ "checks": [
+  {
+   "name": "staff1 ส่ง",
+   "expected": 201,
+   "actual": 201,
+   "ok": true
+  },
+  {
+   "name": "staff2 ส่ง",
+   "expected": 201,
+   "actual": 201,
+   "ok": true
+  },
+  {
+   "name": "staff1 หน้าผล",
+   "expected": [
+    [
+     "gate_U1.jpg",
+     "U1"
+    ]
+   ],
+   "actual": [
+    [
+     "gate_U1.jpg",
+     "U1"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "staff1 ปุ่ม override-open",
+   "expected": 0,
+   "actual": 0,
+   "ok": true
+  },
+  {
+   "name": "staff1 GET /api/items",
+   "expected": [
+    "U1"
+   ],
+   "actual": [
+    "U1"
+   ],
+   "ok": true
+  },
+  {
+   "name": "staff2 หน้าผล",
+   "expected": [
+    [
+     "gate_U2.jpg",
+     "U2"
+    ]
+   ],
+   "actual": [
+    [
+     "gate_U2.jpg",
+     "U2"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "staff2 ปุ่ม override-open",
+   "expected": 0,
+   "actual": 0,
+   "ok": true
+  },
+  {
+   "name": "staff2 GET /api/items",
+   "expected": [
+    "U2"
+   ],
+   "actual": [
+    "U2"
+   ],
+   "ok": true
+  },
+  {
+   "name": "reviewer1 เห็นไซต์",
+   "expected": [
+    "U1",
+    "U2"
+   ],
+   "actual": [
+    "U1",
+    "U2"
+   ],
+   "ok": true
+  },
+  {
+   "name": "reviewer1 ปุ่ม override-open",
+   "expected": 2,
+   "actual": 2,
+   "ok": true
+  },
+  {
+   "name": "reviewer1 GET /api/items",
+   "expected": 2,
+   "actual": 2,
+   "ok": true
+  },
+  {
+   "name": "admin1 เปิด /results",
+   "expected": "/login",
+   "actual": "/login",
+   "ok": true
+  },
+  {
+   "name": "admin1 GET /api/items",
+   "expected": 403,
+   "actual": 403,
+   "ok": true
+  }
+ ]
+}

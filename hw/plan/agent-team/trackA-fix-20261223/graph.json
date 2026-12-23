@@ -1,0 +1,31 @@
+{
+ "goal": "SiteGate แทร็ก A: แก้บั๊ก B05 ตาม CODE-REVIEW.md แล้วทดสอบซ้ำ (รอบแก้ หลัง B09 ไม่ APPROVED)",
+ "defaults": {
+  "difficulty": 2,
+  "timeout": 2400
+ },
+ "nodes": [
+  {
+   "id": "F1",
+   "depends_on": [],
+   "difficulty": 2,
+   "cwd": "/workspace/plans/trackA/app",
+   "timeout": 2400,
+   "account": "yolo",
+   "type": "task",
+   "prompt": "คุณทำบล็อก F1 (งานแก้บั๊ก). อ่าน /workspace/plans/trackA/app/hw/test/CODE-REVIEW.md ส่วนที่ 4 (Patch สำหรับ B05) และข้อพบ CR-01, CR-02, CR-04, CR-08, CR-09. ใช้ patch กับ hw/app/web/dispatcher/index.js และ hw/app/web/lib/api.js (แก้เฉพาะสองไฟล์นี้ ห้ามแตะไฟล์อื่น ห้ามแตะ rules.js). แล้วรัน unit test ที่มี (node --test hw/test/rules.test.mjs และ test ของ dispatcher ถ้ามี) ต้องผ่าน. ถ้า patch ใช้ตรง ๆ ไม่ได้ ให้แก้ตามเจตนาของข้อพบและบอกว่าเบี่ยงอย่างไร. เขียนผลลง hw/test/FIX-B05.md (ไฟล์เดิมของสองไฟล์ที่แก้ก่อน-หลัง sha256 ก่อน-หลัง ผลรัน test จริง ข้อที่ยังไม่ผ่าน). ห้ามอ่านโค้ดผู้สอบอื่น ห้ามใส่ key. ตอบ 1-2 บรรทัดว่าผ่านหรือไม่."
+  },
+  {
+   "id": "F2",
+   "depends_on": [
+    "F1"
+   ],
+   "difficulty": 3,
+   "cwd": "/workspace/plans/trackA/app",
+   "timeout": 2400,
+   "account": "yolo",
+   "type": "task",
+   "prompt": "คุณทำบล็อก F2 (รัน e2e ซ้ำหลังแก้ F1). อ่าน hw/test/FIX-B05.md และ hw/test/TEST-REPORT.md (วิธีรัน Playwright e2e ที่ B12 ใช้). build เว็บใหม่จากโค้ดที่แก้ แล้วรัน e2e ชุดเดิมทุก TC ในโหมดจำลอง (AI_MODE=mock) ให้ได้ผลเทียบรอบก่อน. เขียน hw/test/TEST-REPORT-AFTERFIX.md: จำนวนผ่าน/ไม่ผ่านต่อ TC เทียบ TEST-REPORT.md และอธิบายข้อที่ต่างตามจริง (ห้ามแต่งผล ห้ามแก้ผลเดิม). อย่าลบหรือเขียนทับ TEST-REPORT.md เดิม. ใช้ docker compose project ชื่อ hw40fix และพอร์ตที่ไม่ชนกับของเดิม. เมื่อเสร็จให้หยุด compose ของคุณ. ตอบ 1-2 บรรทัด."
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "id": "TC-G9-1",
+ "result": "PASS",
+ "started": "2026-12-23T14:04:50.835Z",
+ "seconds": 8.965,
+ "stamp": "hw-40a-jfk4by · AI_MODE=mock · commit unknown · 2026-12-23T14:04:59.235Z",
+ "input": "ว่าง · INVALID 3 + ERROR 1 · OK 1 · WARN 1 · OK 1 + ALERT 1 พร้อมรายการค้าง 2",
+ "expected": "total 0,4,1,1,2 · NA, NA, 100.0, 0.0, 50.0 · แดงสองชุดท้าย",
+ "error": null,
+ "checks": [
+  {
+   "name": "มี PROCESSING และ QUEUED ค้าง",
+   "expected": [
+    "PROCESSING",
+    "QUEUED"
+   ],
+   "actual": [
+    "PROCESSING",
+    "QUEUED"
+   ],
+   "ok": true
+  },
+  {
+   "name": "ว่าง",
+   "expected": "0 0 0 0 0 0 NA none",
+   "actual": "0 0 0 0 0 0 NA none",
+   "ok": true
+  },
+  {
+   "name": "ว่าง: U2",
+   "expected": "0 0 0 0 0 0 NA none",
+   "actual": "0 0 0 0 0 0 NA none",
+   "ok": true
+  },
+  {
+   "name": "ว่าง: ตัวเลขและสีบนจอตรง attribute",
+   "expected": [
+    "0 0 0 0 0 0",
+    "NA",
+    false
+   ],
+   "actual": [
+    "0 0 0 0 0 0",
+    "NA",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "name": "มี PROCESSING และ QUEUED ค้าง",
+   "expected": [
+    "PROCESSING",
+    "QUEUED"
+   ],
+   "actual": [
+    "PROCESSING",
+    "QUEUED"
+   ],
+   "ok": true
+  },
+  {
+   "name": "INVALID 3 + ERROR 1",
+   "expected": "4 0 0 0 3 1 NA none",
+   "actual": "4 0 0 0 3 1 NA none",
+   "ok": true
+  },
+  {
+   "name": "INVALID 3 + ERROR 1: U2",
+   "expected": "0 0 0 0 0 0 NA none",
+   "actual": "0 0 0 0 0 0 NA none",
+   "ok": true
+  },
+  {
+   "name": "INVALID 3 + ERROR 1: ตัวเลขและสีบนจอตรง attribute",
+   "expected": [
+    "4 0 0 0 3 1",
+    "NA",
+    false
+   ],
+   "actual": [
+    "4 0 0 0 3 1",
+    "NA",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "name": "มี PROCESSING และ QUEUED ค้าง",
+   "expected": [
+    "PROCESSING",
+    "QUEUED"
+   ],
+   "actual": [
+    "PROCESSING",
+    "QUEUED"
+   ],
+   "ok": true
+  },
+  {
+   "name": "OK 1",
+   "expected": "1 1 0 0 0 0 100.0 none",
+   "actual": "1 1 0 0 0 0 100.0 none",
+   "ok": true
+  },
+  {
+   "name": "OK 1: U2",
+   "expected": "0 0 0 0 0 0 NA none",
+   "actual": "0 0 0 0 0 0 NA none",
+   "ok": true
+  },
+  {
+   "name": "OK 1: ตัวเลขและสีบนจอตรง attribute",
+   "expected": [
+    "1 1 0 0 0 0",
+    "100.0",
+    false
+   ],
+   "actual": [
+    "1 1 0 0 0 0",
+    "100.0",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "name": "มี PROCESSING และ QUEUED ค้าง",
+   "expected": [
+    "PROCESSING",
+    "QUEUED"
+   ],
+   "actual": [
+    "PROCESSING",
+    "QUEUED"
+   ],
+   "ok": true
+  },
+  {
+   "name": "WARN 1",
+   "expected": "1 0 1 0 0 0 0.0 red",
+   "actual": "1 0 1 0 0 0 0.0 red",
+   "ok": true
+  },
+  {
+   "name": "WARN 1: U2",
+   "expected": "0 0 0 0 0 0 NA none",
+   "actual": "0 0 0 0 0 0 NA none",
+   "ok": true
+  },
+  {
+   "name": "WARN 1: ตัวเลขและสีบนจอตรง attribute",
+   "expected": [
+    "1 0 1 0 0 0",
+    "0.0",
+    true
+   ],
+   "actual": [
+    "1 0 1 0 0 0",
+    "0.0",
+    true
+   ],
+   "ok": true
+  },
+  {
+   "name": "มี PROCESSING และ QUEUED ค้าง",
+   "expected": [
+    "PROCESSING",
+    "QUEUED"
+   ],
+   "actual": [
+    "PROCESSING",
+    "QUEUED"
+   ],
+   "ok": true
+  },
+  {
+   "name": "OK 1 + ALERT 1",
+   "expected": "2 1 0 1 0 0 50.0 red",
+   "actual": "2 1 0 1 0 0 50.0 red",
+   "ok": true
+  },
+  {
+   "name": "OK 1 + ALERT 1: U2",
+   "expected": "0 0 0 0 0 0 NA none",
+   "actual": "0 0 0 0 0 0 NA none",
+   "ok": true
+  },
+  {
+   "name": "OK 1 + ALERT 1: ตัวเลขและสีบนจอตรง attribute",
+   "expected": [
+    "2 1 0 1 0 0",
+    "50.0",
+    true
+   ],
+   "actual": [
+    "2 1 0 1 0 0",
+    "50.0",
+    true
+   ],
+   "ok": true
+  },
+  {
+   "name": "วันที่เริ่มต้น",
+   "expected": "2026-12-23",
+   "actual": "2026-12-23",
+   "ok": true
+  }
+ ]
+}

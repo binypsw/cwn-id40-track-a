@@ -1,0 +1,22 @@
+▶ run trackA-fix-20261223 · run directory /workspace/.agent-team/trackA-fix-20261223
+· บัญชีที่อนุญาต: yolo1, yolo2
+· ตรวจความพร้อมด้วยการเรียกจริง: yolo1, yolo2
+· แผน: F1→yolo1, F2→yolo2
+▶ F1 → yolo1 (sonnet/medium)
+✔ F1 ← yolo1 76.9s in=16 out=5738 
+▶ F2 → yolo2 (opus/high)
+✔ F2 ← yolo2 272.9s in=22 out=14436 
+
+## สรุป run trackA-fix-20261223
+run directory: /workspace/.agent-team/trackA-fix-20261223
+
+| งาน | บัญชี | รุ่น/effort | เวลา s | input tokens | output tokens | สถานะ |
+|---|---|---|---|---|---|---|
+| F1 | yolo1 | sonnet/medium | 76.9 | 16 | 5738 | ok |
+| F2 | yolo2 | opus/high | 273.0 | 22 | 14436 | ok |
+
+โควตาของบัญชีที่ใช้:
+| บัญชี | โควตาล่าสุด |
+|---|---|
+| yolo1 | session 74% · week 36% (ข้อมูล 2026-12-23 21:58) |
+| yolo2 | session 77% · week 36% (ข้อมูล 2026-12-23 22:04) |

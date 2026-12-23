@@ -1,0 +1,3 @@
+- 20:58 B12: ระบบ mock เปิดได้ (healthy ครบ 5 service) กำลังเขียนชุด e2e 50 TC ใน hw/test/e2e
+- 21:15 B12: รอบแรก 48/50 (TC-G9-3 สคริปต์ผิด แก้แล้ว · TC-BOOT-1 ขาด .env.example/commit) เก็บที่ evidence/d4-run1 กำลังรันใหม่ทั้งชุดบนฐานใหม่
+- 21:28 B12: รอบ 2 ได้ 49/50 (TC-BOOT-1 ไม่ผ่าน: ขาด .env.example และ commit) GIF 50/50 เขียน TEST-REPORT.md แล้ว

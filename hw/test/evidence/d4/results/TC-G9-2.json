@@ -1,0 +1,92 @@
+{
+ "id": "TC-G9-2",
+ "result": "PASS",
+ "started": "2026-12-23T14:39:58.283Z",
+ "seconds": 31.389,
+ "stamp": "hw-40a-jfk4by · AI_MODE=mock · commit unknown · 2026-12-23T14:40:29.182Z",
+ "input": "OK/D = 63/71 · 71/80 · 79/89 · 188/209 ที่เหลือ WARN",
+ "expected": "88.7 red · 88.8 red · 88.8 red · 90.0 none",
+ "error": null,
+ "checks": [
+  {
+   "name": "63/71",
+   "expected": "71 63 8 0 0 0 88.7 red",
+   "actual": "71 63 8 0 0 0 88.7 red",
+   "ok": true
+  },
+  {
+   "name": "63/71: ตัวเลขและสีบนจอตรง attribute",
+   "expected": [
+    "71 63 8 0 0 0",
+    "88.7",
+    true
+   ],
+   "actual": [
+    "71 63 8 0 0 0",
+    "88.7",
+    true
+   ],
+   "ok": true
+  },
+  {
+   "name": "71/80",
+   "expected": "80 71 9 0 0 0 88.8 red",
+   "actual": "80 71 9 0 0 0 88.8 red",
+   "ok": true
+  },
+  {
+   "name": "71/80: ตัวเลขและสีบนจอตรง attribute",
+   "expected": [
+    "80 71 9 0 0 0",
+    "88.8",
+    true
+   ],
+   "actual": [
+    "80 71 9 0 0 0",
+    "88.8",
+    true
+   ],
+   "ok": true
+  },
+  {
+   "name": "79/89",
+   "expected": "89 79 10 0 0 0 88.8 red",
+   "actual": "89 79 10 0 0 0 88.8 red",
+   "ok": true
+  },
+  {
+   "name": "79/89: ตัวเลขและสีบนจอตรง attribute",
+   "expected": [
+    "89 79 10 0 0 0",
+    "88.8",
+    true
+   ],
+   "actual": [
+    "89 79 10 0 0 0",
+    "88.8",
+    true
+   ],
+   "ok": true
+  },
+  {
+   "name": "188/209",
+   "expected": "209 188 21 0 0 0 90.0 none",
+   "actual": "209 188 21 0 0 0 90.0 none",
+   "ok": true
+  },
+  {
+   "name": "188/209: ตัวเลขและสีบนจอตรง attribute",
+   "expected": [
+    "209 188 21 0 0 0",
+    "90.0",
+    false
+   ],
+   "actual": [
+    "209 188 21 0 0 0",
+    "90.0",
+    false
+   ],
+   "ok": true
+  }
+ ]
+}

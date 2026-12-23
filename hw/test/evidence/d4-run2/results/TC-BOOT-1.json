@@ -1,0 +1,166 @@
+{
+ "id": "TC-BOOT-1",
+ "result": "FAIL",
+ "started": "2026-12-23T14:16:38.404Z",
+ "seconds": 4.998,
+ "stamp": "hw-40a-jfk4by · AI_MODE=mock · commit unknown · 2026-12-23T14:16:42.903Z",
+ "input": "สามคำสั่งเปิดระบบ แล้วเปิด 5 หน้า",
+ "expected": "health 200 ใน 600 s · .env.example มีอยู่ · build-stamp ครบ 5 หน้า ตรง tag, mock, HEAD 7 ตัว และเวลา UTC ใหม่",
+ "error": null,
+ "checks": [
+  {
+   "name": "มี hw/app/.env.example (คำสั่ง cp ใช้ได้)",
+   "expected": true,
+   "actual": false,
+   "ok": false
+  },
+  {
+   "name": "health พร้อมภายใน 600 s หลัง compose up",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "name": "GET /api/health",
+   "expected": [
+    200,
+    {
+     "status": "ok"
+    }
+   ],
+   "actual": [
+    200,
+    {
+     "status": "ok"
+    }
+   ],
+   "ok": true
+  },
+  {
+   "name": "เวลา UTC ใหม่กว่าเดิมหลังโหลดซ้ำ",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "name": "/login: tag และโหมด",
+   "expected": [
+    "hw-40a-jfk4by",
+    "mock"
+   ],
+   "actual": [
+    "hw-40a-jfk4by",
+    "mock"
+   ],
+   "ok": true
+  },
+  {
+   "name": "/login: commit",
+   "expected": "ไม่มี git HEAD",
+   "actual": "unknown",
+   "ok": false
+  },
+  {
+   "name": "/login: เวลาเซิร์ฟเวอร์ห่างไม่เกิน 60 s",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "name": "/submit: tag และโหมด",
+   "expected": [
+    "hw-40a-jfk4by",
+    "mock"
+   ],
+   "actual": [
+    "hw-40a-jfk4by",
+    "mock"
+   ],
+   "ok": true
+  },
+  {
+   "name": "/submit: commit",
+   "expected": "ไม่มี git HEAD",
+   "actual": "unknown",
+   "ok": false
+  },
+  {
+   "name": "/submit: เวลาเซิร์ฟเวอร์ห่างไม่เกิน 60 s",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "name": "/results: tag และโหมด",
+   "expected": [
+    "hw-40a-jfk4by",
+    "mock"
+   ],
+   "actual": [
+    "hw-40a-jfk4by",
+    "mock"
+   ],
+   "ok": true
+  },
+  {
+   "name": "/results: commit",
+   "expected": "ไม่มี git HEAD",
+   "actual": "unknown",
+   "ok": false
+  },
+  {
+   "name": "/results: เวลาเซิร์ฟเวอร์ห่างไม่เกิน 60 s",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "name": "/report: tag และโหมด",
+   "expected": [
+    "hw-40a-jfk4by",
+    "mock"
+   ],
+   "actual": [
+    "hw-40a-jfk4by",
+    "mock"
+   ],
+   "ok": true
+  },
+  {
+   "name": "/report: commit",
+   "expected": "ไม่มี git HEAD",
+   "actual": "unknown",
+   "ok": false
+  },
+  {
+   "name": "/report: เวลาเซิร์ฟเวอร์ห่างไม่เกิน 60 s",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "name": "/telemetry: tag และโหมด",
+   "expected": [
+    "hw-40a-jfk4by",
+    "mock"
+   ],
+   "actual": [
+    "hw-40a-jfk4by",
+    "mock"
+   ],
+   "ok": true
+  },
+  {
+   "name": "/telemetry: commit",
+   "expected": "ไม่มี git HEAD",
+   "actual": "unknown",
+   "ok": false
+  },
+  {
+   "name": "/telemetry: เวลาเซิร์ฟเวอร์ห่างไม่เกิน 60 s",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  }
+ ]
+}

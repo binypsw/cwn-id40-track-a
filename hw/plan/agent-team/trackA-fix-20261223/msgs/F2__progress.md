@@ -1,0 +1,1 @@
+- [2026-12-23 22:04:19] F2 เสร็จ: 49/50 (598/603) เท่ารอบ 3 · รายงาน hw/test/TEST-REPORT-AFTERFIX.md · ปิด compose hw40fix แล้ว

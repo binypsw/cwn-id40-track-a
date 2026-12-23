@@ -1,0 +1,90 @@
+{
+ "id": "TC-FO-1",
+ "result": "PASS",
+ "started": "2026-12-23T14:33:46.756Z",
+ "seconds": 34.247,
+ "stamp": "hw-40a-jfk4by · AI_MODE=mock · commit unknown · 2026-12-23T14:34:20.516Z",
+ "input": "stop mock-ai-1 · รอ 10 s · 20 รูป · start กลับ",
+ "expected": "20/20 ไม่มี ERROR ตอบโดย 8101 · 8201 down, 8101 up · เปิดกลับแล้วทั้งคู่ตอบ",
+ "error": null,
+ "checks": [
+  {
+   "name": "ก่อนหยุด สอง upstream",
+   "expected": [
+    "127.0.0.1:8101",
+    "127.0.0.1:8201"
+   ],
+   "actual": [
+    "127.0.0.1:8101",
+    "127.0.0.1:8201"
+   ],
+   "ok": true
+  },
+  {
+   "name": "ส่ง 20",
+   "expected": 201,
+   "actual": 201,
+   "ok": true
+  },
+  {
+   "name": "OK 20/20",
+   "expected": 20,
+   "actual": 20,
+   "ok": true
+  },
+  {
+   "name": "ปลายทางที่ตอบเป็น 8101",
+   "expected": 20,
+   "actual": 20,
+   "ok": true
+  },
+  {
+   "name": "มีคำขอที่ NGINX ลอง 8201 ก่อน (127.0.0.1:8101 / 127.0.0.1:8201, 127.0.0.1:8101)",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "name": "สถานะระหว่างหยุด",
+   "expected": [
+    "up",
+    "down"
+   ],
+   "actual": [
+    "up",
+    "down"
+   ],
+   "ok": true
+  },
+  {
+   "name": "หลังเปิดกลับ OK",
+   "expected": 20,
+   "actual": 20,
+   "ok": true
+  },
+  {
+   "name": "หลังเปิดกลับ ทั้งคู่ตอบ",
+   "expected": [
+    "127.0.0.1:8101",
+    "127.0.0.1:8201"
+   ],
+   "actual": [
+    "127.0.0.1:8101",
+    "127.0.0.1:8201"
+   ],
+   "ok": true
+  },
+  {
+   "name": "สถานะหลังเปิดกลับ",
+   "expected": [
+    "up",
+    "up"
+   ],
+   "actual": [
+    "up",
+    "up"
+   ],
+   "ok": true
+  }
+ ]
+}

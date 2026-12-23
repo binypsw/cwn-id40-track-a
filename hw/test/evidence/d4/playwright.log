@@ -1,0 +1,75 @@
+npm notice run npx
+npm notice run 'playwright' test
+
+Running 50 tests using 1 worker
+
+  ✓   1 lib/fixture.mjs:218:3 › TC-R1-1 (2.4s)
+  ✓   2 lib/fixture.mjs:218:3 › TC-R1-2 (2.1s)
+  ✓   3 lib/fixture.mjs:218:3 › TC-R1-3 (2.1s)
+  ✓   4 lib/fixture.mjs:218:3 › TC-R2-1 (2.1s)
+  ✓   5 lib/fixture.mjs:218:3 › TC-R2-2 (2.1s)
+  ✓   6 lib/fixture.mjs:218:3 › TC-R2-3 (2.1s)
+  ✓   7 lib/fixture.mjs:218:3 › TC-R2-4 (2.1s)
+  ✓   8 lib/fixture.mjs:218:3 › TC-R3-1 (2.1s)
+  ✓   9 lib/fixture.mjs:218:3 › TC-R3-2 (2.1s)
+  ✓  10 lib/fixture.mjs:218:3 › TC-R3-3 (2.1s)
+  ✓  11 lib/fixture.mjs:218:3 › TC-R4-1 (2.1s)
+  ✓  12 lib/fixture.mjs:218:3 › TC-R4-2 (2.1s)
+  ✓  13 lib/fixture.mjs:218:3 › TC-R4-3 (2.1s)
+  ✓  14 lib/fixture.mjs:218:3 › TC-R4-4 (2.1s)
+  ✓  15 lib/fixture.mjs:218:3 › TC-R4-5 (2.1s)
+  ✓  16 lib/fixture.mjs:218:3 › TC-R4-6 (2.1s)
+  ✓  17 lib/fixture.mjs:218:3 › TC-PRI-1 (2.1s)
+  ✓  18 lib/fixture.mjs:218:3 › TC-MOCK-1 (2.1s)
+  ✓  19 lib/fixture.mjs:218:3 › TC-R3-0 (2.1s)
+  ✓  20 lib/fixture.mjs:218:3 › TC-R3-4 (2.1s)
+  ✓  21 lib/fixture.mjs:218:3 › TC-R3-5 (2.1s)
+  ✓  22 lib/fixture.mjs:218:3 › TC-PRI-2 (2.1s)
+  ✓  23 lib/fixture.mjs:218:3 › TC-PRI-3 (2.1s)
+  ✓  24 lib/fixture.mjs:218:3 › TC-PRI-4 (2.1s)
+  ✘  25 lib/fixture.mjs:218:3 › TC-BOOT-1 (5.0s)
+  ✓  26 lib/fixture.mjs:218:3 › TC-AUTH-1 (6.6s)
+  ✓  27 lib/fixture.mjs:218:3 › TC-RBAC-1 (5.0s)
+  ✓  28 lib/fixture.mjs:218:3 › TC-RBAC-2 (11.7s)
+  ✓  29 lib/fixture.mjs:218:3 › TC-API-1 (6.0s)
+  ✓  30 lib/fixture.mjs:218:3 › TC-G1-1 (12.6s)
+  ✓  31 lib/fixture.mjs:218:3 › TC-G2-1 (5.8s)
+  ✓  32 lib/fixture.mjs:218:3 › TC-G2-2 (5.3s)
+  ✓  33 lib/fixture.mjs:218:3 › TC-G3-1 (10.7s)
+  ✓  34 lib/fixture.mjs:218:3 › TC-G4-1 (7.3s)
+  ✓  35 lib/fixture.mjs:218:3 › TC-G4-2 (7.3s)
+  ✓  36 lib/fixture.mjs:218:3 › TC-G5-1 (6.9s)
+  ✓  37 lib/fixture.mjs:218:3 › TC-G6-1 (8.4s)
+  ✓  38 lib/fixture.mjs:218:3 › TC-G6-2 (11.5s)
+  ✓  39 lib/fixture.mjs:218:3 › TC-G6-3 (3.0s)
+  ✓  40 lib/fixture.mjs:218:3 › TC-LIST-1 (28.6s)
+  ✓  41 lib/fixture.mjs:218:3 › TC-G8-1 (6.4s)
+  ✓  42 lib/fixture.mjs:218:3 › TC-G8-2 (9.9s)
+  ✓  43 lib/fixture.mjs:218:3 › TC-G9-1 (9.2s)
+  ✓  44 lib/fixture.mjs:218:3 › TC-G9-2 (31.4s)
+  ✓  45 lib/fixture.mjs:218:3 › TC-G9-3 (5.4s)
+  ✓  46 lib/fixture.mjs:218:3 › TC-G10-1 (16.4s)
+  ✓  47 lib/fixture.mjs:218:3 › TC-G11-1 (4.9s)
+  ✓  48 lib/fixture.mjs:218:3 › TC-KEY-1 (4.5s)
+  ✓  49 lib/fixture.mjs:218:3 › TC-LB-1 (6.3s)
+  ✓  50 lib/fixture.mjs:218:3 › TC-FO-1 (34.3s)
+
+
+  1) lib/fixture.mjs:218:3 › TC-BOOT-1 ─────────────────────────────────────────────────────────────
+
+    Error: TC-BOOT-1: /login: commit expected "ไม่มี git HEAD" got "unknown" | /submit: commit expected "ไม่มี git HEAD" got "unknown" | /results: commit expected "ไม่มี git HEAD" got "unknown" | /report: commit expected "ไม่มี git HEAD" got "unknown" | /telemetry: commit expected "ไม่มี git HEAD" got "unknown"
+
+      246 |     }, null, 1));
+      247 |     for (const ctx of c.sessions.values()) await ctx.close();
+    > 248 |     if (!pass) throw new Error(error ?? `${id}: ${c.checks.filter(k => !k.ok).map(k => `${k.name} expected ${JSON.stringify(k.expected)} got ${JSON.stringify(k.actual)}`).join(' | ').slice(0, 1500)}`);
+          |                      ^
+      249 |   });
+      250 | }
+      251 | export const pad = n => String(n).padStart(2, '0');
+        at /workspace/plans/trackA/app/hw/test/e2e/lib/fixture.mjs:248:22
+
+    Error Context: test-results/2-access-TC-BOOT-1/error-context.md
+
+  1 failed
+    lib/fixture.mjs:218:3 › TC-BOOT-1 ──────────────────────────────────────────────────────────────
+  49 passed (5.5m)

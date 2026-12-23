@@ -38,7 +38,8 @@ export function route(action, handler) {
 }
 
 export function requireTestKey(request) {
-  if (process.env.ENABLE_TEST_API !== '1') {
+  // reset deletes everything: never expose it next to real data.
+  if (process.env.ENABLE_TEST_API !== '1' || process.env.AI_MODE === 'gpu') {
     throw new ApiError({ status: 404, code: 'NOT_FOUND', message: 'ไม่พบ API นี้' });
   }
   const expected = Buffer.from(process.env.TEST_KEY ?? '');

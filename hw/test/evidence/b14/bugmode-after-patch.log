@@ -1,0 +1,14 @@
+          |                      ^
+      249 |   });
+      250 | }
+      251 | export const pad = n => String(n).padStart(2, '0');
+        at /workspace/plans/trackA/app/hw/test/e2e/lib/fixture.mjs:248:22
+
+    Error Context: test-results/1-rules-TC-PRI-4/error-context.md
+
+  4 failed
+    lib/fixture.mjs:218:3 › TC-R1-2 ────────────────────────────────────────────────────────────────
+    lib/fixture.mjs:218:3 › TC-R2-3 ────────────────────────────────────────────────────────────────
+    lib/fixture.mjs:218:3 › TC-R3-2 ────────────────────────────────────────────────────────────────
+    lib/fixture.mjs:218:3 › TC-PRI-4 ───────────────────────────────────────────────────────────────
+  20 passed (1.0m)

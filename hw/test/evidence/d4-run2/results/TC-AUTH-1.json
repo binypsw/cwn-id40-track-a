@@ -1,0 +1,90 @@
+{
+ "id": "TC-AUTH-1",
+ "result": "PASS",
+ "started": "2026-12-23T14:16:45.486Z",
+ "seconds": 6.51,
+ "stamp": "hw-40a-jfk4by · AI_MODE=mock · commit unknown · 2026-12-23T14:16:51.480Z",
+ "input": "staff1 รหัสผิด แล้วล็อกอินครบ 4 บัญชี · gate.jpg",
+ "expected": "401 + login-error · 200 ทั้ง 4 ไปหน้าตามบทบาท · gate.jpg OK",
+ "error": null,
+ "checks": [
+  {
+   "name": "รหัสผิด: HTTP",
+   "expected": 401,
+   "actual": 401,
+   "ok": true
+  },
+  {
+   "name": "รหัสผิด: login-error",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "name": "รหัสผิด: ไม่มี session",
+   "expected": 401,
+   "actual": 401,
+   "ok": true
+  },
+  {
+   "name": "staff1: HTTP และหน้าแรก",
+   "expected": [
+    200,
+    "/submit"
+   ],
+   "actual": [
+    200,
+    "/submit"
+   ],
+   "ok": true
+  },
+  {
+   "name": "staff2: HTTP และหน้าแรก",
+   "expected": [
+    200,
+    "/submit"
+   ],
+   "actual": [
+    200,
+    "/submit"
+   ],
+   "ok": true
+  },
+  {
+   "name": "reviewer1: HTTP และหน้าแรก",
+   "expected": [
+    200,
+    "/results"
+   ],
+   "actual": [
+    200,
+    "/results"
+   ],
+   "ok": true
+  },
+  {
+   "name": "admin1: HTTP และหน้าแรก",
+   "expected": [
+    200,
+    "/telemetry"
+   ],
+   "actual": [
+    200,
+    "/telemetry"
+   ],
+   "ok": true
+  },
+  {
+   "name": "ส่ง gate.jpg",
+   "expected": 201,
+   "actual": 201,
+   "ok": true
+  },
+  {
+   "name": "gate.jpg",
+   "expected": "OK",
+   "actual": "OK",
+   "ok": true
+  }
+ ]
+}

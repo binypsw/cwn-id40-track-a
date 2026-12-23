@@ -1,0 +1,104 @@
+{
+ "id": "TC-G10-1",
+ "result": "PASS",
+ "started": "2026-12-23T14:33:14.188Z",
+ "seconds": 16.755,
+ "stamp": "hw-40a-jfk4by · AI_MODE=mock · commit unknown · 2026-12-23T14:33:30.391Z",
+ "input": "(OK,WARN) = (62,7) · (9,1) · (82,9) · (8,2) แล้วแก้ WARN 1 เป็น OK",
+ "expected": "89.9 red · 90.0 none · 90.1 none · 80.0 red → 90.0 none total 10",
+ "error": null,
+ "checks": [
+  {
+   "name": "62,7",
+   "expected": "69 62 7 0 0 0 89.9 red",
+   "actual": "69 62 7 0 0 0 89.9 red",
+   "ok": true
+  },
+  {
+   "name": "62,7: ตัวเลขและสีบนจอตรง attribute",
+   "expected": [
+    "69 62 7 0 0 0",
+    "89.9",
+    true
+   ],
+   "actual": [
+    "69 62 7 0 0 0",
+    "89.9",
+    true
+   ],
+   "ok": true
+  },
+  {
+   "name": "9,1",
+   "expected": "10 9 1 0 0 0 90.0 none",
+   "actual": "10 9 1 0 0 0 90.0 none",
+   "ok": true
+  },
+  {
+   "name": "9,1: ตัวเลขและสีบนจอตรง attribute",
+   "expected": [
+    "10 9 1 0 0 0",
+    "90.0",
+    false
+   ],
+   "actual": [
+    "10 9 1 0 0 0",
+    "90.0",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "name": "82,9",
+   "expected": "91 82 9 0 0 0 90.1 none",
+   "actual": "91 82 9 0 0 0 90.1 none",
+   "ok": true
+  },
+  {
+   "name": "82,9: ตัวเลขและสีบนจอตรง attribute",
+   "expected": [
+    "91 82 9 0 0 0",
+    "90.1",
+    false
+   ],
+   "actual": [
+    "91 82 9 0 0 0",
+    "90.1",
+    false
+   ],
+   "ok": true
+  },
+  {
+   "name": "8,2",
+   "expected": "10 8 2 0 0 0 80.0 red",
+   "actual": "10 8 2 0 0 0 80.0 red",
+   "ok": true
+  },
+  {
+   "name": "8,2: ตัวเลขและสีบนจอตรง attribute",
+   "expected": [
+    "10 8 2 0 0 0",
+    "80.0",
+    true
+   ],
+   "actual": [
+    "10 8 2 0 0 0",
+    "80.0",
+    true
+   ],
+   "ok": true
+  },
+  {
+   "name": "แก้ WARN 1 รูป",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "หลังแก้",
+   "expected": "10 9 1 0 0 0 90.0 none",
+   "actual": "10 9 1 0 0 0 90.0 none",
+   "ok": true
+  }
+ ]
+}

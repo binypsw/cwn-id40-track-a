@@ -1,0 +1,58 @@
+{
+ "id": "TC-G6-3",
+ "result": "PASS",
+ "started": "2026-12-23T15:02:47.927Z",
+ "seconds": 3.321,
+ "stamp": "hw-40a-jfk4by · AI_MODE=mock · commit unknown · 2026-12-23T15:02:50.718Z",
+ "input": "Q=180 · staff1 และ staff2 ส่งปกติ 15 พร้อมกัน",
+ "expected": "201 หนึ่งชุด · 429 รอ 120 หนึ่งชุด · Q=195 เพิ่ม 1 batch 15 items",
+ "error": null,
+ "checks": [
+  {
+   "name": "ผลสองชุด",
+   "expected": [
+    [
+     201,
+     null
+    ],
+    [
+     429,
+     "120"
+    ]
+   ],
+   "actual": [
+    [
+     201,
+     null
+    ],
+    [
+     429,
+     "120"
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "name": "แถวใหม่เป็นของไซต์ที่ชนะ",
+   "expected": [
+    {
+     "unit": "U1",
+     "n": 15
+    }
+   ],
+   "actual": [
+    {
+     "unit": "U1",
+     "n": 15
+    }
+   ],
+   "ok": true
+  },
+  {
+   "name": "Q",
+   "expected": 195,
+   "actual": 195,
+   "ok": true
+  }
+ ]
+}

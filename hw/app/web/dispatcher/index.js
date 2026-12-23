@@ -23,13 +23,20 @@ const pick = () => tx(async db => {
   const urgent = chooseUrgent(has.urgent, has.normal, state.urgent_streak, state.paused);
   if (urgent === null) return null;
   const { rows: [item] } = await db.query(`SELECT id, seq, attempts, filename FROM items
-    WHERE status = 'QUEUED' AND urgent = $1 ORDER BY id LIMIT 1 FOR UPDATE SKIP LOCKED`, [urgent]);
+    WHERE status = 'QUEUED'
+      AND id = (SELECT id FROM items WHERE status = 'QUEUED' AND urgent = $1
+        ORDER BY received_at, batch_id, id LIMIT 1)
+    FOR UPDATE SKIP LOCKED`, [urgent]);
   if (!item) return null;
-  const seq = item.seq ?? state.last_seq + 1; // a requeued item keeps its first number
+  // A requeued item keeps its first number, so it must not move the 4:1 counter:
+  // G4 is measured on data-seq, i.e. on first picks only.
+  const fresh = item.seq === null;
+  const seq = fresh ? state.last_seq + 1 : item.seq;
+  const streak = urgent ? state.urgent_streak + 1 : 0;
   await db.query(`UPDATE items SET status = 'PROCESSING', seq = $2, picked_at = now(), lease_until = ${LEASE}
     WHERE id = $1`, [item.id, seq]);
   await db.query(`UPDATE dispatcher_state SET last_seq = $1, urgent_streak = $2, updated_at = now() WHERE id = 1`,
-    [Math.max(state.last_seq, seq), urgent ? state.urgent_streak + 1 : 0]);
+    [fresh ? seq : state.last_seq, fresh ? streak : state.urgent_streak]);
   return item;
 });
 
@@ -101,6 +108,25 @@ const record = (item, attempt, result) => tx(async db => {
   return status === 'PROCESSING';
 });
 
+// PostgreSQL rejected the values (class 22, e.g. \u0000 in raw), so the first
+// transaction surely rolled back. Store the same attempt again without the
+// upstream's text; a valid answer stays valid (G5). Other errors, such as a lost
+// connection, may hide a finished COMMIT: leave those to the lease.
+async function recordSafely(item, attempt, result) {
+  try {
+    return await record(item, attempt, result);
+  } catch (error) {
+    if (!/^22/.test(error.code ?? '')) throw error;
+    console.error(`[dispatcher] item ${item.id} attempt ${attempt}: unstorable response (${error.code})`);
+    const note = `unstorable response (${error.code})`;
+    return record(item, attempt, {
+      ...result,
+      body: result.body && { answer: result.body.answer, raw: { dropped: note } },
+      error: result.error && note,
+    });
+  }
+}
+
 async function handle(item) {
   const { rows: [blob] } = await query('SELECT data, mime FROM item_blobs WHERE item_id = $1', [item.id]);
   if (!blob) return; // reset
@@ -109,7 +135,7 @@ async function handle(item) {
     const claimed = await query(`UPDATE items SET attempts = $2, lease_until = ${LEASE}
       WHERE id = $1 AND status = 'PROCESSING' AND attempts = $2 - 1`, [item.id, attempt]);
     if (!claimed.rowCount) return;
-    if (!await record(item, attempt, await send(item, blob, attempt))) return;
+    if (!await recordSafely(item, attempt, await send(item, blob, attempt))) return;
     await sleep(300 * attempt);
   }
 }

@@ -1,0 +1,110 @@
+{
+ "id": "TC-G8-2",
+ "result": "PASS",
+ "started": "2026-12-23T14:39:39.162Z",
+ "seconds": 9.913,
+ "stamp": "hw-40a-jfk4by · AI_MODE=mock · commit unknown · 2026-12-23T14:39:48.503Z",
+ "input": "“12345678ก้”: OK → WARN → ALERT → INVALID → OK · ปลายทาง ERROR · รายการ QUEUED · ERROR → OK",
+ "expected": "200 สี่ครั้ง · 400 · 409 ไม่มีประวัติเพิ่ม · ERROR แก้ได้และอัตรา NA → 100.0",
+ "error": null,
+ "checks": [
+  {
+   "name": "แก้เป็น WARN",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "แก้เป็น ALERT",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "แก้เป็น INVALID",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "แก้เป็น OK",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "ประวัติ 4 แถว",
+   "expected": [
+    "OK>WARN",
+    "WARN>ALERT",
+    "ALERT>INVALID",
+    "INVALID>OK"
+   ],
+   "actual": [
+    "OK>WARN",
+    "WARN>ALERT",
+    "ALERT>INVALID",
+    "INVALID>OK"
+   ],
+   "ok": true
+  },
+  {
+   "name": "ปลายทาง ERROR",
+   "expected": 400,
+   "actual": 400,
+   "ok": true
+  },
+  {
+   "name": "รายการ QUEUED",
+   "expected": 409,
+   "actual": 409,
+   "ok": true
+  },
+  {
+   "name": "ไม่มีประวัติเพิ่ม",
+   "expected": 4,
+   "actual": 4,
+   "ok": true
+  },
+  {
+   "name": "ก่อนแก้ ERROR",
+   "expected": "1 0 0 0 0 1 NA none",
+   "actual": "1 0 0 0 0 1 NA none",
+   "ok": true
+  },
+  {
+   "name": "แก้ ERROR → OK",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "สถานะและค่าเดิม",
+   "expected": [
+    "OK",
+    "ERROR"
+   ],
+   "actual": [
+    "OK",
+    "ERROR"
+   ],
+   "ok": true
+  },
+  {
+   "name": "ประวัติ ERROR → OK",
+   "expected": [
+    "ERROR>OK"
+   ],
+   "actual": [
+    "ERROR>OK"
+   ],
+   "ok": true
+  },
+  {
+   "name": "หลังแก้ ERROR",
+   "expected": "1 1 0 0 0 0 100.0 none",
+   "actual": "1 1 0 0 0 0 100.0 none",
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+- 2026-12-23T10:47:45Z B07: อ่านโจทย์/README/DESIGN ครบ · กำลังเขียน train_yolo.py, prep_data.py, eval/metrics.py · เตรียม venv ชั่วคราว /tmp/b07venv สำหรับทดสอบบน CPU
+- 2026-12-23T10:52:40Z B07: eval/metrics.py เสร็จ self-test ผ่าน · กำลังเขียน prep_data.py แล้วต่อด้วย train_yolo.py
+- 2026-12-23T10:55:59Z B07: train_yolo.py ซ้อมบน CPU ผ่าน (5 epoch · ลด epoch ตามงบเวลา · finalize-only) · กำลังทดสอบ eval/run_eval.py กับ server จำลอง
+- 2026-12-23T11:23:00Z B07 (yolo1 รอบ 2): พบไฟล์จากรอบก่อนครบ กำลังอ่านทวนกับโจทย์และทดสอบซ้ำ
+- 2026-12-23T11:26:29Z B07 (yolo1 รอบ 2): ตรวจซ้ำเสร็จ ไม่ต้องแก้โค้ด · py_compile 4 ไฟล์ผ่าน · ซ้อม CPU ครบเส้นทางผ่าน · ยังไม่ได้รันบน GPU จริงหรือดาวน์โหลดจาก Roboflow

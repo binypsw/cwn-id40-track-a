@@ -1,0 +1,96 @@
+$ cp .env.example .env
+exit 0
+2026-12-23T14:35:52Z
+ Image hw-40a-jfk4by-web Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 528B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 330B 0.0s done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/node:22-alpine
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 79B 0.0s done
+#4 DONE 0.0s
+
+#5 [1/6] FROM docker.io/library/node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400
+#5 resolve docker.io/library/node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400 0.0s done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 14.33kB 0.2s done
+#6 DONE 0.2s
+
+#7 [4/6] RUN npm ci --no-audit --no-fund
+#7 CACHED
+
+#8 [5/6] COPY . .
+#8 CACHED
+
+#9 [2/6] WORKDIR /app
+#9 CACHED
+
+#10 [3/6] COPY package.json package-lock.json ./
+#10 CACHED
+
+#11 [6/6] RUN npm run build
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:6fe42b56c0102a41da4970f5c02fd291070e7957fb70523ccd7b5a858b7a897b 0.0s done
+#12 exporting config sha256:c088aee15c588681f73d8b51aec14b9b35a0c5f5a509cf9439dbcb57d94004c4 0.0s done
+#12 exporting attestation manifest sha256:a02ad20138090d5d0a4dff365f85674765cba52670ac5ab68956e1149b62eac4
+#12 exporting attestation manifest sha256:a02ad20138090d5d0a4dff365f85674765cba52670ac5ab68956e1149b62eac4 0.0s done
+#12 exporting manifest list sha256:87533d61df5d4f87623e1c73823fefc230e4ad480757f7e8ba4c5bd21e17d782 0.0s done
+#12 naming to docker.io/library/hw-40a-jfk4by-web:latest done
+#12 unpacking to docker.io/library/hw-40a-jfk4by-web:latest
+#12 unpacking to docker.io/library/hw-40a-jfk4by-web:latest 0.2s done
+#12 DONE 0.3s
+
+#13 resolving provenance for metadata file
+#13 DONE 0.0s
+ Image hw-40a-jfk4by-web Built 
+ Network hw-40a-jfk4by_default Creating 
+ Volume hw-40a-jfk4by_dbdata Creating 
+ Volume hw-40a-jfk4by_dbdata Created 
+ Network hw-40a-jfk4by_default Created 
+ Container hw-40a-jfk4by-db-1 Creating 
+ Container hw-40a-jfk4by-nginx-1 Creating 
+ Container hw-40a-jfk4by-nginx-1 Created 
+ Container hw-40a-jfk4by-mock-ai-0-1 Creating 
+ Container hw-40a-jfk4by-mock-ai-1-1 Creating 
+ Container hw-40a-jfk4by-db-1 Created 
+ Container hw-40a-jfk4by-mock-ai-1-1 Created 
+ Container hw-40a-jfk4by-mock-ai-0-1 Created 
+ Container hw-40a-jfk4by-web-1 Creating 
+ Container hw-40a-jfk4by-web-1 Created 
+ Container hw-40a-jfk4by-db-1 Starting 
+ Container hw-40a-jfk4by-nginx-1 Starting 
+ Container hw-40a-jfk4by-db-1 Started 
+ Container hw-40a-jfk4by-db-1 Waiting 
+ Container hw-40a-jfk4by-nginx-1 Started 
+ Container hw-40a-jfk4by-mock-ai-0-1 Starting 
+ Container hw-40a-jfk4by-mock-ai-1-1 Starting 
+ Container hw-40a-jfk4by-mock-ai-0-1 Started 
+ Container hw-40a-jfk4by-mock-ai-0-1 Waiting 
+ Container hw-40a-jfk4by-mock-ai-1-1 Started 
+ Container hw-40a-jfk4by-mock-ai-1-1 Waiting 
+ Container hw-40a-jfk4by-db-1 Healthy 
+ Container hw-40a-jfk4by-mock-ai-0-1 Healthy 
+ Container hw-40a-jfk4by-mock-ai-1-1 Healthy 
+ Container hw-40a-jfk4by-web-1 Starting 
+ Container hw-40a-jfk4by-web-1 Started 
+compose exit 0
+{"status":"ok"}
+health after 6 s
+SERVICE     STATUS
+db          Up 5 seconds (healthy)
+mock-ai-0   Up 5 seconds (healthy)
+mock-ai-1   Up 4 seconds (healthy)
+nginx       Up 5 seconds
+web         Up 1 second (health: starting)

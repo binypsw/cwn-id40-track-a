@@ -1,0 +1,154 @@
+{
+ "id": "TC-API-1",
+ "result": "PASS",
+ "started": "2026-12-23T14:30:15.746Z",
+ "seconds": 5.748,
+ "stamp": "hw-40a-jfk4by · AI_MODE=mock · commit unknown · 2026-12-23T14:30:21.056Z",
+ "input": "reset และ paused โดยไม่มี key, key ผิด, key ถูก",
+ "expected": "ผิด 403 สถานะคงเดิม · ถูก 200 ล้างผล ประวัติ รายงาน ตัวนับ คงบัญชี เลขเริ่ม 1",
+ "error": null,
+ "checks": [
+  {
+   "name": "แก้ผล 1 ครั้ง",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "reset key=null",
+   "expected": 403,
+   "actual": 403,
+   "ok": true
+  },
+  {
+   "name": "paused=false key=null",
+   "expected": 403,
+   "actual": 403,
+   "ok": true
+  },
+  {
+   "name": "reset key=wrong-key",
+   "expected": 403,
+   "actual": 403,
+   "ok": true
+  },
+  {
+   "name": "paused=false key=wrong-key",
+   "expected": 403,
+   "actual": 403,
+   "ok": true
+  },
+  {
+   "name": "ข้อมูลคงเดิม",
+   "expected": {
+    "batches": 2,
+    "items": 2,
+    "blobs": 2,
+    "overrides": 1
+   },
+   "actual": {
+    "batches": 2,
+    "items": 2,
+    "blobs": 2,
+    "overrides": 1
+   },
+   "ok": true
+  },
+  {
+   "name": "Dispatcher ยังหยุด",
+   "expected": true,
+   "actual": true,
+   "ok": true
+  },
+  {
+   "name": "รูปที่รอยัง QUEUED",
+   "expected": "QUEUED",
+   "actual": "QUEUED",
+   "ok": true
+  },
+  {
+   "name": "reset ด้วย key ถูก",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "หลัง reset",
+   "expected": {
+    "batches": 0,
+    "items": 0,
+    "blobs": 0,
+    "overrides": 0
+   },
+   "actual": {
+    "batches": 0,
+    "items": 0,
+    "blobs": 0,
+    "overrides": 0
+   },
+   "ok": true
+  },
+  {
+   "name": "เปิดคิวเอง เลขและตัวนับเป็นศูนย์",
+   "expected": [
+    false,
+    0,
+    0
+   ],
+   "actual": [
+    false,
+    0,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "name": "รายงานว่าง",
+   "expected": [
+    "0",
+    "0"
+   ],
+   "actual": [
+    "0",
+    "0"
+   ],
+   "ok": true
+  },
+  {
+   "name": "staff1 ล็อกอินใหม่ได้",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "staff2 ล็อกอินใหม่ได้",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "reviewer1 ล็อกอินใหม่ได้",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "admin1 ล็อกอินใหม่ได้",
+   "expected": 200,
+   "actual": 200,
+   "ok": true
+  },
+  {
+   "name": "รายการใหม่ seq และสถานะ",
+   "expected": [
+    "1",
+    "OK"
+   ],
+   "actual": [
+    "1",
+    "OK"
+   ],
+   "ok": true
+  }
+ ]
+}

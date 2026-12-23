@@ -1,0 +1,588 @@
+{
+ "rows": [
+  {
+   "id": "TC-R1-1",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 3.615,
+   "bsec": 2.333
+  },
+  {
+   "id": "TC-R1-2",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.181,
+   "bsec": 2.097
+  },
+  {
+   "id": "TC-R1-3",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.347,
+   "bsec": 2.091
+  },
+  {
+   "id": "TC-R2-1",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.168,
+   "bsec": 2.087
+  },
+  {
+   "id": "TC-R2-2",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.25,
+   "bsec": 2.094
+  },
+  {
+   "id": "TC-R2-3",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.187,
+   "bsec": 2.121
+  },
+  {
+   "id": "TC-R2-4",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.258,
+   "bsec": 2.1
+  },
+  {
+   "id": "TC-R3-1",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.163,
+   "bsec": 2.107
+  },
+  {
+   "id": "TC-R3-2",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.271,
+   "bsec": 2.077
+  },
+  {
+   "id": "TC-R3-3",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.279,
+   "bsec": 2.09
+  },
+  {
+   "id": "TC-R4-1",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.185,
+   "bsec": 2.097
+  },
+  {
+   "id": "TC-R4-2",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.229,
+   "bsec": 2.091
+  },
+  {
+   "id": "TC-R4-3",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.196,
+   "bsec": 2.106
+  },
+  {
+   "id": "TC-R4-4",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.181,
+   "bsec": 2.091
+  },
+  {
+   "id": "TC-R4-5",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.134,
+   "bsec": 2.1
+  },
+  {
+   "id": "TC-R4-6",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.328,
+   "bsec": 2.125
+  },
+  {
+   "id": "TC-PRI-1",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.121,
+   "bsec": 2.094
+  },
+  {
+   "id": "TC-MOCK-1",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.098,
+   "bsec": 2.091
+  },
+  {
+   "id": "TC-R3-0",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.148,
+   "bsec": 2.085
+  },
+  {
+   "id": "TC-R3-4",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.214,
+   "bsec": 2.101
+  },
+  {
+   "id": "TC-R3-5",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.131,
+   "bsec": 2.11
+  },
+  {
+   "id": "TC-PRI-2",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.097,
+   "bsec": 2.129
+  },
+  {
+   "id": "TC-PRI-3",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.135,
+   "bsec": 2.113
+  },
+  {
+   "id": "TC-PRI-4",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 2.135,
+   "bsec": 2.078
+  },
+  {
+   "id": "TC-BOOT-1",
+   "after": "FAIL",
+   "ac": "14/19",
+   "before": "FAIL",
+   "bc": "14/19",
+   "pre": "FAIL",
+   "pc": "13/19",
+   "sec": 5.558,
+   "bsec": 5.019
+  },
+  {
+   "id": "TC-AUTH-1",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 8.061,
+   "bsec": 6.491
+  },
+  {
+   "id": "TC-RBAC-1",
+   "after": "PASS",
+   "ac": "13/13",
+   "before": "PASS",
+   "bc": "13/13",
+   "pre": "PASS",
+   "pc": "13/13",
+   "sec": 5.194,
+   "bsec": 4.912
+  },
+  {
+   "id": "TC-RBAC-2",
+   "after": "PASS",
+   "ac": "74/74",
+   "before": "PASS",
+   "bc": "74/74",
+   "pre": "PASS",
+   "pc": "74/74",
+   "sec": 11.028,
+   "bsec": 11.676
+  },
+  {
+   "id": "TC-API-1",
+   "after": "PASS",
+   "ac": "17/17",
+   "before": "PASS",
+   "bc": "17/17",
+   "pre": "PASS",
+   "pc": "17/17",
+   "sec": 6.037,
+   "bsec": 5.967
+  },
+  {
+   "id": "TC-G1-1",
+   "after": "PASS",
+   "ac": "28/28",
+   "before": "PASS",
+   "bc": "28/28",
+   "pre": "PASS",
+   "pc": "28/28",
+   "sec": 12.59,
+   "bsec": 12.577
+  },
+  {
+   "id": "TC-G2-1",
+   "after": "PASS",
+   "ac": "17/17",
+   "before": "PASS",
+   "bc": "17/17",
+   "pre": "PASS",
+   "pc": "17/17",
+   "sec": 5.914,
+   "bsec": 5.817
+  },
+  {
+   "id": "TC-G2-2",
+   "after": "PASS",
+   "ac": "13/13",
+   "before": "PASS",
+   "bc": "13/13",
+   "pre": "PASS",
+   "pc": "13/13",
+   "sec": 5.291,
+   "bsec": 5.301
+  },
+  {
+   "id": "TC-G3-1",
+   "after": "PASS",
+   "ac": "28/28",
+   "before": "PASS",
+   "bc": "28/28",
+   "pre": "PASS",
+   "pc": "28/28",
+   "sec": 9.632,
+   "bsec": 10.664
+  },
+  {
+   "id": "TC-G4-1",
+   "after": "PASS",
+   "ac": "8/8",
+   "before": "PASS",
+   "bc": "8/8",
+   "pre": "PASS",
+   "pc": "8/8",
+   "sec": 7.754,
+   "bsec": 7.296
+  },
+  {
+   "id": "TC-G4-2",
+   "after": "PASS",
+   "ac": "2/2",
+   "before": "PASS",
+   "bc": "2/2",
+   "pre": "PASS",
+   "pc": "2/2",
+   "sec": 7.515,
+   "bsec": 7.236
+  },
+  {
+   "id": "TC-G5-1",
+   "after": "PASS",
+   "ac": "12/12",
+   "before": "PASS",
+   "bc": "12/12",
+   "pre": "PASS",
+   "pc": "12/12",
+   "sec": 7.025,
+   "bsec": 6.834
+  },
+  {
+   "id": "TC-G6-1",
+   "after": "PASS",
+   "ac": "16/16",
+   "before": "PASS",
+   "bc": "16/16",
+   "pre": "PASS",
+   "pc": "16/16",
+   "sec": 8.847,
+   "bsec": 8.359
+  },
+  {
+   "id": "TC-G6-2",
+   "after": "PASS",
+   "ac": "15/15",
+   "before": "PASS",
+   "bc": "15/15",
+   "pre": "PASS",
+   "pc": "15/15",
+   "sec": 11.899,
+   "bsec": 11.444
+  },
+  {
+   "id": "TC-G6-3",
+   "after": "PASS",
+   "ac": "3/3",
+   "before": "PASS",
+   "bc": "3/3",
+   "pre": "PASS",
+   "pc": "3/3",
+   "sec": 3.321,
+   "bsec": 2.975
+  },
+  {
+   "id": "TC-LIST-1",
+   "after": "PASS",
+   "ac": "10/10",
+   "before": "PASS",
+   "bc": "10/10",
+   "pre": "PASS",
+   "pc": "10/10",
+   "sec": 28.195,
+   "bsec": 28.6
+  },
+  {
+   "id": "TC-G8-1",
+   "after": "PASS",
+   "ac": "11/11",
+   "before": "PASS",
+   "bc": "11/11",
+   "pre": "PASS",
+   "pc": "11/11",
+   "sec": 7.138,
+   "bsec": 6.368
+  },
+  {
+   "id": "TC-G8-2",
+   "after": "PASS",
+   "ac": "13/13",
+   "before": "PASS",
+   "bc": "13/13",
+   "pre": "PASS",
+   "pc": "13/13",
+   "sec": 10.174,
+   "bsec": 9.913
+  },
+  {
+   "id": "TC-G9-1",
+   "after": "PASS",
+   "ac": "21/21",
+   "before": "PASS",
+   "bc": "21/21",
+   "pre": "PASS",
+   "pc": "21/21",
+   "sec": 9.23,
+   "bsec": 9.162
+  },
+  {
+   "id": "TC-G9-2",
+   "after": "PASS",
+   "ac": "8/8",
+   "before": "PASS",
+   "bc": "8/8",
+   "pre": "PASS",
+   "pc": "8/8",
+   "sec": 32.519,
+   "bsec": 31.389
+  },
+  {
+   "id": "TC-G9-3",
+   "after": "PASS",
+   "ac": "8/8",
+   "before": "PASS",
+   "bc": "8/8",
+   "pre": "PASS",
+   "pc": "8/8",
+   "sec": 5.157,
+   "bsec": 5.342
+  },
+  {
+   "id": "TC-G10-1",
+   "after": "PASS",
+   "ac": "10/10",
+   "before": "PASS",
+   "bc": "10/10",
+   "pre": "PASS",
+   "pc": "10/10",
+   "sec": 16.202,
+   "bsec": 16.383
+  },
+  {
+   "id": "TC-G11-1",
+   "after": "PASS",
+   "ac": "6/6",
+   "before": "PASS",
+   "bc": "6/6",
+   "pre": "PASS",
+   "pc": "6/6",
+   "sec": 4.83,
+   "bsec": 4.923
+  },
+  {
+   "id": "TC-KEY-1",
+   "after": "PASS",
+   "ac": "6/6",
+   "before": "PASS",
+   "bc": "6/6",
+   "pre": "PASS",
+   "pc": "6/6",
+   "sec": 6,
+   "bsec": 4.532
+  },
+  {
+   "id": "TC-LB-1",
+   "after": "PASS",
+   "ac": "11/11",
+   "before": "PASS",
+   "bc": "11/11",
+   "pre": "PASS",
+   "pc": "11/11",
+   "sec": 6.84,
+   "bsec": 6.265
+  },
+  {
+   "id": "TC-FO-1",
+   "after": "PASS",
+   "ac": "9/9",
+   "before": "PASS",
+   "bc": "9/9",
+   "pre": "PASS",
+   "pc": "9/9",
+   "sec": 35.002,
+   "bsec": 34.274
+  }
+ ],
+ "diffs": [
+  [
+   "TC-KEY-1",
+   "ล็อกตรงแถวผล",
+   [
+    [
+     200,
+     "ef000dab07ce69dd217340d5731aaf39",
+     "127.0.0.1:8201"
+    ]
+   ],
+   [
+    [
+     200,
+     "19d6932081f3c40689472d9596246c70",
+     "127.0.0.1:8101"
+    ]
+   ],
+   true,
+   true
+  ],
+  [
+   "TC-LB-1",
+   "name only after",
+   "จบภายใน 60 s (วัดได้ 3.6 s)",
+   true
+  ],
+  [
+   "TC-LB-1",
+   "name only before",
+   "จบภายใน 60 s (วัดได้ 3.4 s)",
+   true
+  ]
+ ]
+}

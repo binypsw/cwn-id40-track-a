@@ -1,0 +1,5 @@
+- 21:35:29 B14 เริ่ม: อ่านกระดาน/โจทย์/กติกา/CODE-REVIEW/BUG-HUNT/TEST-REPORT แล้ว ต่อไปใช้ patch CR + .env.example + build + รันชุดทดสอบใหม่
+- 21:35:50 ใช้ patch CR-01/02/04/07/08/09 กับไฟล์จริงแล้ว (SHA ตรง) สร้าง .env.example แล้ว unit 35/35 · กำลัง build ใหม่จากฐานเปล่า
+- 21:41:50 Playwright หลังแก้ 49/50 (ตก TC-BOOT-1 เรื่อง commit unknown อย่างเดียว) · กำลังทดสอบถดถอย CR-01/02/04/08/09
+- 21:49:22 CR 10/10 · clone ใหม่ TC-BOOT-1 19/19 · ซ้อม web gpu ↔ serve.py บน CPU 10+10 รายการผ่าน · กำลังเขียน TEST-REPORT/README/DELIVERY
+- 21:50:58 เสร็จ: README.md, DELIVERY.md, TEST-REPORT รอบ 3 · เว็บเปิดอยู่ BUG_MODE=0

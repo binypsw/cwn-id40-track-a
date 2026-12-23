@@ -1,0 +1,203 @@
+{
+ "goal": "SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)",
+ "defaults": {
+  "difficulty": 1,
+  "timeout": 600
+ },
+ "nodes": [
+  {
+   "id": "B01",
+   "depends_on": [],
+   "difficulty": 3,
+   "cwd": "/workspace/plans/trackA/app",
+   "timeout": 600,
+   "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B01 (1 ใน 14 บล็อก): User Story ≥15 + Requirement (FR/BR/NFR) จากบทสัมภาษณ์\nรายละเอียดงาน: งานขั้น A1–A2 ใน README_central; ไฟล์ผล: hw/docs/USER-STORIES.md · hw/docs/INTERVIEW.md(ถ้ามี) · hw/docs/REQUIREMENTS.md · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/docs/REQUIREMENTS.md (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): มี hw/docs/USER-STORIES.md (≥15 เรื่อง Must/Should/Could) และ hw/docs/REQUIREMENTS.md (FR · BR G1–G12 R1–R4 ค่าขอบ 3 จุด · NFR ≥6 มี SLO · ตาราง US→Req)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/docs/REQUIREMENTS.md\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+   "account": "yolo",
+   "type": "task",
+   "board": true
+  },
+  {
+   "id": "B02",
+   "depends_on": [
+    "B01"
+   ],
+   "difficulty": 3,
+   "cwd": "/workspace/plans/trackA/app",
+   "timeout": 600,
+   "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B02 (1 ใน 14 บล็อก): ออกแบบระบบ: Mermaid 4 ภาพ · Outbox/Dispatcher · API contract\nรายละเอียดงาน: งานขั้น A3 · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/docs/DESIGN.md (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): DESIGN.md มี Mermaid Architecture/ER/Sequence/State · ออกแบบ Outbox+Dispatcher G3–G6 · API contract Dispatcher↔NGINX · ข้อกำหนดเว็บเพื่อการตรวจ (data-testid, build-stamp)\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/docs/REQUIREMENTS.md (ผลของ B01: User Story ≥15 + Requirement (FR/BR/NFR) จากบทสัมภาษณ์)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/docs/DESIGN.md\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+   "account": "yolo",
+   "type": "task",
+   "board": true
+  },
+  {
+   "id": "B03",
+   "depends_on": [
+    "B02"
+   ],
+   "difficulty": 2,
+   "cwd": "/workspace/plans/trackA/app",
+   "timeout": 600,
+   "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B03 (1 ใน 14 บล็อก): ข้อมูลทดสอบค่าขอบ + BUG_MODE 3 ข้อ (BUGS-SECRET)\nรายละเอียดงาน: งานขั้น A4 · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/docs/TEST-DATA.md (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): TEST-DATA.md ครอบทุกค่าขอบของกติกาที่มีตัวเลข · hw/docs/BUGS-SECRET.md ระบุ 3 ข้อที่ผิดเมื่อ BUG_MODE=1 (เลือกจาก R1–R4 และ G3–G6)\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/docs/DESIGN.md (ผลของ B02: ออกแบบระบบ: Mermaid 4 ภาพ · Outbox/Dispatcher · API contract)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/docs/TEST-DATA.md\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+   "account": "cyolo",
+   "type": "task",
+   "board": true
+  },
+  {
+   "id": "B04",
+   "depends_on": [
+    "B02"
+   ],
+   "difficulty": 3,
+   "cwd": "/workspace/plans/trackA/app",
+   "timeout": 600,
+   "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B04 (1 ใน 14 บล็อก): ไลบรารีกติกา R1–R4 G1–G12 (pure functions) + unit test\nรายละเอียดงาน: ใช้ JavaScript ใน Next.js app ของ B05; เขียน unit test ที่ hw/test/rules.test.mjs และรันให้ผ่านจริง · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/app/web/lib/rules.js (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): rules.js (และ lib อื่นที่จำเป็น) ผ่าน unit test ค่าขอบทุกข้อด้วย node --test\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/docs/DESIGN.md (ผลของ B02: ออกแบบระบบ: Mermaid 4 ภาพ · Outbox/Dispatcher · API contract)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/app/web/lib/rules.js\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+   "account": "cyolo",
+   "type": "task",
+   "board": true
+  },
+  {
+   "id": "B06",
+   "depends_on": [
+    "B02"
+   ],
+   "difficulty": 2,
+   "cwd": "/workspace/plans/trackA/app",
+   "timeout": 600,
+   "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B06 (1 ใน 14 บล็อก): mock-ai ×2 + NGINX least_conn/failover + docker-compose\nรายละเอียดงาน: โหมดจำลองสำหรับซ้อม · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/app/docker-compose.yml (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): docker compose up ได้: web+db+mock-ai-0/1+nginx; NGINX least_conn, Bearer key, proxy_next_upstream_tries ตามที่ README กำหนด, log มี request_id/upstream\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/docs/DESIGN.md (ผลของ B02: ออกแบบระบบ: Mermaid 4 ภาพ · Outbox/Dispatcher · API contract)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/app/docker-compose.yml\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+   "account": "cyolo",
+   "type": "task",
+   "board": true
+  },
+  {
+   "id": "B07",
+   "depends_on": [
+    "B02"
+   ],
+   "difficulty": 4,
+   "cwd": "/workspace/plans/trackA/app",
+   "timeout": 2400,
+   "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B07 (1 ใน 14 บล็อก): สคริปต์ AI: เตรียมข้อมูล · เทรน YOLO11s · eval · metrics\nรายละเอียดงาน: อ่านไฟล์โจทย์เรื่อง dataset/validation/คลาส/สูตรตัวชี้วัด; รันได้บนเครื่องเช่า 2×RTX 3090; ไม่ใช้ไฟล์เฉลยลับ · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/app/ai/train/train_yolo.py (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): train_yolo.py (YOLO11s, เทรน ≤60 นาที, บันทึก train-log.csv/val-log.csv/model-card.json/curves.png), prep_data.py, eval/metrics.py ตามสูตรโจทย์ และ py_compile ผ่าน\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/docs/DESIGN.md (ผลของ B02: ออกแบบระบบ: Mermaid 4 ภาพ · Outbox/Dispatcher · API contract)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/app/ai/train/train_yolo.py\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+   "account": "yolo",
+   "type": "task",
+   "board": true
+  },
+  {
+   "id": "B05",
+   "depends_on": [
+    "B03",
+    "B04"
+   ],
+   "difficulty": 4,
+   "cwd": "/workspace/plans/trackA/app",
+   "timeout": 600,
+   "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B05 (1 ใน 14 บล็อก): เว็บ Next.js + PostgreSQL Outbox + Dispatcher + auth/RBAC + หน้าเว็บ\nรายละเอียดงาน: ต้องแตก exclusive ไม่ได้ ทำใน hw/app/web; โหมดจำลอง AI_MODE=mock และ AI_MODE=gpu (AI_BASE_URL + AI_API_KEY) · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/app/web/package.json (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): เว็บทำงานใน Docker ตาม DESIGN.md: ทุกหน้า data-testid ตามข้อกำหนด · build-stamp · Outbox/Dispatcher G3–G6 · BUG_MODE ตาม BUGS-SECRET · /api/health 200\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/docs/TEST-DATA.md (ผลของ B03: ข้อมูลทดสอบค่าขอบ + BUG_MODE 3 ข้อ (BUGS-SECRET))\n- /workspace/plans/trackA/app/hw/app/web/lib/rules.js (ผลของ B04: ไลบรารีกติกา R1–R4 G1–G12 (pure functions) + unit test)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/app/web/package.json\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+   "account": "yolo",
+   "type": "task",
+   "board": true
+  },
+  {
+   "id": "B08",
+   "depends_on": [
+    "B07"
+   ],
+   "difficulty": 4,
+   "cwd": "/workspace/plans/trackA/app",
+   "timeout": 2400,
+   "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B08 (1 ใน 14 บล็อก): Serving: FastAPI micro-batching ต่อ GPU + NGINX 2 กลุ่ม + loadgen + runbook\nรายละเอียดงาน: ต้องมี loadgen_raw.jsonl 1:1 กับ nginx_access.log (request_id) ตามโปรโตคอล README · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/app/ai/serve/serve.py (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): serve.py (micro-batching), launch สคริปต์ 2 GPU, nginx.conf/c1/c2 (least_conn · failover), loadgen/run_loadgen.py ตามโปรโตคอลกลางของ README, run_all_remote.sh และ RUNBOOK.md; py_compile/bash -n ผ่าน\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/app/ai/train/train_yolo.py (ผลของ B07: สคริปต์ AI: เตรียมข้อมูล · เทรน YOLO11s · eval · metrics)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/app/ai/serve/serve.py\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+   "account": "yolo",
+   "type": "task",
+   "board": true
+  },
+  {
+   "id": "B09",
+   "depends_on": [
+    "B05",
+    "B06"
+   ],
+   "difficulty": 3,
+   "cwd": "/workspace/plans/trackA/app",
+   "timeout": 2400,
+   "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B09 (1 ใน 14 บล็อก): Review โค้ดเว็บและกติกา (ตรวจค่าขอบ · race)\nรายละเอียดงาน: อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/test/CODE-REVIEW.md (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): ผู้ตรวจ (Codex) ตรวจ rules.js และ dispatcher เทียบ REQUIREMENTS/DESIGN แล้วแก้จน APPROVED; บันทึกข้อพบและผลแก้ใน CODE-REVIEW.md\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/app/web/package.json (ผลของ B05: เว็บ Next.js + PostgreSQL Outbox + Dispatcher + auth/RBAC + หน้าเว็บ)\n- /workspace/plans/trackA/app/hw/app/docker-compose.yml (ผลของ B06: mock-ai ×2 + NGINX least_conn/failover + docker-compose)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/test/CODE-REVIEW.md\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+   "type": "review",
+   "worker": "yolo",
+   "reviewer": "yolo",
+   "criteria": "ผู้ตรวจ (Codex) ตรวจ rules.js และ dispatcher เทียบ REQUIREMENTS/DESIGN แล้วแก้จน APPROVED; บันทึกข้อพบและผลแก้ใน CODE-REVIEW.md · ไฟล์ /workspace/plans/trackA/app/hw/test/CODE-REVIEW.md มีอยู่จริงและตรงโจทย์ (เปิดไฟล์ตรวจเอง)",
+   "max_rounds": 2,
+   "review_difficulty": 3,
+   "account": "any",
+   "board": true
+  },
+  {
+   "id": "B10",
+   "depends_on": [
+    "B05"
+   ],
+   "difficulty": 3,
+   "cwd": "/workspace/plans/trackA/app",
+   "timeout": 600,
+   "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B10 (1 ใน 14 บล็อก): Test Charter + สำรวจเว็บ + Test Plan ≥30 TC\nรายละเอียดงาน: งานขั้น D1–D2 · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/test/TEST-PLAN.md (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): CHARTERS.md ≥4 ใบ · EXPLORATION.md · TEST-PLAN.md ≥30 TC รหัส TC-… ครอบทุก FR/BR + TC ขั้นต่ำของไฟล์โจทย์ + Exit Criteria ตัวเลข\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/app/web/package.json (ผลของ B05: เว็บ Next.js + PostgreSQL Outbox + Dispatcher + auth/RBAC + หน้าเว็บ)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/test/TEST-PLAN.md\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+   "account": "cyolo",
+   "type": "task",
+   "board": true
+  },
+  {
+   "id": "B11",
+   "depends_on": [
+    "B10"
+   ],
+   "difficulty": 2,
+   "cwd": "/workspace/plans/trackA/app",
+   "timeout": 600,
+   "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B11 (1 ใน 14 บล็อก): ตรวจไขว้ Test Plan โดย CLI อีกค่าย\nรายละเอียดงาน: อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/test/PLAN-REVIEW.md (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): PLAN-REVIEW.md ระบุผู้ตรวจ/CLI ที่ต่างค่ายจากผู้เขียน Test Plan และข้อรุนแรงสูงทุกข้อมีผลแก้\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/test/TEST-PLAN.md (ผลของ B10: Test Charter + สำรวจเว็บ + Test Plan ≥30 TC)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/test/PLAN-REVIEW.md\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+   "type": "review",
+   "worker": "cyolo",
+   "reviewer": "yolo",
+   "criteria": "PLAN-REVIEW.md ระบุผู้ตรวจ/CLI ที่ต่างค่ายจากผู้เขียน Test Plan และข้อรุนแรงสูงทุกข้อมีผลแก้ · ไฟล์ /workspace/plans/trackA/app/hw/test/PLAN-REVIEW.md มีอยู่จริงและตรงโจทย์ (เปิดไฟล์ตรวจเอง)",
+   "max_rounds": 2,
+   "review_difficulty": 2,
+   "account": "any",
+   "board": true
+  },
+  {
+   "id": "B12",
+   "depends_on": [
+    "B05",
+    "B11"
+   ],
+   "difficulty": 3,
+   "cwd": "/workspace/plans/trackA/app",
+   "timeout": 2400,
+   "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B12 (1 ใน 14 บล็อก): Playwright e2e ทุก TC + GIF + TEST-REPORT\nรายละเอียดงาน: ทำใน hw/test/e2e; ใช้ docker compose ของ B06 · อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/test/TEST-REPORT.md (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): hw/test/e2e รันผ่านบนเว็บโหมดจำลอง · TEST-REPORT.md ผลรายข้อทุก TC · hw/evidence/gif/TC-*.gif ต่อ TC ตามเพดานขนาด\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/test/CODE-REVIEW.md (ผลของ B09: Review โค้ดเว็บและกติกา (ตรวจค่าขอบ · race))\n- /workspace/plans/trackA/app/hw/test/PLAN-REVIEW.md (ผลของ B11: ตรวจไขว้ Test Plan โดย CLI อีกค่าย)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/test/TEST-REPORT.md\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+   "account": "yolo",
+   "type": "task",
+   "board": true
+  },
+  {
+   "id": "B13",
+   "depends_on": [
+    "B12"
+   ],
+   "difficulty": 2,
+   "cwd": "/workspace/plans/trackA/app",
+   "timeout": 2400,
+   "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B13 (1 ใน 14 บล็อก): Bug-hunt BUG_MODE=1 (ไม่เปิด BUGS-SECRET)\nรายละเอียดงาน: อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/test/BUG-HUNT.md (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): รันชุดทดสอบกับเว็บ BUG_MODE=1 โดยไม่อ่าน BUGS-SECRET.md แล้วสรุปจับได้กี่ข้อจาก 3 · ผลอยู่ใน hw/test/evidence/bughunt/\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/test/TEST-REPORT.md (ผลของ B12: Playwright e2e ทุก TC + GIF + TEST-REPORT)\nห้ามแก้หรือลบไฟล์ของบล็อกอื่น เขียนเฉพาะ hw/test/BUG-HUNT.md\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+   "account": "yolo",
+   "type": "task",
+   "board": true
+  },
+  {
+   "id": "B14",
+   "depends_on": [
+    "B08",
+    "B13"
+   ],
+   "difficulty": 3,
+   "cwd": "/workspace/plans/trackA/app",
+   "timeout": 2400,
+   "prompt": "เป้าหมายรวมของโปรเจกต์: SiteGate (ข้อ 7 แทร็ก A) ระบบตรวจ PPE จากภาพไซต์ก่อสร้าง: เว็บ Next.js+Postgres Outbox+Dispatcher ต่อ NGINX 2 GPU (YOLO11s)\nคุณรับผิดชอบบล็อก B14 (1 ใน 14 บล็อก): รวม + ซ้อมทั้งระบบ + README + DELIVERY ร่าง\nรายละเอียดงาน: อ่านโจทย์ที่ _inputs/07_sitegate.md และกติกากลางที่ _inputs/README_central.md ให้ครบก่อนทำ · ใช้ tag hw-40a-jfk4by · เลขผู้สอบ 40 · แทร็ก A ข้อ 7 SiteGate · ห้ามเปิด/อ่าน/คัดลอกโค้ดหรือเอกสารของผู้สอบคนอื่น · ห้ามใส่ key/token จริงในไฟล์ · ไฟล์ทั้งหมดอยู่ใต้ hw/ (เช่น hw/docs hw/app hw/test) ตามผังใน README_central\nไฟล์ผลที่ต้องเขียน: /workspace/plans/trackA/app/hw/DELIVERY.md (โฟลเดอร์ทำงานร่วมของทีม = /workspace/plans/trackA/app)\nเกณฑ์เสร็จ (ต้องตรวจได้): docker compose build/up ผ่าน · smoke test ผ่าน · hw/README.md · hw/DELIVERY.md (ร่าง: ตาราง US→Req→TC→ผล, ข้อสรุป) เขียนตามผลจริงเท่านั้น\nไฟล์ของบล็อกก่อนหน้าที่ต้องอ่านก่อนเริ่ม (อ่านเองจากไฟล์ ไม่ต้องให้ใครส่งเนื้อหามา):\n- /workspace/plans/trackA/app/hw/app/ai/serve/serve.py (ผลของ B08: Serving: FastAPI micro-batching ต่อ GPU + NGINX 2 กลุ่ม + loadgen + runbook)\n- /workspace/plans/trackA/app/hw/test/BUG-HUNT.md (ผลของ B13: Bug-hunt BUG_MODE=1 (ไม่เปิด BUGS-SECRET))\nบล็อกนี้เป็นบล็อกรวมระบบ/ทดสอบสุดท้าย (รันคนเดียว) แก้ไฟล์ของบล็อกอื่นได้เท่าที่จำเป็นเพื่อรวมและทดสอบ\nห้ามทำงานนอกโฟลเดอร์ app/ ของแผนนี้\nเมื่อเสร็จ ตอบสั้น ๆ 1–2 บรรทัดว่าเขียนไฟล์อะไร (path) และผ่านเกณฑ์เสร็จหรือไม่",
+   "account": "yolo",
+   "type": "task",
+   "board": true
+  }
+ ]
+}

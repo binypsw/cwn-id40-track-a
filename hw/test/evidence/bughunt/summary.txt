@@ -1,0 +1,12 @@
+total 50 D4 fail ['TC-BOOT-1'] BUG_MODE=1 fail ['TC-BOOT-1', 'TC-G9-1', 'TC-G9-3', 'TC-PRI-4', 'TC-R1-2', 'TC-R2-3', 'TC-R3-2']
+TC-G9-1 | OK 1 + ALERT 1 | expected 2 1 0 1 0 0 50.0 red | actual 2 2 0 0 0 0 100.0 none
+TC-G9-3 | 23 ก่อนแก้ | expected 2 0 1 1 0 0 0.0 red | actual 2 1 1 0 0 0 50.0 red
+TC-G9-3 | 23 หลังแก้ | expected 2 0 1 1 0 0 0.0 red | actual 2 1 1 0 0 0 50.0 red
+TC-PRI-4 | data-status | expected WARN | actual ALERT
+TC-PRI-4 | data-original-status | expected WARN | actual ALERT
+TC-R1-2 | data-status | expected ALERT | actual OK
+TC-R1-2 | data-original-status | expected ALERT | actual OK
+TC-R2-3 | data-status | expected ALERT | actual WARN
+TC-R2-3 | data-original-status | expected ALERT | actual WARN
+TC-R3-2 | data-status | expected WARN | actual ALERT
+TC-R3-2 | data-original-status | expected WARN | actual ALERT
