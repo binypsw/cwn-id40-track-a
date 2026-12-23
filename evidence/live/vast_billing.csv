@@ -1,0 +1,4 @@
+"type","description","timestamp","quantity","rate","amount","instance_id","source"
+"charge","Instance 67519660 download charge","1797984000","0.479","0.016","0.007","67519660","67519660"
+"charge","Instance 67519660 storage charge: hours * $/hr","1797984000","1.776","0.0722","0.128","67519660","67519660"
+"charge","Instance 67519660 GPU  charge:    hours * $/hr","1797984000","1.764","0.3200","0.564","67519660","67519660"
